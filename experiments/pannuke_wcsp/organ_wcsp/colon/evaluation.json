@@ -1,0 +1,1157 @@
+{
+  "methods": {
+    "raw": {
+      "config": {
+        "name": "raw",
+        "kind": "raw"
+      },
+      "biological_miou": 0.42598471865589554,
+      "per_class_iou": [
+        0.9308419638005699,
+        0.5474300683414125,
+        0.5728161752806465,
+        0.4558953313409174,
+        0.0,
+        0.5537820183165013
+      ],
+      "miou_without_dead": 0.5324808983198694,
+      "pixel_accuracy": 0.9184616376768868,
+      "seconds": 4.087300055743981e-05,
+      "rounds": 0,
+      "changed_pixels": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "all_local_audits_pass": true
+    },
+    "vote": {
+      "config": {
+        "name": "vote",
+        "kind": "vote"
+      },
+      "biological_miou": 0.4266864833328028,
+      "per_class_iou": [
+        0.9336231880177033,
+        0.5445729444916472,
+        0.5777308013315244,
+        0.45539910383400417,
+        0.0,
+        0.5557295670068382
+      ],
+      "miou_without_dead": 0.5333581041660035,
+      "pixel_accuracy": 0.9193421849664652,
+      "seconds": 0.009656755999685629,
+      "rounds": 0,
+      "changed_pixels": 169487,
+      "wrong_to_correct": 75454,
+      "correct_to_wrong": 69337,
+      "all_local_audits_pass": true
+    },
+    "pixel": {
+      "config": {
+        "name": "pixel_0.15",
+        "kind": "pixel",
+        "beta": 0.15
+      },
+      "biological_miou": 0.42633372796599794,
+      "per_class_iou": [
+        0.9307264784635886,
+        0.5482738792862373,
+        0.5729010432840653,
+        0.45580857971416355,
+        0.0,
+        0.5546851375455235
+      ],
+      "miou_without_dead": 0.5329171599574974,
+      "pixel_accuracy": 0.9185530464604216,
+      "seconds": 10.28563404199906,
+      "rounds": 535,
+      "changed_pixels": 14951,
+      "wrong_to_correct": 6582,
+      "correct_to_wrong": 5947,
+      "all_local_audits_pass": true
+    },
+    "pixel_control": {
+      "config": {
+        "name": "raw",
+        "kind": "raw"
+      },
+      "biological_miou": 0.42598471865589554,
+      "per_class_iou": [
+        0.9308419638005699,
+        0.5474300683414125,
+        0.5728161752806465,
+        0.4558953313409174,
+        0.0,
+        0.5537820183165013
+      ],
+      "miou_without_dead": 0.5324808983198694,
+      "pixel_accuracy": 0.9184616376768868,
+      "seconds": 4.087300055743981e-05,
+      "rounds": 0,
+      "changed_pixels": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "all_local_audits_pass": true
+    },
+    "pixel_global": {
+      "config": {
+        "name": "global_pixel",
+        "kind": "pixel",
+        "beta": 0.15,
+        "global": true
+      },
+      "biological_miou": 0.42627460592602057,
+      "per_class_iou": [
+        0.9307742148689778,
+        0.5480990240777723,
+        0.5729670801605523,
+        0.45587427215175264,
+        0.0,
+        0.5544326532400259
+      ],
+      "miou_without_dead": 0.5328432574075257,
+      "pixel_accuracy": 0.918539083228921,
+      "seconds": 8.104308043999708,
+      "rounds": 461,
+      "changed_pixels": 11288,
+      "wrong_to_correct": 4952,
+      "correct_to_wrong": 4414,
+      "all_local_audits_pass": true
+    },
+    "hierarchy": {
+      "config": {
+        "name": "hier_0.1_0.03_0",
+        "kind": "hierarchy",
+        "sibling": 0.1,
+        "parent": 0.03,
+        "gamma": 0
+      },
+      "biological_miou": 0.426091096306423,
+      "per_class_iou": [
+        0.9308438917713477,
+        0.5476430073952857,
+        0.5728872460120045,
+        0.4560255030184565,
+        0.0,
+        0.5538997251063681
+      ],
+      "miou_without_dead": 0.5326138703830288,
+      "pixel_accuracy": 0.9184910036482901,
+      "seconds": 6.679297620000398,
+      "rounds": 247,
+      "changed_pixels": 3773,
+      "wrong_to_correct": 1734,
+      "correct_to_wrong": 1530,
+      "all_local_audits_pass": true
+    },
+    "hierarchy_control": {
+      "config": {
+        "name": "raw",
+        "kind": "raw"
+      },
+      "biological_miou": 0.42598471865589554,
+      "per_class_iou": [
+        0.9308419638005699,
+        0.5474300683414125,
+        0.5728161752806465,
+        0.4558953313409174,
+        0.0,
+        0.5537820183165013
+      ],
+      "miou_without_dead": 0.5324808983198694,
+      "pixel_accuracy": 0.9184616376768868,
+      "seconds": 4.087300055743981e-05,
+      "rounds": 0,
+      "changed_pixels": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "all_local_audits_pass": true
+    },
+    "hierarchy_global": {
+      "config": {
+        "name": "global_hierarchy",
+        "kind": "hierarchy",
+        "sibling": 0.3,
+        "parent": 0.1,
+        "gamma": 0,
+        "global": true
+      },
+      "biological_miou": 0.42603286136000024,
+      "per_class_iou": [
+        0.9308238863297753,
+        0.5474306813693838,
+        0.5728140907694493,
+        0.45603461989814154,
+        0.0,
+        0.5538849147630264
+      ],
+      "miou_without_dead": 0.5325410767000003,
+      "pixel_accuracy": 0.9184806391877948,
+      "seconds": 6.55746049900074,
+      "rounds": 245,
+      "changed_pixels": 9949,
+      "wrong_to_correct": 4406,
+      "correct_to_wrong": 4274,
+      "all_local_audits_pass": true
+    },
+    "scaling": {
+      "config": {
+        "name": "scale_False_biological_0.01",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.01,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "biological"
+      },
+      "biological_miou": 0.42603966046052627,
+      "per_class_iou": [
+        0.930833415467631,
+        0.5476028503086371,
+        0.5728502961179319,
+        0.45586479371914085,
+        0.0,
+        0.5538803621569215
+      ],
+      "miou_without_dead": 0.5325495755756579,
+      "pixel_accuracy": 0.9184771843676297,
+      "seconds": 6.602992741000207,
+      "rounds": 234,
+      "changed_pixels": 3263,
+      "wrong_to_correct": 1413,
+      "correct_to_wrong": 1305,
+      "all_local_audits_pass": true
+    },
+    "scaling_control": {
+      "config": {
+        "name": "v2",
+        "kind": "hierarchy",
+        "sibling": 0.3,
+        "parent": 0.1,
+        "gamma": 0.3
+      },
+      "biological_miou": 0.4260261268387424,
+      "per_class_iou": [
+        0.9308270789540171,
+        0.5474206156421114,
+        0.5728009091029216,
+        0.4560244964214565,
+        0.0,
+        0.5538846130272225
+      ],
+      "miou_without_dead": 0.532532658548428,
+      "pixel_accuracy": 0.9184823665978774,
+      "seconds": 6.107229950999454,
+      "rounds": 244,
+      "changed_pixels": 10072,
+      "wrong_to_correct": 4463,
+      "correct_to_wrong": 4319,
+      "all_local_audits_pass": true
+    },
+    "scaling_global": {
+      "config": {
+        "name": "global_scaling",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.01,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "biological",
+        "global": true
+      },
+      "biological_miou": 0.42603680360873825,
+      "per_class_iou": [
+        0.9308337595720257,
+        0.547564932520338,
+        0.5728502632465533,
+        0.4559144196681711,
+        0.0,
+        0.5538544026086291
+      ],
+      "miou_without_dead": 0.5325460045109228,
+      "pixel_accuracy": 0.9184761767117482,
+      "seconds": 5.47830761900093,
+      "rounds": 220,
+      "changed_pixels": 2856,
+      "wrong_to_correct": 1243,
+      "correct_to_wrong": 1142,
+      "all_local_audits_pass": true
+    },
+    "decay": {
+      "config": {
+        "name": "combined",
+        "beta": [
+          0.3,
+          0.075,
+          0.075,
+          0.075,
+          0.075,
+          0.075
+        ],
+        "parent": [
+          0.03,
+          0.03,
+          0.03,
+          0.03,
+          0.03
+        ],
+        "gamma": [
+          0.15,
+          0.15,
+          0.15,
+          0.15,
+          0.15
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      "biological_miou": 0.42606842962065394,
+      "per_class_iou": [
+        0.9308366720432905,
+        0.5477073568371714,
+        0.5728075159555491,
+        0.4559637807110156,
+        0.0,
+        0.5538634945995338
+      ],
+      "miou_without_dead": 0.5325855370258175,
+      "pixel_accuracy": 0.9184862532705631,
+      "seconds": 5.925816123999994,
+      "rounds": 224,
+      "changed_pixels": 4814,
+      "wrong_to_correct": 2128,
+      "correct_to_wrong": 1957,
+      "all_local_audits_pass": true
+    },
+    "decay_control": {
+      "config": {
+        "name": "v2",
+        "kind": "hierarchy",
+        "sibling": 0.3,
+        "parent": 0.1,
+        "gamma": 0.3
+      },
+      "biological_miou": 0.4260261268387424,
+      "per_class_iou": [
+        0.9308270789540171,
+        0.5474206156421114,
+        0.5728009091029216,
+        0.4560244964214565,
+        0.0,
+        0.5538846130272225
+      ],
+      "miou_without_dead": 0.532532658548428,
+      "pixel_accuracy": 0.9184823665978774,
+      "seconds": 6.107229950999454,
+      "rounds": 244,
+      "changed_pixels": 10072,
+      "wrong_to_correct": 4463,
+      "correct_to_wrong": 4319,
+      "all_local_audits_pass": true
+    },
+    "decay_global": {
+      "config": {
+        "name": "combined",
+        "beta": [
+          0.3,
+          0.7741935483870968,
+          0.3870967741935484,
+          0.1935483870967742,
+          0.0967741935483871,
+          0.04838709677419355
+        ],
+        "parent": [
+          0.016129032258064516,
+          0.03225806451612903,
+          0.06451612903225806,
+          0.12903225806451613,
+          0.25806451612903225
+        ],
+        "gamma": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "adaptive": true,
+        "table": "hybrid",
+        "kind": "decay",
+        "global": true
+      },
+      "biological_miou": 0.4260569727215506,
+      "per_class_iou": [
+        0.9308322312629976,
+        0.5476471897642017,
+        0.5728587943848059,
+        0.4559276752393268,
+        0.0,
+        0.5538512042194185
+      ],
+      "miou_without_dead": 0.5325712159019382,
+      "pixel_accuracy": 0.9184804952369546,
+      "seconds": 6.480916748000027,
+      "rounds": 272,
+      "changed_pixels": 3411,
+      "wrong_to_correct": 1501,
+      "correct_to_wrong": 1370,
+      "all_local_audits_pass": true
+    },
+    "nucleus": {
+      "config": {
+        "name": "nuc_log_mean_potts_2.0_0",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 2.0,
+        "area_weight": 0
+      },
+      "biological_miou": 0.42712440986336037,
+      "per_class_iou": [
+        0.9336231880177033,
+        0.5472220690331318,
+        0.5783441460130525,
+        0.4540819219611552,
+        0.0,
+        0.5559739123094626
+      ],
+      "miou_without_dead": 0.5339055123292005,
+      "pixel_accuracy": 0.9194114253206073,
+      "seconds": 0.03565512500006207,
+      "rounds": 0,
+      "changed_pixels": 173197,
+      "wrong_to_correct": 77025,
+      "correct_to_wrong": 70427,
+      "all_local_audits_pass": true
+    },
+    "nucleus_control": {
+      "config": {
+        "name": "vote",
+        "kind": "vote"
+      },
+      "biological_miou": 0.4266864833328028,
+      "per_class_iou": [
+        0.9336231880177033,
+        0.5445729444916472,
+        0.5777308013315244,
+        0.45539910383400417,
+        0.0,
+        0.5557295670068382
+      ],
+      "miou_without_dead": 0.5333581041660035,
+      "pixel_accuracy": 0.9193421849664652,
+      "seconds": 0.009656755999685629,
+      "rounds": 0,
+      "changed_pixels": 169487,
+      "wrong_to_correct": 75454,
+      "correct_to_wrong": 69337,
+      "all_local_audits_pass": true
+    },
+    "nucleus_global": {
+      "config": {
+        "name": "vote_potts_2",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 2.0,
+        "area_weight": 0,
+        "kind": "nucleus",
+        "global": true
+      },
+      "biological_miou": 0.4299007541948914,
+      "per_class_iou": [
+        0.9336231880177033,
+        0.5497417651078185,
+        0.5817054184099077,
+        0.4576628585457858,
+        0.0,
+        0.5603937289109451
+      ],
+      "miou_without_dead": 0.5373759427436142,
+      "pixel_accuracy": 0.9199338229197376,
+      "seconds": 0.02492795699981798,
+      "rounds": 0,
+      "changed_pixels": 171292,
+      "wrong_to_correct": 78605,
+      "correct_to_wrong": 68378,
+      "all_local_audits_pass": true
+    },
+    "count": {
+      "config": {
+        "name": "log_mean_count_model_0.25",
+        "kind": "count",
+        "unary": "log_mean",
+        "mode": "count_model",
+        "strength": 0.25
+      },
+      "biological_miou": 0.42585961032898983,
+      "per_class_iou": [
+        0.9336231880177033,
+        0.5459984836166656,
+        0.5745217118396744,
+        0.45436855989718383,
+        0.0,
+        0.5544092962914253
+      ],
+      "miou_without_dead": 0.5323245129112373,
+      "pixel_accuracy": 0.9191924760926444,
+      "seconds": 0.08244766700045147,
+      "rounds": 0,
+      "changed_pixels": 170373,
+      "wrong_to_correct": 75126,
+      "correct_to_wrong": 70049,
+      "all_local_audits_pass": true
+    },
+    "count_control": {
+      "config": {
+        "name": "vote",
+        "kind": "vote"
+      },
+      "biological_miou": 0.4266864833328028,
+      "per_class_iou": [
+        0.9336231880177033,
+        0.5445729444916472,
+        0.5777308013315244,
+        0.45539910383400417,
+        0.0,
+        0.5557295670068382
+      ],
+      "miou_without_dead": 0.5333581041660035,
+      "pixel_accuracy": 0.9193421849664652,
+      "seconds": 0.009656755999685629,
+      "rounds": 0,
+      "changed_pixels": 169487,
+      "wrong_to_correct": 75454,
+      "correct_to_wrong": 69337,
+      "all_local_audits_pass": true
+    },
+    "count_global": {
+      "config": {
+        "name": "vote_count_model_0.25",
+        "mode": "count_model",
+        "unary": "vote",
+        "strength": 0.25,
+        "kind": "count",
+        "global": true
+      },
+      "biological_miou": 0.4263285727457526,
+      "per_class_iou": [
+        0.9336231880177033,
+        0.5455886980724518,
+        0.5766107846581807,
+        0.45377185852522217,
+        0.0,
+        0.5556715224729082
+      ],
+      "miou_without_dead": 0.5329107159321907,
+      "pixel_accuracy": 0.9192561023640182,
+      "seconds": 0.0814962470002456,
+      "rounds": 0,
+      "changed_pixels": 169523,
+      "wrong_to_correct": 75121,
+      "correct_to_wrong": 69602,
+      "all_local_audits_pass": true
+    },
+    "presence": {
+      "config": {
+        "name": "log_mean_presence_evidence_4",
+        "kind": "presence",
+        "unary": "log_mean",
+        "mode": "presence_evidence",
+        "strength": 4
+      },
+      "biological_miou": 0.4286171763277505,
+      "per_class_iou": [
+        0.9336231880177033,
+        0.5562123970257011,
+        0.5740155495666673,
+        0.4587680726544288,
+        0.0,
+        0.5540898623919549
+      ],
+      "miou_without_dead": 0.5357714704096881,
+      "pixel_accuracy": 0.9197864172593603,
+      "seconds": 0.060570039999788605,
+      "rounds": 0,
+      "changed_pixels": 175415,
+      "wrong_to_correct": 78946,
+      "correct_to_wrong": 69743,
+      "all_local_audits_pass": true
+    },
+    "presence_control": {
+      "config": {
+        "name": "vote",
+        "kind": "vote"
+      },
+      "biological_miou": 0.4266864833328028,
+      "per_class_iou": [
+        0.9336231880177033,
+        0.5445729444916472,
+        0.5777308013315244,
+        0.45539910383400417,
+        0.0,
+        0.5557295670068382
+      ],
+      "miou_without_dead": 0.5333581041660035,
+      "pixel_accuracy": 0.9193421849664652,
+      "seconds": 0.009656755999685629,
+      "rounds": 0,
+      "changed_pixels": 169487,
+      "wrong_to_correct": 75454,
+      "correct_to_wrong": 69337,
+      "all_local_audits_pass": true
+    },
+    "presence_global": {
+      "config": {
+        "name": "vote_presence_evidence_1",
+        "mode": "presence_evidence",
+        "unary": "vote",
+        "strength": 1.0,
+        "kind": "presence",
+        "global": true
+      },
+      "biological_miou": 0.42729388322341855,
+      "per_class_iou": [
+        0.9336231880177033,
+        0.5459024460317314,
+        0.5777715596123725,
+        0.45706588638426937,
+        0.0,
+        0.5557295240887196
+      ],
+      "miou_without_dead": 0.5341173540292732,
+      "pixel_accuracy": 0.9195160775814416,
+      "seconds": 0.0607861649990582,
+      "rounds": 0,
+      "changed_pixels": 170495,
+      "wrong_to_correct": 76595,
+      "correct_to_wrong": 69270,
+      "all_local_audits_pass": true
+    },
+    "component": {
+      "config": {
+        "name": "component_2_65536_False",
+        "kind": "component",
+        "strength": 2,
+        "limit": 65536,
+        "adaptive": false
+      },
+      "biological_miou": 0.42775494783113954,
+      "per_class_iou": [
+        0.9308419638005699,
+        0.5508429006726224,
+        0.5748287196546672,
+        0.45471403069343924,
+        0.0,
+        0.558389088134969
+      ],
+      "miou_without_dead": 0.5346936847889244,
+      "pixel_accuracy": 0.9187745868035082,
+      "seconds": 0.059415039999976216,
+      "rounds": 0,
+      "changed_pixels": 20012,
+      "wrong_to_correct": 8665,
+      "correct_to_wrong": 6491,
+      "all_local_audits_pass": true
+    },
+    "component_control": {
+      "config": {
+        "name": "raw",
+        "kind": "raw"
+      },
+      "biological_miou": 0.42598471865589554,
+      "per_class_iou": [
+        0.9308419638005699,
+        0.5474300683414125,
+        0.5728161752806465,
+        0.4558953313409174,
+        0.0,
+        0.5537820183165013
+      ],
+      "miou_without_dead": 0.5324808983198694,
+      "pixel_accuracy": 0.9184616376768868,
+      "seconds": 4.087300055743981e-05,
+      "rounds": 0,
+      "changed_pixels": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "all_local_audits_pass": true
+    },
+    "component_global": {
+      "config": {
+        "strength": 2.0,
+        "limit": 65536,
+        "adaptive": false,
+        "name": "global_component",
+        "kind": "component",
+        "global": true
+      },
+      "biological_miou": 0.42775494783113954,
+      "per_class_iou": [
+        0.9308419638005699,
+        0.5508429006726224,
+        0.5748287196546672,
+        0.45471403069343924,
+        0.0,
+        0.558389088134969
+      ],
+      "miou_without_dead": 0.5346936847889244,
+      "pixel_accuracy": 0.9187745868035082,
+      "seconds": 0.05538308200004849,
+      "rounds": 0,
+      "changed_pixels": 20012,
+      "wrong_to_correct": 8665,
+      "correct_to_wrong": 6491,
+      "all_local_audits_pass": true
+    }
+  },
+  "comparisons": {
+    "pixel": {
+      "control": {
+        "delta": 0.00034900931010239944,
+        "ci95": [
+          -0.0001952877199964273,
+          0.0009944827067824276
+        ],
+        "p_value": 0.23995200959808038,
+        "wins": 45,
+        "losses": 49,
+        "ties": 12,
+        "bonferroni_ci": [
+          -0.00036715922466508193,
+          0.0013181250508197287
+        ],
+        "holm_p_value": 1.0,
+        "works_holm": false,
+        "positive_simultaneous_interval": false
+      },
+      "raw": {
+        "delta": 0.00034900931010239944,
+        "ci95": [
+          -0.0001952877199964273,
+          0.0009944827067824276
+        ],
+        "p_value": 0.23995200959808038,
+        "wins": 45,
+        "losses": 49,
+        "ties": 12
+      },
+      "global": {
+        "delta": 5.9122039977377305e-05,
+        "ci95": [
+          -0.00010084165970594,
+          0.0002475352105714396
+        ],
+        "p_value": 0.48930213957208557,
+        "wins": 39,
+        "losses": 52,
+        "ties": 15
+      }
+    },
+    "hierarchy": {
+      "control": {
+        "delta": 0.00010637765052745607,
+        "ci95": [
+          3.2894001032926505e-05,
+          0.00018908105876922344
+        ],
+        "p_value": 0.009998000399920015,
+        "wins": 53,
+        "losses": 36,
+        "ties": 17,
+        "bonferroni_ci": [
+          9.967649631119174e-06,
+          0.00022643008887509233
+        ],
+        "holm_p_value": 0.07998400319936012,
+        "works_holm": false,
+        "positive_simultaneous_interval": true
+      },
+      "raw": {
+        "delta": 0.00010637765052745607,
+        "ci95": [
+          3.2894001032926505e-05,
+          0.00018908105876922344
+        ],
+        "p_value": 0.009998000399920015,
+        "wins": 53,
+        "losses": 36,
+        "ties": 17
+      },
+      "global": {
+        "delta": 5.8234946422763834e-05,
+        "ci95": [
+          -2.924771126864012e-05,
+          0.00015116668915848258
+        ],
+        "p_value": 0.21595680863827235,
+        "wins": 46,
+        "losses": 47,
+        "ties": 13
+      }
+    },
+    "scaling": {
+      "control": {
+        "delta": 1.3533621783856642e-05,
+        "ci95": [
+          -8.441550001911935e-05,
+          0.0001131826555353597
+        ],
+        "p_value": 0.7934413117376524,
+        "wins": 46,
+        "losses": 48,
+        "ties": 12,
+        "bonferroni_ci": [
+          -0.0001176499811114052,
+          0.00014917783938182778
+        ],
+        "holm_p_value": 1.0,
+        "works_holm": false,
+        "positive_simultaneous_interval": false
+      },
+      "raw": {
+        "delta": 5.4941804630725954e-05,
+        "ci95": [
+          -3.388309496332314e-05,
+          0.0001418754352621731
+        ],
+        "p_value": 0.21055788842231554,
+        "wins": 51,
+        "losses": 39,
+        "ties": 16
+      },
+      "global": {
+        "delta": 2.856851788024528e-06,
+        "ci95": [
+          -3.0628826540292364e-05,
+          3.176722351056341e-05
+        ],
+        "p_value": 0.8564287142571486,
+        "wins": 39,
+        "losses": 36,
+        "ties": 31
+      }
+    },
+    "decay": {
+      "control": {
+        "delta": 4.2302781911529586e-05,
+        "ci95": [
+          -4.5369689093265046e-05,
+          0.0001330217775638034
+        ],
+        "p_value": 0.34253149370125974,
+        "wins": 49,
+        "losses": 45,
+        "ties": 12,
+        "bonferroni_ci": [
+          -7.471827801763808e-05,
+          0.00016588117351714696
+        ],
+        "holm_p_value": 1.0,
+        "works_holm": false,
+        "positive_simultaneous_interval": false
+      },
+      "raw": {
+        "delta": 8.37109647583989e-05,
+        "ci95": [
+          -1.2303156134035875e-05,
+          0.00018093631964055944
+        ],
+        "p_value": 0.08758248350329934,
+        "wins": 56,
+        "losses": 35,
+        "ties": 15
+      },
+      "global": {
+        "delta": 1.1456899103368112e-05,
+        "ci95": [
+          -4.202700085028238e-05,
+          6.731056300694203e-05
+        ],
+        "p_value": 0.6784643071385723,
+        "wins": 41,
+        "losses": 47,
+        "ties": 18
+      }
+    },
+    "nucleus": {
+      "control": {
+        "delta": 0.00043792653055757524,
+        "ci95": [
+          -0.003494448106459555,
+          0.00420053152034122
+        ],
+        "p_value": 0.8244351129774046,
+        "wins": 13,
+        "losses": 14,
+        "ties": 79,
+        "bonferroni_ci": [
+          -0.005129582668312192,
+          0.005705644473439719
+        ],
+        "holm_p_value": 1.0,
+        "works_holm": false,
+        "positive_simultaneous_interval": false
+      },
+      "raw": {
+        "delta": 0.0011396912074648213,
+        "ci95": [
+          -0.0038677926958224445,
+          0.0058136600796849175
+        ],
+        "p_value": 0.6394721055788842,
+        "wins": 43,
+        "losses": 51,
+        "ties": 12
+      },
+      "global": {
+        "delta": -0.002776344331531011,
+        "ci95": [
+          -0.006369699950806192,
+          0.0005162102360688679
+        ],
+        "p_value": 0.11297740451909619,
+        "wins": 9,
+        "losses": 14,
+        "ties": 83
+      }
+    },
+    "count": {
+      "control": {
+        "delta": -0.0008268730038129557,
+        "ci95": [
+          -0.003645310143169636,
+          0.0019440857820784772
+        ],
+        "p_value": 0.5510897820435913,
+        "wins": 9,
+        "losses": 12,
+        "ties": 85,
+        "bonferroni_ci": [
+          -0.00511421150984833,
+          0.00295689762068442
+        ],
+        "holm_p_value": 1.0,
+        "works_holm": false,
+        "positive_simultaneous_interval": false
+      },
+      "raw": {
+        "delta": -0.0001251083269057096,
+        "ci95": [
+          -0.005025497762388573,
+          0.004630100741100443
+        ],
+        "p_value": 0.9542091581683664,
+        "wins": 46,
+        "losses": 48,
+        "ties": 12
+      },
+      "global": {
+        "delta": -0.00046896241676275263,
+        "ci95": [
+          -0.0031361238411627785,
+          0.0020406447471618427
+        ],
+        "p_value": 0.7240551889622076,
+        "wins": 7,
+        "losses": 10,
+        "ties": 89
+      }
+    },
+    "presence": {
+      "control": {
+        "delta": 0.0019306929949476914,
+        "ci95": [
+          -0.001300579008129163,
+          0.005493786720799119
+        ],
+        "p_value": 0.2623475304939012,
+        "wins": 16,
+        "losses": 21,
+        "ties": 69,
+        "bonferroni_ci": [
+          -0.0028771512249427538,
+          0.007098781732064559
+        ],
+        "holm_p_value": 1.0,
+        "works_holm": false,
+        "positive_simultaneous_interval": false
+      },
+      "raw": {
+        "delta": 0.0026324576718549375,
+        "ci95": [
+          -0.0026459517037605005,
+          0.008117076326761074
+        ],
+        "p_value": 0.3411317736452709,
+        "wins": 47,
+        "losses": 47,
+        "ties": 12
+      },
+      "global": {
+        "delta": 0.0013232931043319351,
+        "ci95": [
+          -0.001654134820866225,
+          0.004478760383366393
+        ],
+        "p_value": 0.4029194161167766,
+        "wins": 16,
+        "losses": 16,
+        "ties": 74
+      }
+    },
+    "component": {
+      "control": {
+        "delta": 0.001770229175243998,
+        "ci95": [
+          -0.00045305691067726447,
+          0.0040203489194277795
+        ],
+        "p_value": 0.1281743651269746,
+        "wins": 42,
+        "losses": 32,
+        "ties": 32,
+        "bonferroni_ci": [
+          -0.0014108975293284532,
+          0.005035402391215013
+        ],
+        "holm_p_value": 0.8972205558888222,
+        "works_holm": false,
+        "positive_simultaneous_interval": false
+      },
+      "raw": {
+        "delta": 0.001770229175243998,
+        "ci95": [
+          -0.00045305691067726447,
+          0.0040203489194277795
+        ],
+        "p_value": 0.1281743651269746,
+        "wins": 42,
+        "losses": 32,
+        "ties": 32
+      },
+      "global": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_value": 1.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 106
+      }
+    }
+  },
+  "test_ids": [
+    766,
+    699,
+    1607,
+    1623,
+    1305,
+    1624,
+    1729,
+    1783,
+    1744,
+    1804,
+    1660,
+    767,
+    1749,
+    2453,
+    1809,
+    1723,
+    1788,
+    2517,
+    1578,
+    1787,
+    1674,
+    725,
+    1595,
+    1810,
+    1663,
+    2462,
+    1684,
+    754,
+    1585,
+    1300,
+    1673,
+    1760,
+    2490,
+    1575,
+    1703,
+    737,
+    1763,
+    1793,
+    2460,
+    1583,
+    745,
+    726,
+    1762,
+    729,
+    760,
+    1805,
+    1652,
+    723,
+    1631,
+    1766,
+    1796,
+    1750,
+    700,
+    1590,
+    1773,
+    2480,
+    1296,
+    1751,
+    1613,
+    1709,
+    2486,
+    2500,
+    2452,
+    1671,
+    1683,
+    2506,
+    2450,
+    770,
+    734,
+    1621,
+    689,
+    2448,
+    1628,
+    1295,
+    852,
+    1655,
+    2461,
+    1756,
+    1728,
+    794,
+    761,
+    1801,
+    1686,
+    1597,
+    1794,
+    1638,
+    1640,
+    2519,
+    1680,
+    1653,
+    2492,
+    1701,
+    732,
+    1721,
+    2469,
+    2483,
+    2495,
+    1310,
+    1602,
+    1601,
+    733,
+    1600,
+    1313,
+    2437,
+    1707,
+    1733
+  ],
+  "frozen_sha256": "7c2cb67a4ba1a062383140a11376f01f70a088650fadd3c08a55416ade1b07bf",
+  "bootstrap": "5000 paired patch draws, seed 20261122. Two-sided centered-bootstrap p-values; Holm step-down across eight matched-control comparisons. Percentile 95% CIs and Bonferroni 99.375% marginal intervals for simultaneous 95% family coverage. User approved this clarification before test.",
+  "works_definition": "Positive gain and Holm-adjusted p<0.05. Also explicitly report whether conservative simultaneous interval is above zero."
+}

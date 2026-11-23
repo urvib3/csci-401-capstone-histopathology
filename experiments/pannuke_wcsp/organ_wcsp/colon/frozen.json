@@ -1,0 +1,214 @@
+{
+  "winners": {
+    "pixel": {
+      "name": "pixel_0.15",
+      "kind": "pixel",
+      "beta": 0.15
+    },
+    "hierarchy": {
+      "name": "hier_0.1_0.03_0",
+      "kind": "hierarchy",
+      "sibling": 0.1,
+      "parent": 0.03,
+      "gamma": 0
+    },
+    "scaling": {
+      "name": "scale_False_biological_0.01",
+      "kind": "scaling",
+      "sibling": 0.3,
+      "parent": 0.01,
+      "gamma": 0.3,
+      "scaled": false,
+      "siblings": "biological"
+    },
+    "decay": {
+      "name": "combined",
+      "beta": [
+        0.3,
+        0.075,
+        0.075,
+        0.075,
+        0.075,
+        0.075
+      ],
+      "parent": [
+        0.03,
+        0.03,
+        0.03,
+        0.03,
+        0.03
+      ],
+      "gamma": [
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "adaptive": false,
+      "table": "hybrid",
+      "kind": "decay"
+    },
+    "nucleus": {
+      "name": "nuc_log_mean_potts_2.0_0",
+      "kind": "nucleus",
+      "unary": "log_mean",
+      "table": "potts",
+      "beta": 2.0,
+      "area_weight": 0
+    },
+    "count": {
+      "name": "log_mean_count_model_0.25",
+      "kind": "count",
+      "unary": "log_mean",
+      "mode": "count_model",
+      "strength": 0.25
+    },
+    "presence": {
+      "name": "log_mean_presence_evidence_4",
+      "kind": "presence",
+      "unary": "log_mean",
+      "mode": "presence_evidence",
+      "strength": 4
+    },
+    "component": {
+      "name": "component_2_65536_False",
+      "kind": "component",
+      "strength": 2,
+      "limit": 65536,
+      "adaptive": false
+    }
+  },
+  "controls": {
+    "pixel": {
+      "name": "raw",
+      "kind": "raw"
+    },
+    "hierarchy": {
+      "name": "raw",
+      "kind": "raw"
+    },
+    "scaling": {
+      "name": "v2",
+      "kind": "hierarchy",
+      "sibling": 0.3,
+      "parent": 0.1,
+      "gamma": 0.3
+    },
+    "decay": {
+      "name": "v2",
+      "kind": "hierarchy",
+      "sibling": 0.3,
+      "parent": 0.1,
+      "gamma": 0.3
+    },
+    "nucleus": {
+      "name": "vote",
+      "kind": "vote"
+    },
+    "count": {
+      "name": "vote",
+      "kind": "vote"
+    },
+    "presence": {
+      "name": "vote",
+      "kind": "vote"
+    },
+    "component": {
+      "name": "raw",
+      "kind": "raw"
+    }
+  },
+  "global_configs": {
+    "pixel": {
+      "name": "global_pixel",
+      "kind": "pixel",
+      "beta": 0.15,
+      "global": true
+    },
+    "hierarchy": {
+      "name": "global_hierarchy",
+      "kind": "hierarchy",
+      "sibling": 0.3,
+      "parent": 0.1,
+      "gamma": 0,
+      "global": true
+    },
+    "scaling": {
+      "name": "global_scaling",
+      "kind": "scaling",
+      "sibling": 0.3,
+      "parent": 0.01,
+      "gamma": 0.3,
+      "scaled": true,
+      "siblings": "biological",
+      "global": true
+    },
+    "decay": {
+      "name": "combined",
+      "beta": [
+        0.3,
+        0.7741935483870968,
+        0.3870967741935484,
+        0.1935483870967742,
+        0.0967741935483871,
+        0.04838709677419355
+      ],
+      "parent": [
+        0.016129032258064516,
+        0.03225806451612903,
+        0.06451612903225806,
+        0.12903225806451613,
+        0.25806451612903225
+      ],
+      "gamma": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "adaptive": true,
+      "table": "hybrid",
+      "kind": "decay",
+      "global": true
+    },
+    "nucleus": {
+      "name": "vote_potts_2",
+      "unary": "vote",
+      "table": "potts",
+      "beta": 2.0,
+      "area_weight": 0,
+      "kind": "nucleus",
+      "global": true
+    },
+    "count": {
+      "name": "vote_count_model_0.25",
+      "mode": "count_model",
+      "unary": "vote",
+      "strength": 0.25,
+      "kind": "count",
+      "global": true
+    },
+    "presence": {
+      "name": "vote_presence_evidence_1",
+      "mode": "presence_evidence",
+      "unary": "vote",
+      "strength": 1.0,
+      "kind": "presence",
+      "global": true
+    },
+    "component": {
+      "strength": 2.0,
+      "limit": 65536,
+      "adaptive": false,
+      "name": "global_component",
+      "kind": "component",
+      "global": true
+    }
+  },
+  "split_sha256": "667d0f2cace5b590bf1a318814a9a8c5a214115a890067ca7468c8a51c6707c8",
+  "tables_sha256": "786f3c0271824f5f5deedd71501900965aede6d515c73c2dc019e5e7c118e6a3",
+  "development_sha256": "f7e4d2261843ed8cac25c15ce90dc596fdc2601464d1f6d5b34eee4fcc69d6df",
+  "script_sha256": "f0e95de13aee47456609bcd13135cf7c1b1afbd49acd61a457153aedb9348478"
+}

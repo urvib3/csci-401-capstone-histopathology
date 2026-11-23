@@ -1,0 +1,43 @@
+{
+  "cpu_reference_patch": 2475,
+  "max_probability_difference": 0.0,
+  "raw_argmax_disagreements": 0,
+  "instance_pixel_disagreements": 0,
+  "architecture_matches_original": true,
+  "all_dev_probabilities_valid": true,
+  "reference_backend": "cpu",
+  "cache_backend": "cpu",
+  "scope": "Independent repeat of original four-tile CPU inference for one development patch; all development probability arrays checked.",
+  "hierarchy_and_schedule_v1_equal": true,
+  "unscaled_biological_equals_v2": true,
+  "checkpoint_sha256_verified": true,
+  "frozen_hash_verified": true,
+  "script_hash_verified": true,
+  "test_confusions_recomputed": true,
+  "test_pixels_per_method": 6946816,
+  "per_patch_csv_rows": 2756,
+  "all_test_local_audits_pass": true,
+  "gt_nucleus_counts": {
+    "fit": [
+      956,
+      532,
+      974,
+      0,
+      307
+    ],
+    "dev": [
+      457,
+      190,
+      346,
+      0,
+      228
+    ],
+    "test": [
+      547,
+      869,
+      886,
+      0,
+      418
+    ]
+  }
+}

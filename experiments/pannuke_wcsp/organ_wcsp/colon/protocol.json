@@ -1,0 +1,2462 @@
+{
+  "seed": 20261122,
+  "grid": {
+    "pixel": [
+      {
+        "name": "pixel_0.05",
+        "kind": "pixel",
+        "beta": 0.05
+      },
+      {
+        "name": "pixel_0.1",
+        "kind": "pixel",
+        "beta": 0.1
+      },
+      {
+        "name": "pixel_0.15",
+        "kind": "pixel",
+        "beta": 0.15
+      },
+      {
+        "name": "pixel_0.3",
+        "kind": "pixel",
+        "beta": 0.3
+      },
+      {
+        "name": "pixel_0.5",
+        "kind": "pixel",
+        "beta": 0.5
+      }
+    ],
+    "hierarchy": [
+      {
+        "name": "hier_0.1_0.03_0",
+        "kind": "hierarchy",
+        "sibling": 0.1,
+        "parent": 0.03,
+        "gamma": 0
+      },
+      {
+        "name": "hier_0.1_0.03_0.1",
+        "kind": "hierarchy",
+        "sibling": 0.1,
+        "parent": 0.03,
+        "gamma": 0.1
+      },
+      {
+        "name": "hier_0.1_0.03_0.3",
+        "kind": "hierarchy",
+        "sibling": 0.1,
+        "parent": 0.03,
+        "gamma": 0.3
+      },
+      {
+        "name": "hier_0.1_0.03_1.0",
+        "kind": "hierarchy",
+        "sibling": 0.1,
+        "parent": 0.03,
+        "gamma": 1.0
+      },
+      {
+        "name": "hier_0.3_0.1_0",
+        "kind": "hierarchy",
+        "sibling": 0.3,
+        "parent": 0.1,
+        "gamma": 0
+      },
+      {
+        "name": "hier_0.3_0.1_0.1",
+        "kind": "hierarchy",
+        "sibling": 0.3,
+        "parent": 0.1,
+        "gamma": 0.1
+      },
+      {
+        "name": "hier_0.3_0.1_0.3",
+        "kind": "hierarchy",
+        "sibling": 0.3,
+        "parent": 0.1,
+        "gamma": 0.3
+      },
+      {
+        "name": "hier_0.3_0.1_1.0",
+        "kind": "hierarchy",
+        "sibling": 0.3,
+        "parent": 0.1,
+        "gamma": 1.0
+      },
+      {
+        "name": "hier_0.6_0.3_0",
+        "kind": "hierarchy",
+        "sibling": 0.6,
+        "parent": 0.3,
+        "gamma": 0
+      },
+      {
+        "name": "hier_0.6_0.3_0.1",
+        "kind": "hierarchy",
+        "sibling": 0.6,
+        "parent": 0.3,
+        "gamma": 0.1
+      },
+      {
+        "name": "hier_0.6_0.3_0.3",
+        "kind": "hierarchy",
+        "sibling": 0.6,
+        "parent": 0.3,
+        "gamma": 0.3
+      },
+      {
+        "name": "hier_0.6_0.3_1.0",
+        "kind": "hierarchy",
+        "sibling": 0.6,
+        "parent": 0.3,
+        "gamma": 1.0
+      }
+    ],
+    "scaling": [
+      {
+        "name": "scale_False_none_0.01",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.01,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "none"
+      },
+      {
+        "name": "scale_False_none_0.03",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.03,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "none"
+      },
+      {
+        "name": "scale_False_none_0.1",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.1,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "none"
+      },
+      {
+        "name": "scale_False_none_0.3",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.3,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "none"
+      },
+      {
+        "name": "scale_False_none_0.5",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.5,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "none"
+      },
+      {
+        "name": "scale_False_potts_0.01",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.01,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "potts"
+      },
+      {
+        "name": "scale_False_potts_0.03",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.03,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "potts"
+      },
+      {
+        "name": "scale_False_potts_0.1",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.1,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "potts"
+      },
+      {
+        "name": "scale_False_potts_0.3",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.3,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "potts"
+      },
+      {
+        "name": "scale_False_potts_0.5",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.5,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "potts"
+      },
+      {
+        "name": "scale_False_biological_0.01",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.01,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "biological"
+      },
+      {
+        "name": "scale_False_biological_0.03",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.03,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "biological"
+      },
+      {
+        "name": "scale_False_biological_0.1",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.1,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "biological"
+      },
+      {
+        "name": "scale_False_biological_0.3",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.3,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "biological"
+      },
+      {
+        "name": "scale_False_biological_0.5",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.5,
+        "gamma": 0.3,
+        "scaled": false,
+        "siblings": "biological"
+      },
+      {
+        "name": "scale_True_none_0.01",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.01,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "none"
+      },
+      {
+        "name": "scale_True_none_0.03",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.03,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "none"
+      },
+      {
+        "name": "scale_True_none_0.1",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.1,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "none"
+      },
+      {
+        "name": "scale_True_none_0.3",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.3,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "none"
+      },
+      {
+        "name": "scale_True_none_0.5",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.5,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "none"
+      },
+      {
+        "name": "scale_True_potts_0.01",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.01,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "potts"
+      },
+      {
+        "name": "scale_True_potts_0.03",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.03,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "potts"
+      },
+      {
+        "name": "scale_True_potts_0.1",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.1,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "potts"
+      },
+      {
+        "name": "scale_True_potts_0.3",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.3,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "potts"
+      },
+      {
+        "name": "scale_True_potts_0.5",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.5,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "potts"
+      },
+      {
+        "name": "scale_True_biological_0.01",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.01,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "biological"
+      },
+      {
+        "name": "scale_True_biological_0.03",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.03,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "biological"
+      },
+      {
+        "name": "scale_True_biological_0.1",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.1,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "biological"
+      },
+      {
+        "name": "scale_True_biological_0.3",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.3,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "biological"
+      },
+      {
+        "name": "scale_True_biological_0.5",
+        "kind": "scaling",
+        "sibling": 0.3,
+        "parent": 0.5,
+        "gamma": 0.3,
+        "scaled": true,
+        "siblings": "biological"
+      }
+    ],
+    "decay": [
+      {
+        "name": "parent_-1",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.25806451612903225,
+          0.12903225806451613,
+          0.06451612903225806,
+          0.03225806451612903,
+          0.016129032258064516
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "sibling_-1",
+        "beta": [
+          0.3,
+          0.7741935483870968,
+          0.3870967741935484,
+          0.1935483870967742,
+          0.0967741935483871,
+          0.04838709677419355
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "unary_-1",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.7741935483870968,
+          0.3870967741935484,
+          0.1935483870967742,
+          0.0967741935483871,
+          0.04838709677419355
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "parent_-0.5",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.17789414921811064,
+          0.1257901592455376,
+          0.08894707460905532,
+          0.0628950796227688,
+          0.04447353730452766
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "sibling_-0.5",
+        "beta": [
+          0.3,
+          0.5336824476543319,
+          0.3773704777366128,
+          0.26684122382716596,
+          0.1886852388683064,
+          0.13342061191358298
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "unary_-0.5",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.5336824476543319,
+          0.3773704777366128,
+          0.26684122382716596,
+          0.1886852388683064,
+          0.13342061191358298
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "parent_0.5",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.04447353730452766,
+          0.0628950796227688,
+          0.08894707460905532,
+          0.1257901592455376,
+          0.17789414921811064
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "sibling_0.5",
+        "beta": [
+          0.3,
+          0.13342061191358295,
+          0.18868523886830638,
+          0.2668412238271659,
+          0.37737047773661275,
+          0.5336824476543318
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "unary_0.5",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.13342061191358295,
+          0.18868523886830638,
+          0.2668412238271659,
+          0.37737047773661275,
+          0.5336824476543318
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "parent_1",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.016129032258064516,
+          0.03225806451612903,
+          0.06451612903225806,
+          0.12903225806451613,
+          0.25806451612903225
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "sibling_1",
+        "beta": [
+          0.3,
+          0.04838709677419355,
+          0.0967741935483871,
+          0.1935483870967742,
+          0.3870967741935484,
+          0.7741935483870968
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "unary_1",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.04838709677419355,
+          0.0967741935483871,
+          0.1935483870967742,
+          0.3870967741935484,
+          0.7741935483870968
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "parent_area",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.001466275659824047,
+          0.005865102639296188,
+          0.02346041055718475,
+          0.093841642228739,
+          0.375366568914956
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "parent_low",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.03,
+          0.03,
+          0.03,
+          0.03,
+          0.03
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "parent_high",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "sibling_low",
+        "beta": [
+          0.3,
+          0.075,
+          0.075,
+          0.075,
+          0.075,
+          0.075
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "unary_low",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.15,
+          0.15,
+          0.15,
+          0.15,
+          0.15
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "unary_adaptive",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "adaptive": true,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "unary_adaptive_fine",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.5336824476543319,
+          0.3773704777366128,
+          0.26684122382716596,
+          0.1886852388683064,
+          0.13342061191358298
+        ],
+        "adaptive": true,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "unary_adaptive_coarse",
+        "beta": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.13342061191358295,
+          0.18868523886830638,
+          0.2668412238271659,
+          0.37737047773661275,
+          0.5336824476543318
+        ],
+        "adaptive": true,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "decay_0.4",
+        "beta": [
+          0.3,
+          0.007680000000000001,
+          0.019200000000000005,
+          0.04800000000000001,
+          0.12,
+          0.3
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "decay_0.6",
+        "beta": [
+          0.3,
+          0.03888,
+          0.06479999999999998,
+          0.108,
+          0.18,
+          0.3
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      },
+      {
+        "name": "decay_0.8",
+        "beta": [
+          0.3,
+          0.12288000000000002,
+          0.15360000000000004,
+          0.19200000000000003,
+          0.24,
+          0.3
+        ],
+        "parent": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "adaptive": false,
+        "table": "hybrid",
+        "kind": "decay"
+      }
+    ],
+    "nucleus": [
+      {
+        "name": "nuc_vote_potts_0.1_0",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 0.1,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_vote_potts_0.1_0.25",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 0.1,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_vote_potts_0.1_0.75",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 0.1,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_vote_potts_0.25_0",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 0.25,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_vote_potts_0.25_0.25",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 0.25,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_vote_potts_0.25_0.75",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 0.25,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_vote_potts_0.5_0",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 0.5,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_vote_potts_0.5_0.25",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 0.5,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_vote_potts_0.5_0.75",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 0.5,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_vote_potts_1.0_0",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 1.0,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_vote_potts_1.0_0.25",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 1.0,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_vote_potts_1.0_0.75",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 1.0,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_vote_potts_2.0_0",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 2.0,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_vote_potts_2.0_0.25",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 2.0,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_vote_potts_2.0_0.75",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "potts",
+        "beta": 2.0,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_vote_hybrid_0.1_0",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 0.1,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_vote_hybrid_0.1_0.25",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 0.1,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_vote_hybrid_0.1_0.75",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 0.1,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_vote_hybrid_0.25_0",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 0.25,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_vote_hybrid_0.25_0.25",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 0.25,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_vote_hybrid_0.25_0.75",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 0.25,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_vote_hybrid_0.5_0",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 0.5,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_vote_hybrid_0.5_0.25",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 0.5,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_vote_hybrid_0.5_0.75",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 0.5,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_vote_hybrid_1.0_0",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 1.0,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_vote_hybrid_1.0_0.25",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 1.0,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_vote_hybrid_1.0_0.75",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 1.0,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_vote_hybrid_2.0_0",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 2.0,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_vote_hybrid_2.0_0.25",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 2.0,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_vote_hybrid_2.0_0.75",
+        "kind": "nucleus",
+        "unary": "vote",
+        "table": "hybrid",
+        "beta": 2.0,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_mean_potts_0.1_0",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 0.1,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_mean_potts_0.1_0.25",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 0.1,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_mean_potts_0.1_0.75",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 0.1,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_mean_potts_0.25_0",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 0.25,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_mean_potts_0.25_0.25",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 0.25,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_mean_potts_0.25_0.75",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 0.25,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_mean_potts_0.5_0",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 0.5,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_mean_potts_0.5_0.25",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 0.5,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_mean_potts_0.5_0.75",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 0.5,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_mean_potts_1.0_0",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 1.0,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_mean_potts_1.0_0.25",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 1.0,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_mean_potts_1.0_0.75",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 1.0,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_mean_potts_2.0_0",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 2.0,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_mean_potts_2.0_0.25",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 2.0,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_mean_potts_2.0_0.75",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "potts",
+        "beta": 2.0,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_mean_hybrid_0.1_0",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 0.1,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_mean_hybrid_0.1_0.25",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 0.1,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_mean_hybrid_0.1_0.75",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 0.1,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_mean_hybrid_0.25_0",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 0.25,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_mean_hybrid_0.25_0.25",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 0.25,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_mean_hybrid_0.25_0.75",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 0.25,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_mean_hybrid_0.5_0",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 0.5,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_mean_hybrid_0.5_0.25",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 0.5,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_mean_hybrid_0.5_0.75",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 0.5,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_mean_hybrid_1.0_0",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 1.0,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_mean_hybrid_1.0_0.25",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 1.0,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_mean_hybrid_1.0_0.75",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 1.0,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_mean_hybrid_2.0_0",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 2.0,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_mean_hybrid_2.0_0.25",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 2.0,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_mean_hybrid_2.0_0.75",
+        "kind": "nucleus",
+        "unary": "mean",
+        "table": "hybrid",
+        "beta": 2.0,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_log_mean_potts_0.1_0",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 0.1,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_log_mean_potts_0.1_0.25",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 0.1,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_log_mean_potts_0.1_0.75",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 0.1,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_log_mean_potts_0.25_0",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 0.25,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_log_mean_potts_0.25_0.25",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 0.25,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_log_mean_potts_0.25_0.75",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 0.25,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_log_mean_potts_0.5_0",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 0.5,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_log_mean_potts_0.5_0.25",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 0.5,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_log_mean_potts_0.5_0.75",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 0.5,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_log_mean_potts_1.0_0",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 1.0,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_log_mean_potts_1.0_0.25",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 1.0,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_log_mean_potts_1.0_0.75",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 1.0,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_log_mean_potts_2.0_0",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 2.0,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_log_mean_potts_2.0_0.25",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 2.0,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_log_mean_potts_2.0_0.75",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "potts",
+        "beta": 2.0,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_log_mean_hybrid_0.1_0",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 0.1,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_log_mean_hybrid_0.1_0.25",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 0.1,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_log_mean_hybrid_0.1_0.75",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 0.1,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_log_mean_hybrid_0.25_0",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 0.25,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_log_mean_hybrid_0.25_0.25",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 0.25,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_log_mean_hybrid_0.25_0.75",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 0.25,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_log_mean_hybrid_0.5_0",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 0.5,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_log_mean_hybrid_0.5_0.25",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 0.5,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_log_mean_hybrid_0.5_0.75",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 0.5,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_log_mean_hybrid_1.0_0",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 1.0,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_log_mean_hybrid_1.0_0.25",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 1.0,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_log_mean_hybrid_1.0_0.75",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 1.0,
+        "area_weight": 0.75
+      },
+      {
+        "name": "nuc_log_mean_hybrid_2.0_0",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 2.0,
+        "area_weight": 0
+      },
+      {
+        "name": "nuc_log_mean_hybrid_2.0_0.25",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 2.0,
+        "area_weight": 0.25
+      },
+      {
+        "name": "nuc_log_mean_hybrid_2.0_0.75",
+        "kind": "nucleus",
+        "unary": "log_mean",
+        "table": "hybrid",
+        "beta": 2.0,
+        "area_weight": 0.75
+      }
+    ],
+    "count": [
+      {
+        "name": "vote_count_model_0.25",
+        "kind": "count",
+        "unary": "vote",
+        "mode": "count_model",
+        "strength": 0.25
+      },
+      {
+        "name": "vote_count_model_0.5",
+        "kind": "count",
+        "unary": "vote",
+        "mode": "count_model",
+        "strength": 0.5
+      },
+      {
+        "name": "vote_count_model_1",
+        "kind": "count",
+        "unary": "vote",
+        "mode": "count_model",
+        "strength": 1
+      },
+      {
+        "name": "vote_count_model_2",
+        "kind": "count",
+        "unary": "vote",
+        "mode": "count_model",
+        "strength": 2
+      },
+      {
+        "name": "vote_count_model_4",
+        "kind": "count",
+        "unary": "vote",
+        "mode": "count_model",
+        "strength": 4
+      },
+      {
+        "name": "vote_count_blend_0.25",
+        "kind": "count",
+        "unary": "vote",
+        "mode": "count_blend",
+        "strength": 0.25
+      },
+      {
+        "name": "vote_count_blend_0.5",
+        "kind": "count",
+        "unary": "vote",
+        "mode": "count_blend",
+        "strength": 0.5
+      },
+      {
+        "name": "vote_count_blend_1",
+        "kind": "count",
+        "unary": "vote",
+        "mode": "count_blend",
+        "strength": 1
+      },
+      {
+        "name": "vote_count_blend_2",
+        "kind": "count",
+        "unary": "vote",
+        "mode": "count_blend",
+        "strength": 2
+      },
+      {
+        "name": "vote_count_blend_4",
+        "kind": "count",
+        "unary": "vote",
+        "mode": "count_blend",
+        "strength": 4
+      },
+      {
+        "name": "mean_count_model_0.25",
+        "kind": "count",
+        "unary": "mean",
+        "mode": "count_model",
+        "strength": 0.25
+      },
+      {
+        "name": "mean_count_model_0.5",
+        "kind": "count",
+        "unary": "mean",
+        "mode": "count_model",
+        "strength": 0.5
+      },
+      {
+        "name": "mean_count_model_1",
+        "kind": "count",
+        "unary": "mean",
+        "mode": "count_model",
+        "strength": 1
+      },
+      {
+        "name": "mean_count_model_2",
+        "kind": "count",
+        "unary": "mean",
+        "mode": "count_model",
+        "strength": 2
+      },
+      {
+        "name": "mean_count_model_4",
+        "kind": "count",
+        "unary": "mean",
+        "mode": "count_model",
+        "strength": 4
+      },
+      {
+        "name": "mean_count_blend_0.25",
+        "kind": "count",
+        "unary": "mean",
+        "mode": "count_blend",
+        "strength": 0.25
+      },
+      {
+        "name": "mean_count_blend_0.5",
+        "kind": "count",
+        "unary": "mean",
+        "mode": "count_blend",
+        "strength": 0.5
+      },
+      {
+        "name": "mean_count_blend_1",
+        "kind": "count",
+        "unary": "mean",
+        "mode": "count_blend",
+        "strength": 1
+      },
+      {
+        "name": "mean_count_blend_2",
+        "kind": "count",
+        "unary": "mean",
+        "mode": "count_blend",
+        "strength": 2
+      },
+      {
+        "name": "mean_count_blend_4",
+        "kind": "count",
+        "unary": "mean",
+        "mode": "count_blend",
+        "strength": 4
+      },
+      {
+        "name": "log_mean_count_model_0.25",
+        "kind": "count",
+        "unary": "log_mean",
+        "mode": "count_model",
+        "strength": 0.25
+      },
+      {
+        "name": "log_mean_count_model_0.5",
+        "kind": "count",
+        "unary": "log_mean",
+        "mode": "count_model",
+        "strength": 0.5
+      },
+      {
+        "name": "log_mean_count_model_1",
+        "kind": "count",
+        "unary": "log_mean",
+        "mode": "count_model",
+        "strength": 1
+      },
+      {
+        "name": "log_mean_count_model_2",
+        "kind": "count",
+        "unary": "log_mean",
+        "mode": "count_model",
+        "strength": 2
+      },
+      {
+        "name": "log_mean_count_model_4",
+        "kind": "count",
+        "unary": "log_mean",
+        "mode": "count_model",
+        "strength": 4
+      },
+      {
+        "name": "log_mean_count_blend_0.25",
+        "kind": "count",
+        "unary": "log_mean",
+        "mode": "count_blend",
+        "strength": 0.25
+      },
+      {
+        "name": "log_mean_count_blend_0.5",
+        "kind": "count",
+        "unary": "log_mean",
+        "mode": "count_blend",
+        "strength": 0.5
+      },
+      {
+        "name": "log_mean_count_blend_1",
+        "kind": "count",
+        "unary": "log_mean",
+        "mode": "count_blend",
+        "strength": 1
+      },
+      {
+        "name": "log_mean_count_blend_2",
+        "kind": "count",
+        "unary": "log_mean",
+        "mode": "count_blend",
+        "strength": 2
+      },
+      {
+        "name": "log_mean_count_blend_4",
+        "kind": "count",
+        "unary": "log_mean",
+        "mode": "count_blend",
+        "strength": 4
+      }
+    ],
+    "presence": [
+      {
+        "name": "vote_presence_0.25",
+        "kind": "presence",
+        "unary": "vote",
+        "mode": "presence",
+        "strength": 0.25
+      },
+      {
+        "name": "vote_presence_0.5",
+        "kind": "presence",
+        "unary": "vote",
+        "mode": "presence",
+        "strength": 0.5
+      },
+      {
+        "name": "vote_presence_1",
+        "kind": "presence",
+        "unary": "vote",
+        "mode": "presence",
+        "strength": 1
+      },
+      {
+        "name": "vote_presence_2",
+        "kind": "presence",
+        "unary": "vote",
+        "mode": "presence",
+        "strength": 2
+      },
+      {
+        "name": "vote_presence_4",
+        "kind": "presence",
+        "unary": "vote",
+        "mode": "presence",
+        "strength": 4
+      },
+      {
+        "name": "vote_presence_evidence_0.25",
+        "kind": "presence",
+        "unary": "vote",
+        "mode": "presence_evidence",
+        "strength": 0.25
+      },
+      {
+        "name": "vote_presence_evidence_0.5",
+        "kind": "presence",
+        "unary": "vote",
+        "mode": "presence_evidence",
+        "strength": 0.5
+      },
+      {
+        "name": "vote_presence_evidence_1",
+        "kind": "presence",
+        "unary": "vote",
+        "mode": "presence_evidence",
+        "strength": 1
+      },
+      {
+        "name": "vote_presence_evidence_2",
+        "kind": "presence",
+        "unary": "vote",
+        "mode": "presence_evidence",
+        "strength": 2
+      },
+      {
+        "name": "vote_presence_evidence_4",
+        "kind": "presence",
+        "unary": "vote",
+        "mode": "presence_evidence",
+        "strength": 4
+      },
+      {
+        "name": "mean_presence_0.25",
+        "kind": "presence",
+        "unary": "mean",
+        "mode": "presence",
+        "strength": 0.25
+      },
+      {
+        "name": "mean_presence_0.5",
+        "kind": "presence",
+        "unary": "mean",
+        "mode": "presence",
+        "strength": 0.5
+      },
+      {
+        "name": "mean_presence_1",
+        "kind": "presence",
+        "unary": "mean",
+        "mode": "presence",
+        "strength": 1
+      },
+      {
+        "name": "mean_presence_2",
+        "kind": "presence",
+        "unary": "mean",
+        "mode": "presence",
+        "strength": 2
+      },
+      {
+        "name": "mean_presence_4",
+        "kind": "presence",
+        "unary": "mean",
+        "mode": "presence",
+        "strength": 4
+      },
+      {
+        "name": "mean_presence_evidence_0.25",
+        "kind": "presence",
+        "unary": "mean",
+        "mode": "presence_evidence",
+        "strength": 0.25
+      },
+      {
+        "name": "mean_presence_evidence_0.5",
+        "kind": "presence",
+        "unary": "mean",
+        "mode": "presence_evidence",
+        "strength": 0.5
+      },
+      {
+        "name": "mean_presence_evidence_1",
+        "kind": "presence",
+        "unary": "mean",
+        "mode": "presence_evidence",
+        "strength": 1
+      },
+      {
+        "name": "mean_presence_evidence_2",
+        "kind": "presence",
+        "unary": "mean",
+        "mode": "presence_evidence",
+        "strength": 2
+      },
+      {
+        "name": "mean_presence_evidence_4",
+        "kind": "presence",
+        "unary": "mean",
+        "mode": "presence_evidence",
+        "strength": 4
+      },
+      {
+        "name": "log_mean_presence_0.25",
+        "kind": "presence",
+        "unary": "log_mean",
+        "mode": "presence",
+        "strength": 0.25
+      },
+      {
+        "name": "log_mean_presence_0.5",
+        "kind": "presence",
+        "unary": "log_mean",
+        "mode": "presence",
+        "strength": 0.5
+      },
+      {
+        "name": "log_mean_presence_1",
+        "kind": "presence",
+        "unary": "log_mean",
+        "mode": "presence",
+        "strength": 1
+      },
+      {
+        "name": "log_mean_presence_2",
+        "kind": "presence",
+        "unary": "log_mean",
+        "mode": "presence",
+        "strength": 2
+      },
+      {
+        "name": "log_mean_presence_4",
+        "kind": "presence",
+        "unary": "log_mean",
+        "mode": "presence",
+        "strength": 4
+      },
+      {
+        "name": "log_mean_presence_evidence_0.25",
+        "kind": "presence",
+        "unary": "log_mean",
+        "mode": "presence_evidence",
+        "strength": 0.25
+      },
+      {
+        "name": "log_mean_presence_evidence_0.5",
+        "kind": "presence",
+        "unary": "log_mean",
+        "mode": "presence_evidence",
+        "strength": 0.5
+      },
+      {
+        "name": "log_mean_presence_evidence_1",
+        "kind": "presence",
+        "unary": "log_mean",
+        "mode": "presence_evidence",
+        "strength": 1
+      },
+      {
+        "name": "log_mean_presence_evidence_2",
+        "kind": "presence",
+        "unary": "log_mean",
+        "mode": "presence_evidence",
+        "strength": 2
+      },
+      {
+        "name": "log_mean_presence_evidence_4",
+        "kind": "presence",
+        "unary": "log_mean",
+        "mode": "presence_evidence",
+        "strength": 4
+      }
+    ],
+    "component": [
+      {
+        "name": "component_zero",
+        "kind": "component",
+        "strength": 0,
+        "limit": 256,
+        "adaptive": false
+      },
+      {
+        "name": "component_0.1_128_False",
+        "kind": "component",
+        "strength": 0.1,
+        "limit": 128,
+        "adaptive": false
+      },
+      {
+        "name": "component_0.1_128_True",
+        "kind": "component",
+        "strength": 0.1,
+        "limit": 128,
+        "adaptive": true
+      },
+      {
+        "name": "component_0.1_256_False",
+        "kind": "component",
+        "strength": 0.1,
+        "limit": 256,
+        "adaptive": false
+      },
+      {
+        "name": "component_0.1_256_True",
+        "kind": "component",
+        "strength": 0.1,
+        "limit": 256,
+        "adaptive": true
+      },
+      {
+        "name": "component_0.1_65536_False",
+        "kind": "component",
+        "strength": 0.1,
+        "limit": 65536,
+        "adaptive": false
+      },
+      {
+        "name": "component_0.1_65536_True",
+        "kind": "component",
+        "strength": 0.1,
+        "limit": 65536,
+        "adaptive": true
+      },
+      {
+        "name": "component_0.25_128_False",
+        "kind": "component",
+        "strength": 0.25,
+        "limit": 128,
+        "adaptive": false
+      },
+      {
+        "name": "component_0.25_128_True",
+        "kind": "component",
+        "strength": 0.25,
+        "limit": 128,
+        "adaptive": true
+      },
+      {
+        "name": "component_0.25_256_False",
+        "kind": "component",
+        "strength": 0.25,
+        "limit": 256,
+        "adaptive": false
+      },
+      {
+        "name": "component_0.25_256_True",
+        "kind": "component",
+        "strength": 0.25,
+        "limit": 256,
+        "adaptive": true
+      },
+      {
+        "name": "component_0.25_65536_False",
+        "kind": "component",
+        "strength": 0.25,
+        "limit": 65536,
+        "adaptive": false
+      },
+      {
+        "name": "component_0.25_65536_True",
+        "kind": "component",
+        "strength": 0.25,
+        "limit": 65536,
+        "adaptive": true
+      },
+      {
+        "name": "component_0.5_128_False",
+        "kind": "component",
+        "strength": 0.5,
+        "limit": 128,
+        "adaptive": false
+      },
+      {
+        "name": "component_0.5_128_True",
+        "kind": "component",
+        "strength": 0.5,
+        "limit": 128,
+        "adaptive": true
+      },
+      {
+        "name": "component_0.5_256_False",
+        "kind": "component",
+        "strength": 0.5,
+        "limit": 256,
+        "adaptive": false
+      },
+      {
+        "name": "component_0.5_256_True",
+        "kind": "component",
+        "strength": 0.5,
+        "limit": 256,
+        "adaptive": true
+      },
+      {
+        "name": "component_0.5_65536_False",
+        "kind": "component",
+        "strength": 0.5,
+        "limit": 65536,
+        "adaptive": false
+      },
+      {
+        "name": "component_0.5_65536_True",
+        "kind": "component",
+        "strength": 0.5,
+        "limit": 65536,
+        "adaptive": true
+      },
+      {
+        "name": "component_1_128_False",
+        "kind": "component",
+        "strength": 1,
+        "limit": 128,
+        "adaptive": false
+      },
+      {
+        "name": "component_1_128_True",
+        "kind": "component",
+        "strength": 1,
+        "limit": 128,
+        "adaptive": true
+      },
+      {
+        "name": "component_1_256_False",
+        "kind": "component",
+        "strength": 1,
+        "limit": 256,
+        "adaptive": false
+      },
+      {
+        "name": "component_1_256_True",
+        "kind": "component",
+        "strength": 1,
+        "limit": 256,
+        "adaptive": true
+      },
+      {
+        "name": "component_1_65536_False",
+        "kind": "component",
+        "strength": 1,
+        "limit": 65536,
+        "adaptive": false
+      },
+      {
+        "name": "component_1_65536_True",
+        "kind": "component",
+        "strength": 1,
+        "limit": 65536,
+        "adaptive": true
+      },
+      {
+        "name": "component_2_128_False",
+        "kind": "component",
+        "strength": 2,
+        "limit": 128,
+        "adaptive": false
+      },
+      {
+        "name": "component_2_128_True",
+        "kind": "component",
+        "strength": 2,
+        "limit": 128,
+        "adaptive": true
+      },
+      {
+        "name": "component_2_256_False",
+        "kind": "component",
+        "strength": 2,
+        "limit": 256,
+        "adaptive": false
+      },
+      {
+        "name": "component_2_256_True",
+        "kind": "component",
+        "strength": 2,
+        "limit": 256,
+        "adaptive": true
+      },
+      {
+        "name": "component_2_65536_False",
+        "kind": "component",
+        "strength": 2,
+        "limit": 65536,
+        "adaptive": false
+      },
+      {
+        "name": "component_2_65536_True",
+        "kind": "component",
+        "strength": 2,
+        "limit": 65536,
+        "adaptive": true
+      }
+    ]
+  },
+  "hierarchy_dev_ids": [
+    2475,
+    2489,
+    1599,
+    1303,
+    739,
+    1580,
+    1665,
+    686,
+    756,
+    755,
+    1662,
+    1717,
+    1629,
+    2512,
+    2458,
+    713,
+    1322,
+    2508,
+    2471,
+    1691,
+    1609,
+    2440,
+    2444,
+    1752,
+    2472,
+    1620,
+    719,
+    1722,
+    2436,
+    1331,
+    1711,
+    2442,
+    2509,
+    743,
+    1328,
+    1635,
+    759,
+    769,
+    758,
+    1712,
+    697,
+    1582,
+    1803,
+    1675,
+    1319,
+    2443,
+    1649,
+    1696,
+    1579,
+    2470,
+    1692,
+    1302
+  ],
+  "hierarchy_subset_reason": "All 52 development patches for every family. A 12-patch timing pilot showed full development was affordable; pilot outcomes were superseded before freezing and test.",
+  "test_count": 106,
+  "bootstrap_replicates": 5000,
+  "zero_union": "IoU zero, including absent Dead; fixed five-class mean",
+  "global_reference": "Original learned priors/tables retained. Pixel beta is global development-selected 0.15. Hierarchy uses original V1 or V2 matching the selected version. Scaling uses original calibrated scaled-biological config. Decay uses original combined schedule.",
+  "selection": "Highest pooled biological mIoU; within 0.0001 use deterministic simplicity key.",
+  "split_sha256": "667d0f2cace5b590bf1a318814a9a8c5a214115a890067ca7468c8a51c6707c8"
+}
