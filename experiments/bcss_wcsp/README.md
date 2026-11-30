@@ -313,6 +313,44 @@ Run the WCSP package tests from the repository root:
 python -m pytest tests/wcsp
 ```
 
+## November 29 full-validation follow-up and presentation evidence
+
+The [latest portable result bundle](results/full512_20261129/README.md)
+collects the completed 40-setting development study and the fixed-choice
+full-validation follow-up. The November 23 snapshot remains the historical
+record used in Deliverable 7. The newer bundle records completion explicitly;
+an incomplete arm has no aggregate accuracy.
+
+The selected follow-up arms are presence gamma=4000 with mu=1 and connected
+region moves with mu=0. Both are compared with uncapped mu=0/1 controls on
+the same 3,229 scored full-512 validation tiles (799 additional tiles are
+wholly ignored). This reuses the original probabilities and fit-only prior,
+without inference or retraining. Validation was previously inspected, so
+these are exploratory follow-up evaluations rather than a new unseen test.
+
+The final three dev settings failed because an upstream pull changed five
+source files covered by the frozen protocol. The
+[runtime recovery helper](multiscale/frozen_runtime.py) restores their exact
+recorded contents from commit `476d1b9` inside an ignored isolated runtime.
+It checks every recovered source/fit hash and leaves the working checkout
+intact. Resuming an old run never relaxes its source checks.
+
+```bash
+python experiments/bcss_wcsp/multiscale/frozen_runtime.py
+bash experiments/bcss_wcsp/slurm/submit_followup.sh
+squeue --clusters=discovery -u "$USER"
+```
+
+These jobs use Discovery, account `dilkina_1463`, partition `main`.
+The validation array has 128 tasks, eight single-thread workers per task,
+and at most 64 tasks concurrently (512 CPUs, subject to scheduler priority).
+Its dependent report exports JSON, per-tile confusion matrices and a
+presentation table. Check `data/fullres_followup_val_20261129/jobs.json` for
+submission IDs. Exact replay needs the cached validation inputs identified
+by the protocol hashes. The 185 dev input tiles and the selected
+[full-resolution checkpoint](../../models/bcss_fullres_unet/README.md) use
+Git LFS; the model directory also contains its training settings and log.
+
 ## Repository map
 
 - [`configs/`](configs/): experiment configurations

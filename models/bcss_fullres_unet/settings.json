@@ -1,0 +1,20 @@
+{
+  "architecture": "fullres",
+  "field": "full",
+  "pairwise_weight": 0.0,
+  "table": "handwritten",
+  "epochs": 10,
+  "batch": 4,
+  "workers": 8,
+  "threads": 4,
+  "lr": 0.0001,
+  "head_lr": 0.001,
+  "width": 32,
+  "seed": 0,
+  "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+  "weights": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+  "out": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/outputs/tonight/full512",
+  "device": "cuda",
+  "limit_steps": 0,
+  "limit_dev": 0
+}

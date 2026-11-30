@@ -2,6 +2,10 @@
 
 [← Back to Deliverable 7](deliverable_7.md)
 
+This page preserves the November 23 snapshot. For the completed development
+sweep and November 29 fixed-choice validation follow-up, use the
+[current presentation evidence](../experiments/bcss_wcsp/results/full512_20261129/README.md).
+
 <!-- BEGIN FULL512 BCSS -->
 ## BCSS full-resolution correction experiments
 

@@ -4,6 +4,9 @@
 
 *November 23, 2026 · PanNuke (cell nuclei) and BCSS (tissue regions)*
 
+For updated full-resolution BCSS results after this snapshot, see the
+[presentation evidence and fixed-choice validation follow-up](../experiments/bcss_wcsp/results/full512_20261129/README.md).
+
 ---
 
 ## Recap of results

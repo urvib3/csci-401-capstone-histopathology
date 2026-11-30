@@ -44,8 +44,9 @@ checkpoint `last.pt` is not included; `best.pt` is the selected inference model.
   preserves the epoch metrics. Adapt absolute paths when reproducing training.
 - Data: preparation version 2, 0.25 MPP, 7,768 fit / 1,012 dev / 4,028 val
   tiles from the 151 BCSS ROIs, hospital-held-out train/val split.
-  These are development-selected weights; no new held-out validation score
-  is claimed for this model.
+  These are development-selected weights. The original frozen full-validation
+  evaluation scored 0.670665 raw U-Net mIoU; see the
+  [full-resolution results](../../experiments/bcss_wcsp/results/full512_20261123/validation.json).
 - Native model channels: tumor, stroma, inflammatory, necrosis, other.
   The WCSP adapter reorders probabilities to neoplastic, inflammatory,
   connective, dead, healthy (the last label represents BCSS "other").
@@ -78,7 +79,7 @@ its official pretrained weights if they are not cached, then loads this
 fine-tuned checkpoint. Its optional `weights=` argument can point to an
 existing `fcn_resnet50_unet-bcss.pth` to avoid that download.
 
-The running [full-resolution multiscale sweep](../../experiments/bcss_wcsp/multiscale/FULLRES.md)
+The completed [full-resolution multiscale sweep](../../experiments/bcss_wcsp/multiscale/FULLRES.md)
 uses the byte-identical original local file at
 `data/outputs/tonight/full512/best.pt`. That directory is ignored by Git.
 To use unchanged experiment configs in a new checkout, restore that path:

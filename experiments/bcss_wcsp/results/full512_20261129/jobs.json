@@ -1,0 +1,13 @@
+{
+  "created": "2026-11-30T07:20:16.316083+00:00",
+  "cluster": "discovery",
+  "dev": "15114000",
+  "smoke": "15114012",
+  "validation": "15117903",
+  "report": "15118105",
+  "validation_tasks": 128,
+  "workers_per_task": 8,
+  "maximum_concurrent_tasks": 64,
+  "maximum_cpus": 512,
+  "notes": "All dev resume tasks and smoke completed before validation submission; original afterok submission rejected because the completed smoke job aged out of active dependency records."
+}

@@ -1,0 +1,5607 @@
+{
+  "created": "2026-11-23T06:45:38.423863+00:00",
+  "split": "dev",
+  "source_root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/fullres_multiscale_20261115",
+  "source_protocol_sha256": "ee338fccee9ec1e2a0d2a42334b636e9e6bbfe7408f6256387ba60a3fda56178",
+  "model_sha256": "9cceca988b77f0b08b276a7dac0d8ee83e9574e922fe93bfdddb8d6759fd8e17",
+  "samples": [
+    {
+      "index": 0,
+      "position": 0,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_0_0_size512",
+      "roi": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055",
+      "hospital": "A1",
+      "sha256": "8d192091cdc7d3de869ea314fd11db1cb8aab6ce0a9baf6e280997ae254ca248"
+    },
+    {
+      "index": 1,
+      "position": 5,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_0_3072_size512",
+      "roi": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055",
+      "hospital": "A1",
+      "sha256": "68e40327b5a3d4fd921ebb66e6249b02534dfc88861adda3546bf65ea48fe6d9"
+    },
+    {
+      "index": 2,
+      "position": 10,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_1024_2048_size512",
+      "roi": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055",
+      "hospital": "A1",
+      "sha256": "b5f98439990b8368006a720ffb168d64eca392cf7a5e7c3f0447dafd8acd2253"
+    },
+    {
+      "index": 3,
+      "position": 15,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_1536_1024_size512",
+      "roi": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055",
+      "hospital": "A1",
+      "sha256": "6fa98efcfdb54c11b193b9c7d9bcad0a8640f4491359860068c3e43b2b6a0438"
+    },
+    {
+      "index": 4,
+      "position": 20,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_1536_512_size512",
+      "roi": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055",
+      "hospital": "A1",
+      "sha256": "75b26fb9e654112b40ab3ab055907d6342eac1df5ed12e9450316de4958a1a13"
+    },
+    {
+      "index": 5,
+      "position": 25,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_2048_2560_size512",
+      "roi": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055",
+      "hospital": "A1",
+      "sha256": "0055e41d99c8a334101a6fe2214f4d1f30ecf3089a12d4876e4690c0d1ff7cb6"
+    },
+    {
+      "index": 6,
+      "position": 30,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_512_1536_size512",
+      "roi": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055",
+      "hospital": "A1",
+      "sha256": "8bf077d55d8eeaeb9360579cffc903699cb8f09516d172fc874da5f600638ef3"
+    },
+    {
+      "index": 7,
+      "position": 36,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_0_1024_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "5ed76994ec0c76b6929c8beea255f96b83614ee1854e2024289e31c03ff96710"
+    },
+    {
+      "index": 8,
+      "position": 41,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_0_3584_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "be0f6cdc44ab197ad8f5ee19749888fda1a71ecbbec0f467c9e77ab60cae86f9"
+    },
+    {
+      "index": 9,
+      "position": 46,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_0_5632_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "0615f20bf9680b84d4e3ea0ae14017867e043ed7ac0cf199afebc63dc183e1dc"
+    },
+    {
+      "index": 10,
+      "position": 51,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_1024_2560_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "66844a41ec1ab4be8632d185be1ba53f300337e989f3f93b247c7c238167abea"
+    },
+    {
+      "index": 11,
+      "position": 56,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_1024_5120_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "71a48b29559ae353b865e969f18f80ed85862c3b9b8ca2f21ac4c76c816b244f"
+    },
+    {
+      "index": 12,
+      "position": 61,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_1536_1536_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "0643e1fd1eaf194970067689a34a9b3b7c75f707a53602ca0ca7f9dfee841445"
+    },
+    {
+      "index": 13,
+      "position": 66,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_1536_4096_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "2595d0aff8a0094c2cc6666ba7e46dd0950e1c177a0e6469f0a2f2fdc0825b03"
+    },
+    {
+      "index": 14,
+      "position": 71,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_2048_0_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "70c3a2cd4290b6aceb36e07e1277911d2877c219ab474f783768e36c849ca5db"
+    },
+    {
+      "index": 15,
+      "position": 76,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_2048_3072_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "a6d4a760ab998dae4c49e8b013c2b00eee99f45ba64386b17c698f86d19bd6b8"
+    },
+    {
+      "index": 16,
+      "position": 81,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_2048_512_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "44f09fb925bd6e31698cf0469bf96f08394aad0afc71886c37389509a8d42f6a"
+    },
+    {
+      "index": 17,
+      "position": 86,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_2560_2048_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "a55c0e4f7f9913e386e195fc8caba2214068ea0d87db683f10bb704ce6c45003"
+    },
+    {
+      "index": 18,
+      "position": 91,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_2560_4608_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "5b1f04a9e8fcb57230ba02d806705f327947e6f31020a4c5f1f0e0649adf8f15"
+    },
+    {
+      "index": 19,
+      "position": 97,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_3072_1536_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "4ac6f8a153b48fa6d02bb0f01b6b49cca80b8a4cbaed9058775d5660b348dfdc"
+    },
+    {
+      "index": 20,
+      "position": 102,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_3072_4096_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "69534a2a3532474f6344b57300b8d80eae69f050e1e34f8421ef1977815d9e75"
+    },
+    {
+      "index": 21,
+      "position": 107,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_3584_0_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "2de24596dd931d702dd4ff65646abac6b8e48316401dff06327dec3ef9e1cf65"
+    },
+    {
+      "index": 22,
+      "position": 112,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_3584_3072_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "5804b118958aa01ac537cd48f03e79c263f7c86a2741a0262fd22aa57398c4b8"
+    },
+    {
+      "index": 23,
+      "position": 117,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_3584_512_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "f9da899af517070e4d554d515e3b53029143bb43ba48217e7d7ca7cd5488a5e7"
+    },
+    {
+      "index": 24,
+      "position": 122,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_4096_2048_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "27f167d26567892e50c053e95291f1cd179464812256c29e9c0e209083290302"
+    },
+    {
+      "index": 25,
+      "position": 127,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_4096_4608_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "682cdc14b7533af9dd6a8bd9a75d6ff123352f9b5ae07c9d20585f8104923320"
+    },
+    {
+      "index": 26,
+      "position": 132,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_4608_1024_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "4adebcbc61553357b890a0d62c7969a42fba4f6d9b4809d91a797164b7ba8c93"
+    },
+    {
+      "index": 27,
+      "position": 137,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_4608_3584_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "ccfd1c2af6836835df48ab6a23b18fc32ba4e235a91b785d3fa3d26d7183b850"
+    },
+    {
+      "index": 28,
+      "position": 142,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_4608_5632_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "7afa4785b79c0c4eb4445e78d2b6784fa6dbd06965afcd0862f16c6f34d983e1"
+    },
+    {
+      "index": 29,
+      "position": 147,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_512_2560_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "9ea5d902aeebf3943b811878530d27ec7268b2687b207c864b036b2b94e8aee7"
+    },
+    {
+      "index": 30,
+      "position": 152,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_512_5120_size512",
+      "roi": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274",
+      "hospital": "A2",
+      "sha256": "228719e6d44b3fc104542d0d51c5d363c56da472f831f96a76c23b3e23d6f91d"
+    },
+    {
+      "index": 31,
+      "position": 157,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_0_1536_size512",
+      "roi": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931",
+      "hospital": "A2",
+      "sha256": "3093881060220bcfe98a380b4e778df893043ead98ed20a23d75e9fdb52c9ba6"
+    },
+    {
+      "index": 32,
+      "position": 163,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_0_4608_size512",
+      "roi": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931",
+      "hospital": "A2",
+      "sha256": "4f7b520b2fbb522b91503fdb2ea891c5ca31376a6f3dc238649941b791e62203"
+    },
+    {
+      "index": 33,
+      "position": 168,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_1024_1536_size512",
+      "roi": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931",
+      "hospital": "A2",
+      "sha256": "a4e840fc8a19c81a0e1e95990e66817b35b4de32a9ca7e54079b7f4fdef30cc3"
+    },
+    {
+      "index": 34,
+      "position": 173,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_1024_4096_size512",
+      "roi": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931",
+      "hospital": "A2",
+      "sha256": "4ba41a8103e8a547e8c798a1ffc77a866ffba8cf7779c2fd288aed40b8e6e0a4"
+    },
+    {
+      "index": 35,
+      "position": 178,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_1536_1024_size512",
+      "roi": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931",
+      "hospital": "A2",
+      "sha256": "1c01823859f62184fdce614f8531b5a5c1af900896be4e38c6b5d0b0bfc0be3d"
+    },
+    {
+      "index": 36,
+      "position": 183,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_1536_3584_size512",
+      "roi": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931",
+      "hospital": "A2",
+      "sha256": "52b2fc9484c3e98cb9c891e0447acd362eab2ee83c522a36759a9b86558793d6"
+    },
+    {
+      "index": 37,
+      "position": 188,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_2048_0_size512",
+      "roi": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931",
+      "hospital": "A2",
+      "sha256": "8f1606b32516790175a6556258348ce120d36e6fe257d8021988114612b0ff94"
+    },
+    {
+      "index": 38,
+      "position": 193,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_2048_3072_size512",
+      "roi": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931",
+      "hospital": "A2",
+      "sha256": "c95335c6796472f8012b2e5839f44ddfa960844a1d40603f9c70092b0d7c168f"
+    },
+    {
+      "index": 39,
+      "position": 198,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_2048_512_size512",
+      "roi": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931",
+      "hospital": "A2",
+      "sha256": "48b2f154fa80a34c339685706514d6c8ff37d7e861751ace26a14c870c04a895"
+    },
+    {
+      "index": 40,
+      "position": 203,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_2560_2560_size512",
+      "roi": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931",
+      "hospital": "A2",
+      "sha256": "8c8d91456fbb9abaceaf5b5ac4c74f3097eb22a550f9af5c410174d307d1cdce"
+    },
+    {
+      "index": 41,
+      "position": 208,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_2560_5120_size512",
+      "roi": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931",
+      "hospital": "A2",
+      "sha256": "480029602bf68a0999e27e3f67fdb0038813264d93abcc5a6958e2725750e2e2"
+    },
+    {
+      "index": 42,
+      "position": 213,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_512_2048_size512",
+      "roi": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931",
+      "hospital": "A2",
+      "sha256": "b3785043e6324ea51d816aa2eeabf852901bf09fd0138718d22d02105f298d9a"
+    },
+    {
+      "index": 43,
+      "position": 218,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_512_4608_size512",
+      "roi": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931",
+      "hospital": "A2",
+      "sha256": "cb6fd983992c5099f5807fca047896b332166e7053e0ece372eb17db6932c856"
+    },
+    {
+      "index": 44,
+      "position": 224,
+      "id": "TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0_0_2048_size512",
+      "roi": "TCGA-A7-A26I-DX1_xmin9689_ymin25668",
+      "hospital": "A7",
+      "sha256": "817f4f9bbf35be3a708e1d68cb0541d5abb644a1b47dcf6117a029f630d89a18"
+    },
+    {
+      "index": 45,
+      "position": 229,
+      "id": "TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0_1024_1024_size512",
+      "roi": "TCGA-A7-A26I-DX1_xmin9689_ymin25668",
+      "hospital": "A7",
+      "sha256": "cbd3d9a36266f0737c75abc8b0819ae883b3ed1a51796800fe5dd8fb687dad29"
+    },
+    {
+      "index": 46,
+      "position": 234,
+      "id": "TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0_1024_512_size512",
+      "roi": "TCGA-A7-A26I-DX1_xmin9689_ymin25668",
+      "hospital": "A7",
+      "sha256": "876a0518b42844a8dd7b0e9687467ceba02ecef721656a557ba5add707cde137"
+    },
+    {
+      "index": 47,
+      "position": 239,
+      "id": "TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0_1536_2560_size512",
+      "roi": "TCGA-A7-A26I-DX1_xmin9689_ymin25668",
+      "hospital": "A7",
+      "sha256": "42d1d38ea3c039794552b1b4e2c3582524dc5d2e17dfb060f0934983308210af"
+    },
+    {
+      "index": 48,
+      "position": 244,
+      "id": "TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0_2048_1536_size512",
+      "roi": "TCGA-A7-A26I-DX1_xmin9689_ymin25668",
+      "hospital": "A7",
+      "sha256": "caf1844d3de2b59f5af166da796415343bab638f5b058bd32b8d2de2c041c95e"
+    },
+    {
+      "index": 49,
+      "position": 249,
+      "id": "TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0_512_0_size512",
+      "roi": "TCGA-A7-A26I-DX1_xmin9689_ymin25668",
+      "hospital": "A7",
+      "sha256": "d6f1c20fccf164db1f1286a7b383dea1c2a0630bbc27f33fe995c7caeed0550e"
+    },
+    {
+      "index": 50,
+      "position": 254,
+      "id": "TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0_512_3072_size512",
+      "roi": "TCGA-A7-A26I-DX1_xmin9689_ymin25668",
+      "hospital": "A7",
+      "sha256": "45b5593902e0c785d53ea84fd2c0261426fbfcb11975893182a1ed18d47610b6"
+    },
+    {
+      "index": 51,
+      "position": 259,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_0_2048_size512",
+      "roi": "TCGA-A8-A07O-DX1_xmin11777_ymin16227",
+      "hospital": "A8",
+      "sha256": "b2e6c877afb838fc7a0ed168ce9b461b1f299bbfeaacf6bb6292690f757a764b"
+    },
+    {
+      "index": 52,
+      "position": 264,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_0_4608_size512",
+      "roi": "TCGA-A8-A07O-DX1_xmin11777_ymin16227",
+      "hospital": "A8",
+      "sha256": "159d3feda53645af0b2ab9935c8cba786b983eadf779eba9ef93429a5ccd3816"
+    },
+    {
+      "index": 53,
+      "position": 269,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_1024_1536_size512",
+      "roi": "TCGA-A8-A07O-DX1_xmin11777_ymin16227",
+      "hospital": "A8",
+      "sha256": "98e08b7ca9b24371cba096ca376e4306168d51ed1969d7903297da8142b04ca4"
+    },
+    {
+      "index": 54,
+      "position": 274,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_1024_4096_size512",
+      "roi": "TCGA-A8-A07O-DX1_xmin11777_ymin16227",
+      "hospital": "A8",
+      "sha256": "031092a60346d5b396819e8c863a8283167fdb6b6ae261e426cdc38f6202533e"
+    },
+    {
+      "index": 55,
+      "position": 279,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_1536_1024_size512",
+      "roi": "TCGA-A8-A07O-DX1_xmin11777_ymin16227",
+      "hospital": "A8",
+      "sha256": "d9924b1545760a683061ac315abaa9b303c6aaf0aa01b008b33932c911f192df"
+    },
+    {
+      "index": 56,
+      "position": 285,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_1536_4096_size512",
+      "roi": "TCGA-A8-A07O-DX1_xmin11777_ymin16227",
+      "hospital": "A8",
+      "sha256": "dd933a527e85fb49d4336d4d804ce9cdfff06c907dbeca080408811cb64e7ca1"
+    },
+    {
+      "index": 57,
+      "position": 290,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_2048_1024_size512",
+      "roi": "TCGA-A8-A07O-DX1_xmin11777_ymin16227",
+      "hospital": "A8",
+      "sha256": "50a138af5bdc5eee16a54b9f129bef0cf170ca4d283ad29729ccd19e9557b994"
+    },
+    {
+      "index": 58,
+      "position": 295,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_2048_3584_size512",
+      "roi": "TCGA-A8-A07O-DX1_xmin11777_ymin16227",
+      "hospital": "A8",
+      "sha256": "2108d87cd6936ae55264df081241fba89bb03083120046e67da2dfd56fa50654"
+    },
+    {
+      "index": 59,
+      "position": 300,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_512_0_size512",
+      "roi": "TCGA-A8-A07O-DX1_xmin11777_ymin16227",
+      "hospital": "A8",
+      "sha256": "2410600215ca657db739810e9ed96de0175edfe651fe3854c807e7d154c54dc2"
+    },
+    {
+      "index": 60,
+      "position": 305,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_512_3072_size512",
+      "roi": "TCGA-A8-A07O-DX1_xmin11777_ymin16227",
+      "hospital": "A8",
+      "sha256": "c732cd5d31dba1138942c78a52c78eea52ed961287334d614cf400c35222ec8b"
+    },
+    {
+      "index": 61,
+      "position": 310,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_512_512_size512",
+      "roi": "TCGA-A8-A07O-DX1_xmin11777_ymin16227",
+      "hospital": "A8",
+      "sha256": "ffab5ebf9f6a37775eb26c70f8d7ffe6ab8874066aecf813fcb84fd8c3780dd7"
+    },
+    {
+      "index": 62,
+      "position": 315,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_0_2560_size512",
+      "roi": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806",
+      "hospital": "AN",
+      "sha256": "d72d70e60cceeaae44939402ff655fa4cb95d7ad29cd0257094f9597edb45110"
+    },
+    {
+      "index": 63,
+      "position": 320,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_0_5120_size512",
+      "roi": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806",
+      "hospital": "AN",
+      "sha256": "ce14eb9fa6f9cc05447f28e5d0d7c61c155c88903514b80623727468f2b74b5e"
+    },
+    {
+      "index": 64,
+      "position": 325,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_1024_0_size512",
+      "roi": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806",
+      "hospital": "AN",
+      "sha256": "28ce43660881a7a13ece86791103e449a2adbd3ab29a82de5e327d52bc237d7a"
+    },
+    {
+      "index": 65,
+      "position": 330,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_1024_3072_size512",
+      "roi": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806",
+      "hospital": "AN",
+      "sha256": "283b3d4711811aaa528ccfd509b937312cd0acbd0b59cc0ea53d012aab26cc48"
+    },
+    {
+      "index": 66,
+      "position": 335,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_1024_512_size512",
+      "roi": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806",
+      "hospital": "AN",
+      "sha256": "57b5ffc7658b5632f3db6ec080fc1fb585158733f7a6c0f03bf69ca295c89df2"
+    },
+    {
+      "index": 67,
+      "position": 340,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_1536_1024_size512",
+      "roi": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806",
+      "hospital": "AN",
+      "sha256": "7f1e85c52ebfe5e5fcd60cf3cff0dc4c8f29304ae6fbc6f7ecb5f3dbcbab7b3e"
+    },
+    {
+      "index": 68,
+      "position": 345,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_1536_3584_size512",
+      "roi": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806",
+      "hospital": "AN",
+      "sha256": "7f7aba588ebc39de39a69647303af2ac3099893ab2c3f8896dbe77fb87998c0e"
+    },
+    {
+      "index": 69,
+      "position": 351,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_1536_6144_size512",
+      "roi": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806",
+      "hospital": "AN",
+      "sha256": "73a8577d896ca674bff6538021efec29eaf2a7534f99a37d83789249f40138ef"
+    },
+    {
+      "index": 70,
+      "position": 356,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_2048_2048_size512",
+      "roi": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806",
+      "hospital": "AN",
+      "sha256": "75c7040e89e6e1c92428fe18da3330fa5b2c4bc9704a2c2bc26dfef72fb1da70"
+    },
+    {
+      "index": 71,
+      "position": 361,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_2048_4608_size512",
+      "roi": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806",
+      "hospital": "AN",
+      "sha256": "fa38933d1bfefbe48ee9339b0a3f4772ef4df5184842e93be71acb00087a3920"
+    },
+    {
+      "index": 72,
+      "position": 366,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_2048_6656_size512",
+      "roi": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806",
+      "hospital": "AN",
+      "sha256": "1ba9124f0d880044356af34b59829caf390bf89b4ede3730dfa1e78be76e97b3"
+    },
+    {
+      "index": 73,
+      "position": 371,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_512_2560_size512",
+      "roi": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806",
+      "hospital": "AN",
+      "sha256": "4352603fb1b202a5fd089ab19c35a6317fc87a88c4ebec96c2c9924ec989d6d4"
+    },
+    {
+      "index": 74,
+      "position": 376,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_512_5120_size512",
+      "roi": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806",
+      "hospital": "AN",
+      "sha256": "cac83a6c7bf4550dc22e3e7afdeb2fe11de44799ff297305a5553508d0e0a66f"
+    },
+    {
+      "index": 75,
+      "position": 381,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_0_0_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "ae9ba5ee2ed0d7c320bc51f1a5f59b166f8967d7c6fb3903a53201ea2edc914c"
+    },
+    {
+      "index": 76,
+      "position": 386,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_0_3072_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "56c7087c87b57f551b8ce9f2bcac037fb641a9d87ef1fa4940251db2a253f0f2"
+    },
+    {
+      "index": 77,
+      "position": 391,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_0_512_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "e1108b0dbad046c5ace01ed7d6d2c800be99fb0ee83431b66a7f1ee326cc41c9"
+    },
+    {
+      "index": 78,
+      "position": 396,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_1024_1536_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "5703e5ec3c125733fbc896ca0340d66de4c9aec82701b8b5f619796cdd86a394"
+    },
+    {
+      "index": 79,
+      "position": 401,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_1024_4096_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "46fec492cc9a8af7ab7a73ccb0162bd480e4478d83b6b4ad37567a5aa0759ad5"
+    },
+    {
+      "index": 80,
+      "position": 406,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_1024_6144_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "e0728099cc0b6a59ec471fcff774048cda27872e63a9065ac809ef6f91c48241"
+    },
+    {
+      "index": 81,
+      "position": 412,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_1536_3072_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "627f907878067b977096e4364ba093f6bd17fa5ab76abde8c5f21e24b661975e"
+    },
+    {
+      "index": 82,
+      "position": 417,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_1536_512_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "91852f4e88bfae99e6109cd0d305ddb13d79ce2b90b03f15c7a335857fc81d60"
+    },
+    {
+      "index": 83,
+      "position": 422,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_2048_1536_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "a362d5ace175ef55eaad402ed42ae47026f86eaced45f1e9bfaa96c15be45eea"
+    },
+    {
+      "index": 84,
+      "position": 427,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_2048_4096_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "f1289338e9c1f6ac47203bed5a67148d77414029d54f83589df86b75ac617be6"
+    },
+    {
+      "index": 85,
+      "position": 432,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_2048_6144_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "20ee5df141a6a1a8755e498e3e98fa450f79bde975e09426e8a8d54c469923e7"
+    },
+    {
+      "index": 86,
+      "position": 437,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_2560_2560_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "07d15f3a9eaea3a62ac42da849b9abe159cf02399f0fa3abea04987fda55ed57"
+    },
+    {
+      "index": 87,
+      "position": 442,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_2560_5120_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "b10a73e3dc3dd91233e26dc325107e138d9928438ec717532fccfaec4673e131"
+    },
+    {
+      "index": 88,
+      "position": 447,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_3072_1024_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "dcc324576fe9dc70dc0854be7952c226ebe98fd46e2f737274c7f836e0c5a45c"
+    },
+    {
+      "index": 89,
+      "position": 452,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_3072_3584_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "b2f6f21d3fb7ea06ef93acdc957be4645ff38b2005125c17ecd0f23cc7a1fd4c"
+    },
+    {
+      "index": 90,
+      "position": 457,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_3072_5632_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "e804a62e31ef7898a3f81740eb5df9e28facb33ba632e8298f2c8834407c7548"
+    },
+    {
+      "index": 91,
+      "position": 462,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_512_2048_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "bae1f9829baaf2264db9cb6acd65104f84bcde858099f1c6453e427a47bfd503"
+    },
+    {
+      "index": 92,
+      "position": 467,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_512_4608_size512",
+      "roi": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135",
+      "hospital": "AO",
+      "sha256": "f2d6cf4cfeeedc2af82cba950822d0e4b11a871bdbaf2ef55fdcdc458081fd81"
+    },
+    {
+      "index": 93,
+      "position": 472,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_0_0_size512",
+      "roi": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812",
+      "hospital": "AR",
+      "sha256": "8616f67332a2c51e61fd43099cba739eba8c910b6847694ed58eb3b353e67b35"
+    },
+    {
+      "index": 94,
+      "position": 478,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_0_3584_size512",
+      "roi": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812",
+      "hospital": "AR",
+      "sha256": "30b405d47e37dddcef75b6bcebe794cb23c9fe4878a8b8af918ac7365f91bcb6"
+    },
+    {
+      "index": 95,
+      "position": 483,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_0_5632_size512",
+      "roi": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812",
+      "hospital": "AR",
+      "sha256": "8ff7f04f5fe7e21a0fbc612ff01f3d60d38788a841159185f10b4d89edb930d9"
+    },
+    {
+      "index": 96,
+      "position": 488,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_1024_2560_size512",
+      "roi": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812",
+      "hospital": "AR",
+      "sha256": "e5c47ee4e3c1400e85635b5e0ee7f76c7aa9aa7ee637bc69818ec98308cbfef5"
+    },
+    {
+      "index": 97,
+      "position": 493,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_1024_5120_size512",
+      "roi": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812",
+      "hospital": "AR",
+      "sha256": "4d82a3acdc97b742b12223ce7eff4447e1a22f3bc471314157a03c891ebcec15"
+    },
+    {
+      "index": 98,
+      "position": 498,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_1536_1536_size512",
+      "roi": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812",
+      "hospital": "AR",
+      "sha256": "51ed45d4aa00a6badfc7d159f2d39defa53298f9d732770673281bd30c04b387"
+    },
+    {
+      "index": 99,
+      "position": 503,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_1536_4096_size512",
+      "roi": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812",
+      "hospital": "AR",
+      "sha256": "e08c54b226f39e6a90e94d3d28db25afc2bc179440ee8455c2fdf51a4b29779d"
+    },
+    {
+      "index": 100,
+      "position": 508,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_2048_0_size512",
+      "roi": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812",
+      "hospital": "AR",
+      "sha256": "90d3326bbe9a0bb4121e6a3ff42fe6a36d281d8f4ad951f15715d3b1c9286b04"
+    },
+    {
+      "index": 101,
+      "position": 513,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_2048_3072_size512",
+      "roi": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812",
+      "hospital": "AR",
+      "sha256": "3c025a51ddf9a3846c3b66da8fd073c2e51f1f17bdd36a36adf749edd628caf7"
+    },
+    {
+      "index": 102,
+      "position": 518,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_2048_512_size512",
+      "roi": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812",
+      "hospital": "AR",
+      "sha256": "b00cbea07985d64fd8bc1990a026af9065fe5ad670e2333574154930eb6c232d"
+    },
+    {
+      "index": 103,
+      "position": 523,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_512_2048_size512",
+      "roi": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812",
+      "hospital": "AR",
+      "sha256": "0c3dfecdcba43407d5ca2281cb80a7133ab4e38d6f306f2e310706a68eaaf813"
+    },
+    {
+      "index": 104,
+      "position": 528,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_512_4608_size512",
+      "roi": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812",
+      "hospital": "AR",
+      "sha256": "ce0fc66c54a21968094b9ea8c2719462c81f36e72a47d71008984e16f59eb6f4"
+    },
+    {
+      "index": 105,
+      "position": 533,
+      "id": "TCGA-AR-A256-DX1_xmin41577_ymin17076_MPP-0_0_1024_size512",
+      "roi": "TCGA-AR-A256-DX1_xmin41577_ymin17076",
+      "hospital": "AR",
+      "sha256": "86df6cc47a48f2223ecd73b5c3287af4f85fb31af1eb2cd60a9d1a79b8e1bf63"
+    },
+    {
+      "index": 106,
+      "position": 539,
+      "id": "TCGA-AR-A256-DX1_xmin41577_ymin17076_MPP-0_1024_1536_size512",
+      "roi": "TCGA-AR-A256-DX1_xmin41577_ymin17076",
+      "hospital": "AR",
+      "sha256": "24c5adf34d6db5b9a298ad49f4f0ef13be4521a8f492c2d9cbf6f688cc01e63e"
+    },
+    {
+      "index": 107,
+      "position": 544,
+      "id": "TCGA-AR-A256-DX1_xmin41577_ymin17076_MPP-0_1536_1536_size512",
+      "roi": "TCGA-AR-A256-DX1_xmin41577_ymin17076",
+      "hospital": "AR",
+      "sha256": "796050dc0be21717d657bbb4e70f3556a632c67b38499bc64c0bdffc870c983c"
+    },
+    {
+      "index": 108,
+      "position": 549,
+      "id": "TCGA-AR-A256-DX1_xmin41577_ymin17076_MPP-0_2048_1536_size512",
+      "roi": "TCGA-AR-A256-DX1_xmin41577_ymin17076",
+      "hospital": "AR",
+      "sha256": "4998768a4d855ac82d16d07216a28d6665c02bd61d508d243d3bf67f7d8bc79e"
+    },
+    {
+      "index": 109,
+      "position": 554,
+      "id": "TCGA-AR-A256-DX1_xmin41577_ymin17076_MPP-0_512_1536_size512",
+      "roi": "TCGA-AR-A256-DX1_xmin41577_ymin17076",
+      "hospital": "AR",
+      "sha256": "f42375a19667d5f100b0e79d1c5ff5b74545e45ccc6d7cba6e384419563efeee"
+    },
+    {
+      "index": 110,
+      "position": 559,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_0_1536_size512",
+      "roi": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847",
+      "hospital": "BH",
+      "sha256": "7949d80583276a73465037497564a77e64bf7eb5f360e7b2a815a669dd19c7cb"
+    },
+    {
+      "index": 111,
+      "position": 564,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_0_4096_size512",
+      "roi": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847",
+      "hospital": "BH",
+      "sha256": "c88c51da2aa0cf5b5f6f4f56b62b3a862022771c3b4a86c95eea95ea0138fa9d"
+    },
+    {
+      "index": 112,
+      "position": 569,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_1024_1024_size512",
+      "roi": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847",
+      "hospital": "BH",
+      "sha256": "07824183b2ebaed9d33ee5dc3ec4d3aa7fa1a59e453c16581a765d4a9214ecb5"
+    },
+    {
+      "index": 113,
+      "position": 574,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_1024_3584_size512",
+      "roi": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847",
+      "hospital": "BH",
+      "sha256": "4c4eb1d9ecba4f4dc8c129fba96c9ec5cb5fb618ce158389ae2b7ae37ae90651"
+    },
+    {
+      "index": 114,
+      "position": 579,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_1536_0_size512",
+      "roi": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847",
+      "hospital": "BH",
+      "sha256": "f5f080481277c9b3ca522c21803e1c5cfa0d523a7eb3825f976055aea2fbe193"
+    },
+    {
+      "index": 115,
+      "position": 584,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_1536_3072_size512",
+      "roi": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847",
+      "hospital": "BH",
+      "sha256": "56c2c017a04b8bc7ecc53a8ddbbc302539e5ae2dc97e581f30a10b77519d8e77"
+    },
+    {
+      "index": 116,
+      "position": 589,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_1536_512_size512",
+      "roi": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847",
+      "hospital": "BH",
+      "sha256": "d669d46b3a046d294b0d0aea732d59c971e619745f2f0a532d7c83a0a2733b07"
+    },
+    {
+      "index": 117,
+      "position": 594,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_2048_2560_size512",
+      "roi": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847",
+      "hospital": "BH",
+      "sha256": "535ed48fd36ac157ad48b3d828b81f9aeb60528240cf7acf437f66466c3e4e82"
+    },
+    {
+      "index": 118,
+      "position": 599,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_2048_5120_size512",
+      "roi": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847",
+      "hospital": "BH",
+      "sha256": "c6a6628f4535fce90775ca911ae6c7df02684c96f93f384f3f3f9327f44f8b77"
+    },
+    {
+      "index": 119,
+      "position": 605,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_512_2560_size512",
+      "roi": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847",
+      "hospital": "BH",
+      "sha256": "3843e9bdb338c692b2a9391675acdda1851475b2b2d73394fe4d1725556890a4"
+    },
+    {
+      "index": 120,
+      "position": 610,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_512_5120_size512",
+      "roi": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847",
+      "hospital": "BH",
+      "sha256": "b1872baea9c2fc1de03dfd9f13d3737e9b41f098e27207453a7818a202553f7b"
+    },
+    {
+      "index": 121,
+      "position": 615,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_0_2048_size512",
+      "roi": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706",
+      "hospital": "BH",
+      "sha256": "71d1caa7d73cd21a324659217ef5d6a7ec79ad6f96d783e22a5c709100c0447f"
+    },
+    {
+      "index": 122,
+      "position": 620,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_0_4608_size512",
+      "roi": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706",
+      "hospital": "BH",
+      "sha256": "e9d40c54f9f2e7bfe8ea5362133298305ba20a4b1e30c58155fe9c4dc8e94496"
+    },
+    {
+      "index": 123,
+      "position": 625,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_1024_2048_size512",
+      "roi": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706",
+      "hospital": "BH",
+      "sha256": "e8d06cb2fff6e8a1fbad3a393b4b08aa41a5eb5e58eb7ee5bf65fa782f36ecc9"
+    },
+    {
+      "index": 124,
+      "position": 630,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_1024_4608_size512",
+      "roi": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706",
+      "hospital": "BH",
+      "sha256": "099eb440b954eb4afbb53fab1dcdf008bdff64e1e633e99740d9aef3f11239d9"
+    },
+    {
+      "index": 125,
+      "position": 635,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_1536_2048_size512",
+      "roi": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706",
+      "hospital": "BH",
+      "sha256": "067f3b0afe5bc7aeff9af85ef7a2351dd499f790e02a0fee72eb91246821a329"
+    },
+    {
+      "index": 126,
+      "position": 640,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_1536_4608_size512",
+      "roi": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706",
+      "hospital": "BH",
+      "sha256": "d8e3a236f31bccf62d263377bd3d9b564c12288be9592b43f39a1fa540af1cfe"
+    },
+    {
+      "index": 127,
+      "position": 645,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_2048_2048_size512",
+      "roi": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706",
+      "hospital": "BH",
+      "sha256": "baf9b1a0545c59b074380454850f252712ce4b96f6c3331b3ab66874f97ef2c6"
+    },
+    {
+      "index": 128,
+      "position": 650,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_2048_4608_size512",
+      "roi": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706",
+      "hospital": "BH",
+      "sha256": "e529860e282862216759ba39193f84a2be3525eab0ffb4409b90f5935dce63fb"
+    },
+    {
+      "index": 129,
+      "position": 655,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_2560_2048_size512",
+      "roi": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706",
+      "hospital": "BH",
+      "sha256": "fd77a87d90577a4634a0fb950b7b29eb84f427c2fb3f2cc40d63265b8c0484a2"
+    },
+    {
+      "index": 130,
+      "position": 660,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_2560_4608_size512",
+      "roi": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706",
+      "hospital": "BH",
+      "sha256": "f3cddc5cb304ad042862342eedd3f08c1fd721bfa43788cfbae874578efc13bf"
+    },
+    {
+      "index": 131,
+      "position": 666,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_3072_2560_size512",
+      "roi": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706",
+      "hospital": "BH",
+      "sha256": "44c1dba4ba29d975bbb9096b0f23dd854c64b619b07932b627e4da130a2dbace"
+    },
+    {
+      "index": 132,
+      "position": 671,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_3072_512_size512",
+      "roi": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706",
+      "hospital": "BH",
+      "sha256": "19f2786d5805032ff0b44f94359ead5346dc36fd0a3f3ddf818d429084d3dbe9"
+    },
+    {
+      "index": 133,
+      "position": 676,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_512_2560_size512",
+      "roi": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706",
+      "hospital": "BH",
+      "sha256": "e78978e60c0bc1af22fe1c0aa3e60e91db2fb904a005d24640d3972386ae6cb7"
+    },
+    {
+      "index": 134,
+      "position": 681,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_512_512_size512",
+      "roi": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706",
+      "hospital": "BH",
+      "sha256": "b1ec335615ce832eb5cf14037490ed06732cb6f49fa628e608abec2a99f9218b"
+    },
+    {
+      "index": 135,
+      "position": 696,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_1024_2048_size512",
+      "roi": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769",
+      "hospital": "C8",
+      "sha256": "0d8e22922b52a0cf8f8e99d49c865ab512ac44f610590aa915fa2a55fe07bf47"
+    },
+    {
+      "index": 136,
+      "position": 706,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_1536_1536_size512",
+      "roi": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769",
+      "hospital": "C8",
+      "sha256": "3bb3ecb3e28815eecd9c9e2fadfacf40cd552018d96dbe6ff44839ab0adacd52"
+    },
+    {
+      "index": 137,
+      "position": 716,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_2048_1024_size512",
+      "roi": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769",
+      "hospital": "C8",
+      "sha256": "324d99ef30966917ee8347df2523400b1b3e0226774cdc6dd75775bc42012fad"
+    },
+    {
+      "index": 138,
+      "position": 721,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_2048_3584_size512",
+      "roi": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769",
+      "hospital": "C8",
+      "sha256": "ca838ba6f6a2053ba6ea29dc529fc9f5ff434e59318fd4c37a485b878eb1ed54"
+    },
+    {
+      "index": 139,
+      "position": 732,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_2560_3584_size512",
+      "roi": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769",
+      "hospital": "C8",
+      "sha256": "c209a5f0d3812220924d0e66317d76034001e31debf440c345858d8726679b97"
+    },
+    {
+      "index": 140,
+      "position": 742,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_3072_3072_size512",
+      "roi": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769",
+      "hospital": "C8",
+      "sha256": "bb33ff3bd3dc8818d5a425b7e6f314d4c2e1035a71f57fcf076c7dea530f5593"
+    },
+    {
+      "index": 141,
+      "position": 752,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_3584_2560_size512",
+      "roi": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769",
+      "hospital": "C8",
+      "sha256": "9b99be213625918f38dfff0a17c11d0c1615c2cdbde2ea4b95b5d324ffbb801a"
+    },
+    {
+      "index": 142,
+      "position": 757,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_3584_5120_size512",
+      "roi": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769",
+      "hospital": "C8",
+      "sha256": "5ab13f7a0e118199fea25209eb3f99b5b4eca4a712d862c7cc9a7e0a65f3ad48"
+    },
+    {
+      "index": 143,
+      "position": 767,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_4096_4608_size512",
+      "roi": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769",
+      "hospital": "C8",
+      "sha256": "23dca0a25fea6396e9752882132af53f16099cab6fec73833d84099a1c41836c"
+    },
+    {
+      "index": 144,
+      "position": 777,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_4608_4096_size512",
+      "roi": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769",
+      "hospital": "C8",
+      "sha256": "d0b621d1c90d6ebbc45f90fb78b271ce2b2712bb5b497212880a14dfa5d86c52"
+    },
+    {
+      "index": 145,
+      "position": 782,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_512_1024_size512",
+      "roi": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769",
+      "hospital": "C8",
+      "sha256": "1796bb69da2a3a045e20ac5379da3bdd318ed2a588bf0b21c035dcd5b4b1d064"
+    },
+    {
+      "index": 146,
+      "position": 793,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_0_1024_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "15af44053fec93675b46bf9cb0cf2fc9aa04b65d445f8415f5cbbb1455ba62c0"
+    },
+    {
+      "index": 147,
+      "position": 798,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_0_3584_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "35cc1811a7cc35952d43f7c44b216ea83b4b4ad3380dcfffa392112054193f18"
+    },
+    {
+      "index": 148,
+      "position": 808,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_1024_2560_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "a6d71308e2824174182b8299cadd190238dca42fa65deab763e00d076595131d"
+    },
+    {
+      "index": 149,
+      "position": 813,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_1024_5120_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "d104cb7eb3952c4cda8d21c7c14b661a3e2c32974b01e748a1c6302a8f2ecaff"
+    },
+    {
+      "index": 150,
+      "position": 818,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_1536_1536_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "ceedbc7e3f77cf7a689d2df9b54b23fd1200490fefd288a4109b68a3d1843838"
+    },
+    {
+      "index": 151,
+      "position": 823,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_1536_4096_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "9cc85a76ed3f18df351fe671e333850e782c8953fa02ad1d5ea93ac1ed22139b"
+    },
+    {
+      "index": 152,
+      "position": 833,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_2048_3072_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "bca5afc1d0ac096a47f19f76f42b418e2732f7415822caa7e18c8002bb827cf7"
+    },
+    {
+      "index": 153,
+      "position": 838,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_2048_512_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "5cf5f2aed854a652c75f4e4ea6644746105d9facbe24017c4b16dd07a9c5f9cf"
+    },
+    {
+      "index": 154,
+      "position": 843,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_2560_2048_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "6c00bbdad73fa05baa3ecb1c162bdb1fcbc7de3b1a548d541125779e0a5e3050"
+    },
+    {
+      "index": 155,
+      "position": 848,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_2560_4608_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "5ce0b930cea5e3c8cee69c65cfca2639e258b3cada3d1671df4d6c954131002f"
+    },
+    {
+      "index": 156,
+      "position": 854,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_3072_1536_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "da42a26b82706b781ef332cfa939133e371a9eddfb8cad571d9cd8c2b95adc63"
+    },
+    {
+      "index": 157,
+      "position": 859,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_3072_4096_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "5faef918ec77481f09bbb3688bb93ee7d840fa88e802ebe60adc65c583642ca6"
+    },
+    {
+      "index": 158,
+      "position": 869,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_3584_3072_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "a710ef278b30afeca2996236062c4705db65d97bf3676cb3e8fef49b43d102f1"
+    },
+    {
+      "index": 159,
+      "position": 874,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_3584_512_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "813bbd49db9c02cd3b5ab60cfed92b23d32999eb9649c603ac81329012f6ff0d"
+    },
+    {
+      "index": 160,
+      "position": 879,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_4096_2048_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "126211dbaf014b775dcb5ec8fbf2e19b969593c28f3491445424802d88161654"
+    },
+    {
+      "index": 161,
+      "position": 884,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_4096_4608_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "dbc8814ad25442a932b94e104ffccd528c6c835a937f28b7c06a5dde529b00f1"
+    },
+    {
+      "index": 162,
+      "position": 889,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_4608_1024_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "bc6084422cbfbf88234382b6d45a6ebbcfb9d257b2e43a3917fd3fee9393cdb2"
+    },
+    {
+      "index": 163,
+      "position": 894,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_4608_3584_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "2503b700a30055e7b1d1b8083cbfcc6a059be6598c8da888f6fa61066f522be7"
+    },
+    {
+      "index": 164,
+      "position": 899,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_4608_5632_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "d7162cebb9aa54edd58466b89dd074f30cdb10231e87b4239ef8677c8d57653a"
+    },
+    {
+      "index": 165,
+      "position": 904,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_5120_2560_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "216c93ec88ea98fdf095baa8ef4c68cd3dceca3e64805a4988383924bb12e471"
+    },
+    {
+      "index": 166,
+      "position": 909,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_5120_5120_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "0b7c0016c822cd53ad3805d8d0d5730339b785d43ccd2c1912ab8a02de90d27f"
+    },
+    {
+      "index": 167,
+      "position": 914,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_512_1536_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "68ab64def75a1c18eb45ee639b4fd024986d21905330a571a2e782531cba56fa"
+    },
+    {
+      "index": 168,
+      "position": 920,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_512_4608_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "25474a0fcfc906dcf730d61c49413e8119c10a92a6e314afed078db4f0054ff2"
+    },
+    {
+      "index": 169,
+      "position": 925,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_5632_1024_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "b49bf20a892519c98f744ea1787924ecd6d9935e23edf708e05ef946a50b9db0"
+    },
+    {
+      "index": 170,
+      "position": 930,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_5632_3584_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "9cd5f2b7f369a926f5e23077f4269adfeb9a66dd466bb62e69289d7aaf096e95"
+    },
+    {
+      "index": 171,
+      "position": 940,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_6144_2560_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "865d94f79dec51abc801f2cba0813505d9c150a848e552758c54599d43cf0563"
+    },
+    {
+      "index": 172,
+      "position": 945,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_6144_5120_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "543a174517ea1cab4df34fa858033a2947edb9ae46c428d069ee20be49837206"
+    },
+    {
+      "index": 173,
+      "position": 950,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_6656_1536_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "432fc1478e384482da38831d5423633494b5fac0689bccedb74ed2a163444739"
+    },
+    {
+      "index": 174,
+      "position": 955,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_6656_4096_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "c1818ff22410f5bd72b2b534d888b74346c392c06f4548cb4ecee1988a729917"
+    },
+    {
+      "index": 175,
+      "position": 960,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_7168_0_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "49bb0f43c4f19476fdfcd0474daa22c644d4cf9240d8443f851b16658d02a1ea"
+    },
+    {
+      "index": 176,
+      "position": 965,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_7168_3072_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "8543d168d81601205111af0dcdb254934f46d29ac8dcb9c91b2b0466a0cd42ef"
+    },
+    {
+      "index": 177,
+      "position": 970,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_7168_512_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "7c6d3f6273ab3aa0c71b339f67a0b1b4d84371b314e6f1c191c31e9a8e04dd2f"
+    },
+    {
+      "index": 178,
+      "position": 975,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_7680_2048_size512",
+      "roi": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205",
+      "hospital": "D8",
+      "sha256": "34700fffea9a4b4ef19f30e7bbafe52370e455cf64ec888e1bc7444bf127ad1e"
+    },
+    {
+      "index": 179,
+      "position": 986,
+      "id": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843_MPP-0_0_1536_size512",
+      "roi": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843",
+      "hospital": "GI",
+      "sha256": "479bacf3a6857958daed55288c604bb378dc4347c4ef79676299675645d249c2"
+    },
+    {
+      "index": 180,
+      "position": 991,
+      "id": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843_MPP-0_1024_0_size512",
+      "roi": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843",
+      "hospital": "GI",
+      "sha256": "b4b23159726964a58ea9ea29bbc1a13e14da6841bc83794a8a69f203fd4b3530"
+    },
+    {
+      "index": 181,
+      "position": 996,
+      "id": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843_MPP-0_1024_3072_size512",
+      "roi": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843",
+      "hospital": "GI",
+      "sha256": "0b758092bed3b476353ad01956f023a033c22f1f5cd6146f4fa485fa4e633512"
+    },
+    {
+      "index": 182,
+      "position": 1001,
+      "id": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843_MPP-0_1536_2048_size512",
+      "roi": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843",
+      "hospital": "GI",
+      "sha256": "433c1158a069e0329c911587ba70eaf800c7580425a6989c0fb49c72aa5dc289"
+    },
+    {
+      "index": 183,
+      "position": 1006,
+      "id": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843_MPP-0_512_1024_size512",
+      "roi": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843",
+      "hospital": "GI",
+      "sha256": "fb8e55590732baa5a3e08c607c056a3268b73036f52fdaa1abfc76cc5d11bd02"
+    },
+    {
+      "index": 184,
+      "position": 1011,
+      "id": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843_MPP-0_512_512_size512",
+      "roi": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843",
+      "hospital": "GI",
+      "sha256": "f5f36aea99859fd5130be7b43a4db7f6bc1b3f084c968a677e5d9c6a766a9102"
+    }
+  ],
+  "baseline": {
+    "pixel_acc": 0.8129701092028636,
+    "mIoU": 0.6524144074620204,
+    "mDice": 0.7868558708511879,
+    "IoU_neoplastic": 0.7333700373801986,
+    "Dice_neoplastic": 0.8461782788037667,
+    "Prec_neoplastic": 0.8093071981304752,
+    "Rec_neoplastic": 0.8865693310560456,
+    "IoU_inflammatory": 0.6795650425000165,
+    "Dice_inflammatory": 0.8092155115213525,
+    "Prec_inflammatory": 0.7914182020338698,
+    "Rec_inflammatory": 0.8278316826193345,
+    "IoU_connective": 0.6548505116158793,
+    "Dice_connective": 0.7914316211878865,
+    "Prec_connective": 0.8350626767370153,
+    "Rec_connective": 0.7521335179255078,
+    "IoU_dead": 0.6876833024973079,
+    "Dice_dead": 0.8149435400347037,
+    "Prec_dead": 0.8106759572544558,
+    "Rec_dead": 0.819256291648418,
+    "IoU_healthy": 0.5066031433166999,
+    "Dice_healthy": 0.6725104027082305,
+    "Prec_healthy": 0.7126172138462583,
+    "Rec_healthy": 0.6366775518697826
+  },
+  "files": {
+    "wcsp/config.py": "24ec29e5858c059a00d10301fe78c79ab7c34082521a8906e093a3f6bd48fe77",
+    "wcsp/cli.py": "851b2f9a554e4c4a746d0d468848b0cfb795a3beab266ad71720ebc34ad72845",
+    "wcsp/pipeline.py": "bd5f92d1639eda7e7ce9416c1b04a3c47dc47a743cfe4338491ff70690141e84",
+    "wcsp/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "wcsp/labels.py": "237d8825a54164e53795399e169d16723b6c14e9c7dda0aa33abc08abae3488e",
+    "wcsp/viz.py": "a6d645b1c0f0f0b5dbf6b5a3ba4b5186860db1bc32253d479df65ffb3012d950",
+    "wcsp/__init__.py": "876c0a58357e25809f00446299664b1bc9dbf11b3aa017279f6826605e62a7e0",
+    "wcsp/classifiers/tia_unet.py": "f5c7022255269a136c56896e05a332c6e890bb024551547ac6ba26fa2fb02a28",
+    "wcsp/classifiers/tia_model.py": "2acf2a2e88cc3e1ab1ae7cf363ceec530eb0cf0483a5fa90b1f0c2b204f862e4",
+    "wcsp/classifiers/__init__.py": "53a98afd1544c25d144cd01fee893b34863f1ec0204c206f53ab0f89f3285583",
+    "wcsp/classifiers/base.py": "6fcc7b24f91715c1c643185f179b0b3b5ab7b83af90433da6877b1c31721a9ce",
+    "wcsp/classifiers/fullres_unet.py": "6d96c66b217e749475815e84b911ab942a16c280918c35ee9c24f03e914a2e5b",
+    "wcsp/classifiers/calibration.py": "d18dcf3cb534f1bcc62f56fc158ca175e781ab8feabf73c82acd7d6d972c6e62",
+    "wcsp/classifiers/cache.py": "205c74f36a6d9f39e866e23a6e3d055fc4a49ea568a5b111bdd35b7a86cf09ba",
+    "wcsp/classifiers/training_loss.py": "59847cf9d57d67edf8e72cfcba7ccc2a1e13ad3e98c212a7756016675ff30093",
+    "wcsp/model/problem.py": "2362ad09bf85814d2089a4acd4562c0ed74a1242af739f236acbc05f031e1651",
+    "wcsp/model/pairwise.py": "3ffb4af226b5af76da8e6bf4f9cc0ded3af807d10510c12842b09d6b75e509c8",
+    "wcsp/model/tables.py": "da82ff24be1d6a4135435d17d06d058f5d92450c6e99053384c6dd559ce99156",
+    "wcsp/model/neighborhood.py": "c4a0addb3995569bdebb3b1a162bea74d23bebf7344643fa4e49b2838a338445",
+    "wcsp/model/__init__.py": "8800e77bf5003b944c580eeb3c14ad41343762e953128beb6cb65401219c7eac",
+    "wcsp/model/unary.py": "6c27a5b85aa85a232c905f5a9aa8a37ff7f3f8fce8d9eb7387a9332107a87275",
+    "wcsp/evaluate/nuclei.py": "fa713c9d6d9b0ae802a49a9cc1186efd139b1422890bb2f743657606aa21cc79",
+    "wcsp/evaluate/compare.py": "a982e0ca70b628bd38a4bbdc2c4c596320a3a8be09dce6342685ba699246d79e",
+    "wcsp/evaluate/__init__.py": "c7a7f1a40a12be21c6bc651fd12101fcb0cd0a3a696a7e66ede3ffe8d2440e9f",
+    "wcsp/evaluate/rules.py": "023fb5c82e95c702996d4f47b0dba2281495273dc1a92eeb13df2a532b232615",
+    "wcsp/evaluate/pixel.py": "edc0c2b639cd730393c3bea78700700eb7c978543378774158d086d537323110",
+    "wcsp/evaluate/elicit.py": "cd5edf3eb3a93ed02b5c28b16bd0d4df8036f2eb1f86424c654d5780d43f2307",
+    "wcsp/data/__init__.py": "f66ed7d0e36781fc2df39d4ad3fd699cb5c8837c6efc4fa519e7dbf8867a4e54",
+    "wcsp/data/base.py": "350c25ae606855363d656a18a2011c367eb42b1ad30d985a984dd62d7f9adf76",
+    "wcsp/data/pannuke.py": "41020baf6efccb5b73b365622ede277124a26d5a51c524a4d73487c91e07b9f2",
+    "wcsp/data/bcss.py": "e26afc9166f67cf8e75858b71b989dad8e25218252f04d7648a393328080ec4f",
+    "wcsp/solve/toulbar2.py": "3a20d92db91b404e52a05d742a8dc33d0bb24d0d6d82bb27c0b12eeee643e091",
+    "wcsp/solve/factory.py": "72b59b4cd3da584d39f38829269347adba3dbc9ac667639aaf1921743cc1b1a5",
+    "wcsp/solve/hierarchy.py": "c053b6b07be9a77b6d6dc235db79b38cd56fd0167624f4cc6823cdc79b56ef55",
+    "wcsp/solve/chain.py": "e796e779796c390318359c9650efdcb8f6650cd7464f26cd57e98d5abc0d358e",
+    "wcsp/solve/icm.py": "094826ace3dffa6d1e42d66fb9f1125506e4cac6925aefd3453fd44f268b2f00",
+    "wcsp/solve/argmax.py": "b298fa1ba4a183bc27363a555f21a3343fff74ae5ac3043693bf18eff93a4c4f",
+    "wcsp/solve/__init__.py": "1b69242163cebd2915ca5d563fc0b36a24958ced328ba959f3129adadc77071c",
+    "wcsp/solve/presence.py": "1ce26437698496c56c6264299a68f4e11cbb05b4ea67cf7a54da3ccfb4995ec7",
+    "wcsp/solve/base.py": "acb443cc6060a0234713ddf7eac1b385067f45008cbbf8e7159a22a7cccae841",
+    "wcsp/solve/condition.py": "8a59c6f6c2c530d30422c84921b91ef4ba06e2c0bb10ed49e99d91b419a85a88",
+    "wcsp/solve/instrumentation.py": "ee0695fda809b64622313606d800b7eef11714dbae05cbf4caa7c61082e0bc8f",
+    "wcsp/solve/energy.py": "accdc4eb2d5bc599308e21bb8c764255d397ff6ff41b8ef873311044433a6269",
+    "wcsp/solve/blocks.py": "4e07e0cd12b15a7ac0cc7be1f358c4b4f05f582ffed7664a103420a1cfa0af89",
+    "benchmarks/bcss/loader/dataset.py": "0d26536ce9874c3505ba129a968a3e2f21443be4817472a7b0a714f68b3b979b",
+    "benchmarks/bcss/loader/stats.py": "9bf89766d38fcea70cc93892aed72b3260d57ba23f4324f8aa72013b0d900972",
+    "benchmarks/bcss/loader/grid.py": "3a83bd16b0843b64014e2dd8b3632c411142cf7da81ab947c902a13b050661fc",
+    "benchmarks/bcss/loader/metrics.py": "25a2dab1d8a82d04e4ba25a8aa8fd0d2adb5eb03d0932ae354d98b9715b009cf",
+    "benchmarks/bcss/loader/__init__.py": "860873d0ace87cdc2a445610f94c027342dbd3f974f85c65c9b14b4c999de09e",
+    "benchmarks/bcss/loader/torch_data.py": "5c718544314c5d7f1bdc31357a13a330bb64a918ee1be6b274ac1aa706fd98be",
+    "benchmarks/bcss/loader/classes.py": "1ae985b3a0df1fa549d23a010c8eb90288d40e2bf4453de972bfb9269a5f1fb1",
+    "experiments/bcss_wcsp/multiscale/fullres_corrections.py": "931fefa493d2445b13bd2f956aa902a748d3847b4b6f0b3bd6dabf2a67fd0e41",
+    "experiments/bcss_wcsp/multiscale/correction_methods.py": "1ad431bfc2663df4f828a0a142ed9aea2b6a587e330ac7330959f17f7b1a3f47",
+    "experiments/bcss_wcsp/multiscale/convergence_solver.py": "987ac3d60cf6346a4466f9b87af6310ffc82bb045bb0bd7672daaf9ed988b8a5",
+    "experiments/bcss_wcsp/multiscale/fullres_expanded.py": "6dfce9054d04bbbbf000ee2674444a38358431e8d7c883c9bebcabf02dcee259",
+    "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv": "aa63aebd5e39217395fddd2c923d9352882458485c6f42839ad7d51b3378e3b5",
+    "data/fullres_corrections_20261122/appearance_model.json": "6d7f35a9b4a248d8d6c047ab70ecf4bb7c0542fc4c602a78bff323e77799e8f8",
+    "data/fullres_corrections_20261122/presence_prior.json": "6a9c07d95a9c952f49a1a46bb18506c8c18b202ef4544200d0d361e34023f948",
+    "data/fullres_corrections_20261122/fit_manifest.json": "56d72f0225844775cbbc3b501ea50897afe1ca09dee846016e7b81484c48e342"
+  },
+  "assets": [
+    {
+      "index": 0,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_0_0_size512",
+      "sha256": "97604350972d40ae8707148b3bc2b6b7f523e149cad0cc9639f6cde06dd5f11d",
+      "image_sha256": "009b39e05b2b02ca0f726ea16d3f5bc1eac7bee4c3fc9d293f7617152598b414"
+    },
+    {
+      "index": 1,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_0_3072_size512",
+      "sha256": "28156eef78e002b0edb859bd6e801b01d595c852c716e6c2b5213c25221ada25",
+      "image_sha256": "2ee97d0c565dcad95199149bcc55ac5fc4e6842d9ff11bd581800abb5bbd0ceb"
+    },
+    {
+      "index": 2,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_1024_2048_size512",
+      "sha256": "fd9157189b7609bf8d09fe9c7ca687b3b3ec39a50c8bbf67aad70de87351ee0b",
+      "image_sha256": "e3a42d5ce3fbd8a9f276f25fded8bc9c11b58c9de0e30b9ece8fe6cf3dc9de26"
+    },
+    {
+      "index": 3,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_1536_1024_size512",
+      "sha256": "9b714d2e3e3230981155f193ed5278a61e2ab0525ca1453784e64a1a453eae97",
+      "image_sha256": "c48bd7cfa6d16009e2e94b67c9b2674f171243fd31bbe378a76b6fa2604a21fe"
+    },
+    {
+      "index": 4,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_1536_512_size512",
+      "sha256": "c975c590400d73d8d9c3a77cf5b0d61793e831a5209992fabd6b7714474f73f3",
+      "image_sha256": "1d3fae04b9379cbcba1f3a44af14bc0239dcca9e58c0c25871b5ee8f47a04e02"
+    },
+    {
+      "index": 5,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_2048_2560_size512",
+      "sha256": "039e089da1f5eea9499dfc39be68ad50f37c60481c2a6549ee23ed5f0d19435f",
+      "image_sha256": "2420fd4672db0641c60e1867477aad3805a0a78be3afbcf53abc3abc9501dec4"
+    },
+    {
+      "index": 6,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_512_1536_size512",
+      "sha256": "a2f97a8a6aa62b5d52cccb2cdf38f53855a612b7c70de53f374db395fa35c2ba",
+      "image_sha256": "8d6317e515be1fffe747d2e4bb88057cb43375779cb19deb0e0104c5c95ad544"
+    },
+    {
+      "index": 7,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_0_1024_size512",
+      "sha256": "4665131c0ca9596a4b1a32202948d0157a285d15836d7b3ef19316e1ab10dc53",
+      "image_sha256": "0505a5ef0dda0505cbb8a29c615e3c8915c3a7fd390aef70ab67a48b85690159"
+    },
+    {
+      "index": 8,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_0_3584_size512",
+      "sha256": "912c7724e848d3d1a7007f34da4a11aaf1b25c85e2c4e22153cc61e276dcb7ff",
+      "image_sha256": "8e61c645d09cdc1b94d0a3e89112f3c16c946a68b5e2d8578ffd92e8e1e055c9"
+    },
+    {
+      "index": 9,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_0_5632_size512",
+      "sha256": "51ac1a168cd455c5597ab262a5aa5f89c89539d31e9d91e11716a678a429fdf2",
+      "image_sha256": "309c9fb198e7f1eeb7deafd23529fbb59dac9de35fea9e729d4d9fb56bd6a5b2"
+    },
+    {
+      "index": 10,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_1024_2560_size512",
+      "sha256": "5ac02f018266fb1ee12aa7565ab61da76820fea144082a8358c60195cb695158",
+      "image_sha256": "db04144abd9ebdf513c57c719d46564863f87e1b8cb617bfe987a896b621a775"
+    },
+    {
+      "index": 11,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_1024_5120_size512",
+      "sha256": "a7d4c24fe3ba275279f2df32b94751e67976e790c00604d2d366dff5cdbffc45",
+      "image_sha256": "5bfe1f81481429ffa7c9e539b736c6c814f6c1ef80d4fe044c48b26b2e337c71"
+    },
+    {
+      "index": 12,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_1536_1536_size512",
+      "sha256": "b75994d325fa09d6e3441c47d8c287f3d4e70a97c744fd846dde171233c522f6",
+      "image_sha256": "844ac26f0ef47c70972a1f1fd9974c83ada6c4a237b4216b440d716a10b0a892"
+    },
+    {
+      "index": 13,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_1536_4096_size512",
+      "sha256": "2111f20336981c6a257ce00a35e771a76fe2de450dee7de8cda94bc229b49c0b",
+      "image_sha256": "7698b4e1835f32d83907c531f3dc9c06a8e9818cbffc8c5ab80cbd971826597e"
+    },
+    {
+      "index": 14,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_2048_0_size512",
+      "sha256": "59bc4a51b73aac6d1d0c08a31fb63fb27d08febd5162e3559b18c989bd96cc61",
+      "image_sha256": "29784f6eaabe54f27271cc2aae062ba946f3add9176dddb290c9f3c5085e1c21"
+    },
+    {
+      "index": 15,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_2048_3072_size512",
+      "sha256": "4deaefed844bd6dfaefc41c453ca2d77dd55f696ca768d038990c8c735450fd6",
+      "image_sha256": "9c691c3d20fad1b39d0811dd9950f62edddbb5f7ac57b175050402ef0f968582"
+    },
+    {
+      "index": 16,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_2048_512_size512",
+      "sha256": "bf51af4330d7430a0fe52504a7670b69b1395135c47778f67fef7829dd57b560",
+      "image_sha256": "6407222b8afa271a19adb8475d527fe4b677872945ce31f5c2b8ff2cf832defe"
+    },
+    {
+      "index": 17,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_2560_2048_size512",
+      "sha256": "79875ce1311e7d6786a74058cc80fbfb59b6afc0e7b7b2fd751c74395a8d043c",
+      "image_sha256": "a883ffdb7a0ef792931826dd98343a90819367f804fd689611148bef6942c8e1"
+    },
+    {
+      "index": 18,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_2560_4608_size512",
+      "sha256": "d4997e0ca4535f319323125e0445a3e3e99c93bc8b52c638d6b127ed2983e7a7",
+      "image_sha256": "12c3d80716f2b627dc5e24c1967317c4869a1454b25d62b5dec378ef0d31d324"
+    },
+    {
+      "index": 19,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_3072_1536_size512",
+      "sha256": "501a7c22646a3be1e19d29b508440c7d3ec18a9269895a0bda8e4dbc3adb5dd1",
+      "image_sha256": "a066cbfdbebd974b224aee5af25fbb64d5872a0cbcc06032d60b924cd72ef4cd"
+    },
+    {
+      "index": 20,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_3072_4096_size512",
+      "sha256": "12a940c5041790813cffa99646bb7a75a98280e7f63e1481bd04b23c72105e5f",
+      "image_sha256": "38f7dbdcd300743b80b461f444a2e71eff9ae772202a4a9b0c5ba186270bda8d"
+    },
+    {
+      "index": 21,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_3584_0_size512",
+      "sha256": "45650712e7bc8a7a172c0509ca0c8ece52c2904f09a18ee0ad1b299ebd1b606a",
+      "image_sha256": "419e2effea2dc691ba40dbc82d8f934508e491fc178bdbd113c9fc107ee14b28"
+    },
+    {
+      "index": 22,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_3584_3072_size512",
+      "sha256": "61dff58993ae08ab8c5f5130d0d66dae635da8d1d95ac360dd5e594acefe476f",
+      "image_sha256": "f6bfe9bb6edddfa546a36b00a2f527b18314570183ffd4a6721dcff8ade8800f"
+    },
+    {
+      "index": 23,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_3584_512_size512",
+      "sha256": "13f9eb2e454baf383d70d63b4dc5c82bbad4e524daf8a0e2894ff4fdd424b312",
+      "image_sha256": "439a8c7704fc8d1e8c9548e447d96d6a3f8d085998f697a2aeb2637f62f0a5f2"
+    },
+    {
+      "index": 24,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_4096_2048_size512",
+      "sha256": "3072d96fe31373cad8134fcc6309ac7adb34a97604018a80e022cab1379c0747",
+      "image_sha256": "94b3202226c5843c80413cb9d40829860a0a8d088baf25d2a8fbc4b64ff94d36"
+    },
+    {
+      "index": 25,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_4096_4608_size512",
+      "sha256": "321bdd1ec3f95ec630db59f03ed27494102ee8c85b0bfb1f5ed4edb30ecc2bac",
+      "image_sha256": "8ab6bdd7318d08fe9ca347a10f4aef6915bdce278c61de0910b412bab82e9b33"
+    },
+    {
+      "index": 26,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_4608_1024_size512",
+      "sha256": "520a3106c5802b869bcdba11a53640e2c9f443c5c310d5c2aea112c5f4960ec3",
+      "image_sha256": "352d52d351f41280a92a1d2df687a2c4e6e3632102c4b7b061a527458f9d4520"
+    },
+    {
+      "index": 27,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_4608_3584_size512",
+      "sha256": "7ba872493821fa6818e739de0cd6ae8c4c535559dbf24f4c8ff57a83d992b015",
+      "image_sha256": "f6cc1ed0b96b6ccba3ae4cbcef869f3dc61a3462a16b0e85fe109bf8f8d125ba"
+    },
+    {
+      "index": 28,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_4608_5632_size512",
+      "sha256": "ab42ad37b4fe2c2ca853818465c2f6401861ec968b4d77702979dfec82ac633e",
+      "image_sha256": "ddbb9813b74818165f8d2fc9d8b19ba87ad7096377db274183a3e8c6110e124e"
+    },
+    {
+      "index": 29,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_512_2560_size512",
+      "sha256": "3353ef0a318d41f02c8d08b11fd4da5381b3f70912f35e765f7273ac37a05093",
+      "image_sha256": "7e8df96dc1cb68564ec1f59d96b1396ecac175023eebcd9981bf9f9fd3c6371f"
+    },
+    {
+      "index": 30,
+      "id": "TCGA-A2-A0ST-DX1_xmin109446_ymin18274_MPP-0_512_5120_size512",
+      "sha256": "1b5df6cca7a208f6cce35381ce59df8ba7692bba469d6b0b43f24461a89beff6",
+      "image_sha256": "ec819f3057614f83f5fca51af6b72bdcc7274016fef225b14ea6d0db72e427fc"
+    },
+    {
+      "index": 31,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_0_1536_size512",
+      "sha256": "6136e522982212cfd018eaacfe0eb0e9d9903c04b577d37c0671d48d3525e462",
+      "image_sha256": "3f5ba34f94b7c0bfaaacd512890144b71c3a280ffba89a575fa5880f91655654"
+    },
+    {
+      "index": 32,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_0_4608_size512",
+      "sha256": "28ee96f259f4e75b5f7a4b4c3feabef67532780169504c284af53658244c2739",
+      "image_sha256": "432fb04ac97717d898d734a4753e7a2e8e8a53f10cff7035fa005dfd2574f91f"
+    },
+    {
+      "index": 33,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_1024_1536_size512",
+      "sha256": "c3aada62b8a9542fc54a9e223432dbd55443211f3fe8bf140c61d729f70db552",
+      "image_sha256": "5012f13686d565c162903a9852227b8dc28111530bae8f64d7d02087ea18b08b"
+    },
+    {
+      "index": 34,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_1024_4096_size512",
+      "sha256": "6d1370db801e36b0f6b26cc44030a1736e65e3f36f3a58e3f391f2e408eed74c",
+      "image_sha256": "8b87dcb516c555c246447ec65920122800ba44974b24bfc5f74488af958011cc"
+    },
+    {
+      "index": 35,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_1536_1024_size512",
+      "sha256": "3fa6fafaaf782e0a7de0d10f2a18ca6525ed9811ac6ac82fd3a2836956222b45",
+      "image_sha256": "90da869191568200e59f40a7ea347be04c5d0b4b148fe04221bcd50672eddb56"
+    },
+    {
+      "index": 36,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_1536_3584_size512",
+      "sha256": "62f5e79ad7ef17eef29d46516439276645fc5795c1ceee9de98a57b0a76701ed",
+      "image_sha256": "f2d87c3a88d878a6d6fb7077084554b986228044e6e538d4f32d7ea83ca07ab4"
+    },
+    {
+      "index": 37,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_2048_0_size512",
+      "sha256": "81821b03f616d410d7b3ca7cc05b18e881f73b2acb5d24b942cc02da86bfdf9c",
+      "image_sha256": "af32cbc367bb6b05ce7b1c9b9a842cadc1f01e8638fa420f464b56e1b65b076e"
+    },
+    {
+      "index": 38,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_2048_3072_size512",
+      "sha256": "dcfee2f619bf57b6b4e98049756683347a0ba353e4b83d730297a6aaae38e084",
+      "image_sha256": "c47818c41d3f182d605e173678199a482f4cf1ea977249023d6fc3b0ace18daa"
+    },
+    {
+      "index": 39,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_2048_512_size512",
+      "sha256": "c0677f91ebea18ba244bf01c70da06410c6f02aade2a2b63fa02a74c0b4b04be",
+      "image_sha256": "67b9e2edd5d476f6fc3671139c82f1876f94619b520a73b025f6a012e8520682"
+    },
+    {
+      "index": 40,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_2560_2560_size512",
+      "sha256": "245dbc6825da7ef26f434a4f81ccd288d1a7e3db84477ef73962d3440095c601",
+      "image_sha256": "a14ed5179ea822c6b33597f4415ef48f215aff9354da5f52abe1995f782558af"
+    },
+    {
+      "index": 41,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_2560_5120_size512",
+      "sha256": "f1e8a20a3c15c682a2c9647e6efe69c57ca8ba6c456ae3c5298fa167d5de0115",
+      "image_sha256": "bf79193442896c0fea2b0ebf8c91b9e41758bcb5d7645c3cbc5b56a862ba2af1"
+    },
+    {
+      "index": 42,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_512_2048_size512",
+      "sha256": "873dc02b1f9876235184bc50943e5533f2a42199a736fcc708250b0169f56592",
+      "image_sha256": "fac136100e59d9bb85c33dc4282db7f21eb6e74edf03b26fc0f3edf99ae2302b"
+    },
+    {
+      "index": 43,
+      "id": "TCGA-A2-A3XT-DX1_xmin83566_ymin29931_MPP-0_512_4608_size512",
+      "sha256": "2a7a217156ad1f471b5cdd9e7ec0e153f39e9e9eaccde2c2174dca57f975dc8d",
+      "image_sha256": "0db25accb12b6fbdd9c6a69bc12059d93ace7e4432ad9a086970fe55d539633a"
+    },
+    {
+      "index": 44,
+      "id": "TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0_0_2048_size512",
+      "sha256": "3d967612f5c56f78b1f5a1b98c03868cd424003993f6e077e882c5ff505cc285",
+      "image_sha256": "a57255d05ef2eea145db8d3c298d51ee8f0da43bae46fedd3308a639d43f4e74"
+    },
+    {
+      "index": 45,
+      "id": "TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0_1024_1024_size512",
+      "sha256": "aede7c2d53a2826f6919dc42be00d146751e178ad3b03cfce992002aa9f3d3c1",
+      "image_sha256": "297dafe5be46bb8bf204c037280f688b9c492a8a75347e1899c39ad1b5f0429c"
+    },
+    {
+      "index": 46,
+      "id": "TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0_1024_512_size512",
+      "sha256": "80596ed920afae8a00f01c067bcefd98ec14001a9bd24f885e0ebc1ffa0bc8d2",
+      "image_sha256": "ba76249b299b9abe6fe0ce6089a850c9d7624fcbe7336c98bfc18314b4aeb20e"
+    },
+    {
+      "index": 47,
+      "id": "TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0_1536_2560_size512",
+      "sha256": "983e2a3afd4ae679fc22161c989359f8aa7968a0658bff4fbeb1b3e8b9e448a9",
+      "image_sha256": "793105af377996532746126244df108bd849ab813468e494c56a1c74b8724869"
+    },
+    {
+      "index": 48,
+      "id": "TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0_2048_1536_size512",
+      "sha256": "bb16f8ab58562643b7b9919c076d634b5a4e1dff810e325b1d2574de9fab937b",
+      "image_sha256": "aa47ead4126c44e31ed2e483dacff84bcacbccb052b844e789c2abbad6d99a73"
+    },
+    {
+      "index": 49,
+      "id": "TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0_512_0_size512",
+      "sha256": "747ed7171a35d68911c9db0549ac1ea70a832887f0040b2b020b366c22c5bd39",
+      "image_sha256": "0685a58b61dbf0ecfbb81a924ba04b32ae44911b08f5dc6f6b80f39922dc21f9"
+    },
+    {
+      "index": 50,
+      "id": "TCGA-A7-A26I-DX1_xmin9689_ymin25668_MPP-0_512_3072_size512",
+      "sha256": "950223e763925e62dbc009f8a61bccf491c4d015a1db44f3a217a744ad0690de",
+      "image_sha256": "f38575536286b7eee022f7d63a48cc9efed822340129e2a5e29f25fb2e0981a0"
+    },
+    {
+      "index": 51,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_0_2048_size512",
+      "sha256": "5d1212256e80f4c926e8edf4b04d4986f8d8ab3ce14d37812016e93fdc209e32",
+      "image_sha256": "03c2f2780c98e6924cdf0057184691d9a14018849e295ab826cb29c0005a73a9"
+    },
+    {
+      "index": 52,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_0_4608_size512",
+      "sha256": "65987336c9b6f5bf0fbd21dfb0a5a06b00099bea9b2e6f099ce373e863c0b09b",
+      "image_sha256": "5e898b4e83e2d24ff608ac2035695d5a5838ff9f95d0211f2a41b658fbdf5d10"
+    },
+    {
+      "index": 53,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_1024_1536_size512",
+      "sha256": "4b7281596ff02a26020f7b1d4f91ae248e40a2b90be41915a41b05eb78be51a1",
+      "image_sha256": "45ab07f0c42bf038f5e4793c31a2bc03d4ca6f2297607bc4021b488f66489cce"
+    },
+    {
+      "index": 54,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_1024_4096_size512",
+      "sha256": "1434f775a3a354cfd5ca5076eb080d9d846020afa35e9394a2a5c72a7032ff0f",
+      "image_sha256": "477f3060ebdeeddfb7cb6dc8e5564aa016e142fb396d2bcee595f3e6334b0836"
+    },
+    {
+      "index": 55,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_1536_1024_size512",
+      "sha256": "9b7e24bee3718296ce76bbcdb21817c43113bb3a739ac765cbae64f4d61d1ea1",
+      "image_sha256": "cc20c516f1764e65dbcdfe972d91a661f1bc62d370d49984c7baf6adbd23a219"
+    },
+    {
+      "index": 56,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_1536_4096_size512",
+      "sha256": "2374a7c44dcc8d27bf60715a75033a07531082e8ea158cb2a8d7338da9cd46e0",
+      "image_sha256": "a762255fd30ca8746f4ee7d2bb1643e050b633c2c4c842962bebbf28d77a2618"
+    },
+    {
+      "index": 57,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_2048_1024_size512",
+      "sha256": "7b2fac52ded042fda69f3126e5aff7eb637b6a1c16db950d11c2e5cf652f9a17",
+      "image_sha256": "c8a6cc748a763626fd0df0f7fbb07dc628d5a7b37c11edb9f9b8ac2b4be68577"
+    },
+    {
+      "index": 58,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_2048_3584_size512",
+      "sha256": "a54c117a20c10fe011bb69ea7cace7f36779251898f4a5127fb70ce5aee093d7",
+      "image_sha256": "98b177fe8d7b3abc8f4fdb33b08342a3aa2434f678ee95cd951f339402f5bada"
+    },
+    {
+      "index": 59,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_512_0_size512",
+      "sha256": "463dd016fc754fefece45ebd3654dfe24fcb7509d623ddccc2a81fa559980963",
+      "image_sha256": "52f82c9d896533538e72dace7dbdf1ff8ee5affe8086f5a1d5aa750fe2c06953"
+    },
+    {
+      "index": 60,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_512_3072_size512",
+      "sha256": "811fa5c1fc8b299c8ffb0985a37e5b6b7b6a5d98f80cc7f8446b90ac57dfe166",
+      "image_sha256": "05a40019f8e550c2b4b2a7ec3b1f9857326d4011e806d1d746261294c596a240"
+    },
+    {
+      "index": 61,
+      "id": "TCGA-A8-A07O-DX1_xmin11777_ymin16227_MPP-0_512_512_size512",
+      "sha256": "bd93e80c64d2b3da602cbd5e9bd2b667150f2a290a408d1231c33216d8296dbd",
+      "image_sha256": "5be4f866ad7bb66292750eefe5f09ff6b2ef01c37ef3effd48a4a2226e1fca28"
+    },
+    {
+      "index": 62,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_0_2560_size512",
+      "sha256": "330e751272eb3ea7bbebaf9303c9d0adcbe7a78569e7831c18b238537639adec",
+      "image_sha256": "45094c34fa0f785ae5b7b04b8b230181fe870f21dafc0192337f5f2918f1e37b"
+    },
+    {
+      "index": 63,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_0_5120_size512",
+      "sha256": "926e0526c7a48452df43577ea2cb2f732b30d0c42eba9896167a31de41c1b797",
+      "image_sha256": "2b2bd4c3941ce0e820913a9cf93b3456e372e31ab8044bfdfebfb8c16e7112dd"
+    },
+    {
+      "index": 64,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_1024_0_size512",
+      "sha256": "113f0853355fad07a2c5a42e3a705e6e7d178ac1d88288531c24ea5b45803734",
+      "image_sha256": "91d14d56f9bc028f73640a4bf657d7647d59a0dcf51f4b1ac1913f66d50a5c1e"
+    },
+    {
+      "index": 65,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_1024_3072_size512",
+      "sha256": "5f7825c229c4f12339baf105e5c18e1a631bc52e0d5a51fb023eda526d314be6",
+      "image_sha256": "05fb68a654f880e7ea90779411d864859ca2a05d9cff563676bc09d9bf31afbd"
+    },
+    {
+      "index": 66,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_1024_512_size512",
+      "sha256": "636038a8fc24a6af42a2b79f05643cfa8c4c7b4c8a9ab1fe5da6d86a4ad8b8e2",
+      "image_sha256": "38a3283d20d05299e4828d2bb649362b3e0db2acaa92f1f3d510aceebc179a4c"
+    },
+    {
+      "index": 67,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_1536_1024_size512",
+      "sha256": "a934e2708b0b48cec299f487b1f7841d30b97c2e5634829f93be4db7b0cc9fcc",
+      "image_sha256": "3448f84de5c81074a9a9937897e65dc5fccbd5c0f3824b0be3abb4a2e4dc2250"
+    },
+    {
+      "index": 68,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_1536_3584_size512",
+      "sha256": "61237722602cb17e0566069c9ece740409493d8ca2ea5a8cb9315feb8876d4c3",
+      "image_sha256": "7602fc54f09f2a0f995e8ff360b416e6c1b5b54ef43353a0ce3e32d664ef6fd3"
+    },
+    {
+      "index": 69,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_1536_6144_size512",
+      "sha256": "735fcd7c658e7a7001412777bf2012f09ad6721050860c39dc7b1dd78a60db93",
+      "image_sha256": "70f8e6dee769f070c9b6ae346562b57ee6ad2a7961ab1111ee2433b17755f8d1"
+    },
+    {
+      "index": 70,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_2048_2048_size512",
+      "sha256": "ea3721756c82687d994dadd1d20d3908c6f55af932351914651dd54fc3c8c561",
+      "image_sha256": "fac5343af08c3aa5352e575be15509807a7d5ef29babac93688dcca6bef219a6"
+    },
+    {
+      "index": 71,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_2048_4608_size512",
+      "sha256": "639dab9b14be79332f82dcb60b9eeedd0749c5cd20a8368e5cd592877b42e756",
+      "image_sha256": "3a0e5a04e028d41b01e890d15f84a7e8b70f31704fa9fb533adcaacb4d64c1a0"
+    },
+    {
+      "index": 72,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_2048_6656_size512",
+      "sha256": "146da37b5a3090609881f004c70ca25e025c8bbfa89acce2111afe443e8aa795",
+      "image_sha256": "83ca707737931f0fc87017bffb35a0d545a1a557f280efe27a08a158b3c2ad16"
+    },
+    {
+      "index": 73,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_512_2560_size512",
+      "sha256": "b1d6b21d49dd7edae8224435e8839d3bb6f1869b834e906fcfcbec7ebe221173",
+      "image_sha256": "eb4477e55a438cce8258c19d74d7cbc20755277db6ef68d841ebf3fcd7f84d1b"
+    },
+    {
+      "index": 74,
+      "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_512_5120_size512",
+      "sha256": "5483c5d9f7b4a6008b860a43388d4ab661ab685537c6daa623d6c09505dbb8ea",
+      "image_sha256": "b93801284fe3c6f96dbe8eb7b97e6662222281aa0d8b890686ebb064eada9582"
+    },
+    {
+      "index": 75,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_0_0_size512",
+      "sha256": "2b15c87980721f72bb950c911192c0010a8c130625056cfe9d1016f5134af376",
+      "image_sha256": "3aa0a6c1acc54288a911f780ddb4c160df4f13fc421ab119574fd682b29a36f6"
+    },
+    {
+      "index": 76,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_0_3072_size512",
+      "sha256": "e38115369654d7e020a0492ac52719ca91c87120e9a74afedbbbda244b9504bd",
+      "image_sha256": "b77e887647a7bae655dbd48e1d0cb3508589fd65a09d98bc6664ab5c5196c57d"
+    },
+    {
+      "index": 77,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_0_512_size512",
+      "sha256": "0fede82a34891a5f3e6fa536b88c32d97ffd7c86238151cc8445678b683ee3c2",
+      "image_sha256": "45801466dd916d145402605e4a4d2705a3aa3cd3382292227fd5689fb10dd5f2"
+    },
+    {
+      "index": 78,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_1024_1536_size512",
+      "sha256": "06d80e1459225b1bbf8e33d94fd2ca58878b9f015db4b05a0abdf7e73af78392",
+      "image_sha256": "7b1e93b31e29cbdd509b17dacc735c0a3b780a2bb2f55dbe7790ce91d1a6a836"
+    },
+    {
+      "index": 79,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_1024_4096_size512",
+      "sha256": "948735d42454813d35a33ad8bc46079b164c470bf5930dc229ef4b364612f595",
+      "image_sha256": "08114617676e7c4569fd6dc038a09a75cd4c97763c3f7b8dd3f55475a663a063"
+    },
+    {
+      "index": 80,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_1024_6144_size512",
+      "sha256": "1ebfcf3d38e4404cfecfc48019f2cd7497649b29735dbe03b35d424d9ba682f1",
+      "image_sha256": "7c3fb8a000e911678e6ba2451e659c7e3a435e3c7b596dcd73b70bac46cb94dc"
+    },
+    {
+      "index": 81,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_1536_3072_size512",
+      "sha256": "dd3334ea7225f1b9db61e40e70b585354e85c30015ad185379f3473d932ad6fa",
+      "image_sha256": "d35941f3dc0d47b6ba0dcdb62b88978ea693231cf73c6aee7090d3da0ee2bff2"
+    },
+    {
+      "index": 82,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_1536_512_size512",
+      "sha256": "a818208b5e3a20335d20b9cb9439881d009a487caf0a880dba82ed3f2335819e",
+      "image_sha256": "72c76e3d946fbf81d72ad043ea6fc6dbe4ed392759076a7b6ecffad852dce308"
+    },
+    {
+      "index": 83,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_2048_1536_size512",
+      "sha256": "50a8e43b6f125b4674ee0e5d221b98dfcc42cd0deb577efaea2ce96da31dbcfb",
+      "image_sha256": "bc52af0678c6285bbf3c719fa8d731c6d408386538fea300e4760a4d452f62b8"
+    },
+    {
+      "index": 84,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_2048_4096_size512",
+      "sha256": "bdc86c4414427cbc370177b351ccb30f15fe0072a733f4f8c8105a9e66c937d6",
+      "image_sha256": "c4c458b5250469b9c89be348561075a3249dd7f3d43d52591d64dfc77f49a55a"
+    },
+    {
+      "index": 85,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_2048_6144_size512",
+      "sha256": "33275f58e429cb9c7a0080a66b9c990a1cd65711ad465ad731a05933a8d43cad",
+      "image_sha256": "6f078056f4361794656cb430c19179cdfc94aacb5bec14275f8739f22a4f6374"
+    },
+    {
+      "index": 86,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_2560_2560_size512",
+      "sha256": "0220fc1e3760119d74c216635aacdf624ce110d905b2ec88025b855714ba7f53",
+      "image_sha256": "a801ba5e89a6bb9142d9b7eb4e4cc6a4765a80c5366a5eed99b2a3eb8be11f2c"
+    },
+    {
+      "index": 87,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_2560_5120_size512",
+      "sha256": "06e36efe8c590b5e289866262f0481d8399f686bddc4b03cca216d51d62a4a91",
+      "image_sha256": "50f0060f21e86371db2c4564eecc6f410ca8003ec494231fe2233265860bb46f"
+    },
+    {
+      "index": 88,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_3072_1024_size512",
+      "sha256": "172165fb6dcac1ec9c891d3f859c5d9a54512d61b9a05a20d7fb737d6c5dabdd",
+      "image_sha256": "d9940014a3b708cdbab086fa573bda1b029f14c1e1b99d1c04095cbb8025a87e"
+    },
+    {
+      "index": 89,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_3072_3584_size512",
+      "sha256": "50c9a568ad4a2a1f47558494c539754c9a28ba9b183f05152399b119b7454cf5",
+      "image_sha256": "4c8c5cc9368e3d3da287bdaf946237518d141c021a2526516e8503edb74ac093"
+    },
+    {
+      "index": 90,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_3072_5632_size512",
+      "sha256": "06b7ba79e51d906a08d9b9b44b0778139f88f6d1ad3103acba36481777a22b1b",
+      "image_sha256": "608c826395c14368e8faed01d4819ff85a887db456548258860fed2b030b8ed1"
+    },
+    {
+      "index": 91,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_512_2048_size512",
+      "sha256": "9e186e6f2a721e55d99e998da6cdd46ae227b2df1470cdd2cadbed3d67b06b98",
+      "image_sha256": "1f4e2863e66d1869927979b8175bf2ea1d0ba2bab4a2045aa1b2d96628349f5f"
+    },
+    {
+      "index": 92,
+      "id": "TCGA-AO-A0J6-DX1_xmin40548_ymin11135_MPP-0_512_4608_size512",
+      "sha256": "b25075afaedd76ccc15adef93c86192e91799fb76f47959dcde702bf1fdcd2d9",
+      "image_sha256": "6f7988a7db4999ab7cb29a1f6f9998bf7312c743d7af853ea3dd861cbb014e84"
+    },
+    {
+      "index": 93,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_0_0_size512",
+      "sha256": "9e44d56dffd9fc9b99231edaeb94a8ff88dca168c783a5136297fc08c7df358f",
+      "image_sha256": "7b2fa0ff41fb5a82a010fc57ae63f6c348098c31153806f94dcbdbff5d726f3a"
+    },
+    {
+      "index": 94,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_0_3584_size512",
+      "sha256": "b6f4cd76bc17df156c5186f7595940c4c4cd2e3b8d35bb5c29e923d1065b2552",
+      "image_sha256": "3ff3c3c4032d189e9b62681b9b00f9bdb43a4dc88e7fc48222d86a6f80f48245"
+    },
+    {
+      "index": 95,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_0_5632_size512",
+      "sha256": "557e275d0b4020e786351ed428b5cb3bcec22aae95edc8c37f82b3187095ea53",
+      "image_sha256": "90f970ebfc703902b3f750c5e394778f32e60afb4dfc8de775281de677e2a7e1"
+    },
+    {
+      "index": 96,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_1024_2560_size512",
+      "sha256": "a7ac0ca823d02192c4bc251a8dfa55960c962230f364942d985c212009556bd5",
+      "image_sha256": "71b213fd86d0176d774c3abdb17f9c391007abf8c19eb13b850773432acae315"
+    },
+    {
+      "index": 97,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_1024_5120_size512",
+      "sha256": "c0d1c5810630db68fefab879230b598030a79ab8aa9c9ef5bde4b89bab9314e8",
+      "image_sha256": "255feb9bab37c56990c90e245aab214f1c0b7bc26b1be24db53b307d3cb2374c"
+    },
+    {
+      "index": 98,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_1536_1536_size512",
+      "sha256": "1a605800a66821e335a4413f34dc186f9a104373202f9ac47af700e151cf47bf",
+      "image_sha256": "392aac466bfffe43739b7e6bc98986a939f527f4a851b2e76356cf41ba49ef9e"
+    },
+    {
+      "index": 99,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_1536_4096_size512",
+      "sha256": "f66bc30965e392ead32b5e6d45c51fde6875a6ac27080538170988e6eba4895e",
+      "image_sha256": "1bcc9fc04fd43d0eb9ac251efab56c796c3659ec201a5481d169cb3c588e6a4b"
+    },
+    {
+      "index": 100,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_2048_0_size512",
+      "sha256": "ce725e99ef3412bec6a1d11e171f4f9d3bcfae0df94abf7e926e856e15e4c736",
+      "image_sha256": "1376692b9c17954e9b909894a77f92306665d6dfafcaee6aed9bd53bc28eb219"
+    },
+    {
+      "index": 101,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_2048_3072_size512",
+      "sha256": "0aed543bd806d377d0bf16d1edcc67fcea13832f283d3f7b632ac8f080a65438",
+      "image_sha256": "b958f2ab288604ff966c5f57174e984b8eabad21194d79c6c3a8ab9eedb6bc1c"
+    },
+    {
+      "index": 102,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_2048_512_size512",
+      "sha256": "9730c401576c6162cc71331f1bf95f95a9fac979e64016080c6cc2928f832e3f",
+      "image_sha256": "4403a80b0e678c3cfda82a11272ae96a63f395f8de630ca56a9e6b874c1a0bfe"
+    },
+    {
+      "index": 103,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_512_2048_size512",
+      "sha256": "52278d620537c6bce6dbc88adeb225b19e2430ec5854ebe475fa19df1021816c",
+      "image_sha256": "8d4339b000ece77a7dcfb403e42c5e41ab8fd04e6a1e9830655ea5a9abf9f40b"
+    },
+    {
+      "index": 104,
+      "id": "TCGA-AR-A0TS-DX1_xmin118843_ymin22812_MPP-0_512_4608_size512",
+      "sha256": "c7e27b10c80113347c5ca64cf4d420211cea4a738d81dba1258b184c91fd7280",
+      "image_sha256": "27db797797dcbab60a061ee495aac1a18c2afdcb65ff0ef2de461805af2fa5e3"
+    },
+    {
+      "index": 105,
+      "id": "TCGA-AR-A256-DX1_xmin41577_ymin17076_MPP-0_0_1024_size512",
+      "sha256": "286ff1b53f4d8f8a4fcef57667d2a71e4289342a250a8ee1874701c0f2e79cae",
+      "image_sha256": "a9ccd51607c8488896bca45d42d68a097e1210651b7d7124e4cc5134521690e1"
+    },
+    {
+      "index": 106,
+      "id": "TCGA-AR-A256-DX1_xmin41577_ymin17076_MPP-0_1024_1536_size512",
+      "sha256": "167c6d6f150db416416303c7e09fa0138a0d65cf146d0c7ab55de2cdfc5d972b",
+      "image_sha256": "369011f56fe2be8c0879b5356a6ed1f0db92ff3c12677e520757fa0627037418"
+    },
+    {
+      "index": 107,
+      "id": "TCGA-AR-A256-DX1_xmin41577_ymin17076_MPP-0_1536_1536_size512",
+      "sha256": "5a54d987e05a423ac923010af6c90d58d8aaab498df0aadf9803c0dff68ee033",
+      "image_sha256": "79cf2bc98ed71ea781fc5b03c802ab94b9424e48982c03ed9ff59c2c35e28387"
+    },
+    {
+      "index": 108,
+      "id": "TCGA-AR-A256-DX1_xmin41577_ymin17076_MPP-0_2048_1536_size512",
+      "sha256": "ca4a51ed049387c0277d61333f74f748f09d0d2041a1afbf004ef041606238dd",
+      "image_sha256": "a2c4da351eaae40f0510680d55e6a7734b8ee232f792fc853d016d81beb37070"
+    },
+    {
+      "index": 109,
+      "id": "TCGA-AR-A256-DX1_xmin41577_ymin17076_MPP-0_512_1536_size512",
+      "sha256": "453ca3a05699db671a86c387bd371596565a5b52c84018f40db1ef0847366db2",
+      "image_sha256": "d16bde950e7bb6fd910c08d79f5a201a6814163593c55362641d129b962dcf35"
+    },
+    {
+      "index": 110,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_0_1536_size512",
+      "sha256": "802731db442326f06483030d513bf053267f531320583b4471def3518f839870",
+      "image_sha256": "313b3adb87c0767b044f44c5ae7ff04ed610fea36d45592e5ca7bd666faa26cd"
+    },
+    {
+      "index": 111,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_0_4096_size512",
+      "sha256": "33acc3d8ba47a41488a07fe998ac937316d3591b978d5d9cbb91a22d0f14439d",
+      "image_sha256": "2906d2a22765db914dce59ca89ad1a27c5687fe949aa2cdcd721ed0388911160"
+    },
+    {
+      "index": 112,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_1024_1024_size512",
+      "sha256": "33c5c75a291ed37b2dba8f9dada0140acd2432823cbb7a1f87eb3cf0eab1ae07",
+      "image_sha256": "8c00f2c435967fc126897c0084e765df22508330ec2e036ff502970a158cec99"
+    },
+    {
+      "index": 113,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_1024_3584_size512",
+      "sha256": "ed61204f49ba08163557e1c051e653f8a1df443b7581c517732469cc7f8af35a",
+      "image_sha256": "61fce2098c1960902d68e0fe1ef694d5b10050f33d529e68b7ed54993175437b"
+    },
+    {
+      "index": 114,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_1536_0_size512",
+      "sha256": "d7da6cd7f2a791470ef607684c1eb85c48a0ac7c0e9247127a75586e1a4a1b0d",
+      "image_sha256": "60330db83e0a090eead27592e3dbd166b82f6c1406bfd0656d0ac2da8ec992e7"
+    },
+    {
+      "index": 115,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_1536_3072_size512",
+      "sha256": "aff1a75519a92978a33af9e13a6ae3b547e9d9a993630ddf072fc527b081bb0a",
+      "image_sha256": "f01bf57aae32870bca5078683148d70eb979abffb90bfe4cdff8a5c371dbe8e7"
+    },
+    {
+      "index": 116,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_1536_512_size512",
+      "sha256": "41c5da952d24feaa6176ce1bed141985d9282fc0763b0de80fa23a165c8538fe",
+      "image_sha256": "b6318509b3ff38bc2f1a2a89328741981fdaaac9c8268489a903bab38988c1cc"
+    },
+    {
+      "index": 117,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_2048_2560_size512",
+      "sha256": "49eb5ccd8ffb0c6f3e690527903988ee28b156c5bc3f25114f1fa49448864282",
+      "image_sha256": "10f833369989cc1c6d832c96be2eb49de842a7e67c50d411663984ba94e53ec6"
+    },
+    {
+      "index": 118,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_2048_5120_size512",
+      "sha256": "b0f7a9a66da89245bd4e9e49f649fd9c5488444502169e0f88df805385dc38aa",
+      "image_sha256": "0282c4fde74acc20f6ab4d91bc2ba9a4e1bcabda108aa94cffd876890f9d90fe"
+    },
+    {
+      "index": 119,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_512_2560_size512",
+      "sha256": "ab589856c1349075c7c24d742e5dcfecf036083ae8dfc82fba67cc4fed275229",
+      "image_sha256": "82b04d3b8406437e27e164791cdf930a8510930b490a20d99fb27f7f60f85a65"
+    },
+    {
+      "index": 120,
+      "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_512_5120_size512",
+      "sha256": "d79521aa58c4a448b284de77198136e78a47294bfd0c9098462bb7549a2748c6",
+      "image_sha256": "92b251d94136b979d52bfb9835a9b72035988a453954a943d04077676e550cef"
+    },
+    {
+      "index": 121,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_0_2048_size512",
+      "sha256": "a60d8befd5964bfb3c95dda626e80f2e10cf25363baaad5b716efc6e41eae437",
+      "image_sha256": "b1b38b581aa098471e238378c01b557fc9f9c95dd153dc83f43e2caf962f55b7"
+    },
+    {
+      "index": 122,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_0_4608_size512",
+      "sha256": "3c085374b0a553376794e30191185a6498c30aea4496abbd515a7a45759d51fb",
+      "image_sha256": "3d954a85ae698911e1f9873fb41f3a1aaf563734c32ae5b588f4b0430419791e"
+    },
+    {
+      "index": 123,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_1024_2048_size512",
+      "sha256": "77097a88e3bbe904af138a9e4ef31f8b0dcca1396d66fc901801397b0190e1bd",
+      "image_sha256": "a5857837b2318ad9609d7c9c64ef7884e6560f6b505d8f68fd8cad9bab822378"
+    },
+    {
+      "index": 124,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_1024_4608_size512",
+      "sha256": "97cbd00c4f91c8e574783a4392502784fe47e57e0e848177b09e20efd3c8161f",
+      "image_sha256": "b07a79161a6861f1e096822d93db66ac2c0f81b289b577d62537ae18f22211c3"
+    },
+    {
+      "index": 125,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_1536_2048_size512",
+      "sha256": "41494a98a99a510e124dac7045b2818411a1b7ee2f1727d7b3e618626e510be0",
+      "image_sha256": "ae1b0cfb350d4d56414ec51a84715bde60b9d9ee7c5c13a3026b00d9579a6c1b"
+    },
+    {
+      "index": 126,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_1536_4608_size512",
+      "sha256": "5a3d71f2bdf98383ee45d89b7e65a56cce1845b45ea60313707f8a37dd726a9a",
+      "image_sha256": "de56b3c909bd6c7208220b87f38462022d75d483d35cad63ed1257bdd5367514"
+    },
+    {
+      "index": 127,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_2048_2048_size512",
+      "sha256": "e56485ddaeae767db536be5e7b52ecf89745e53bdd8dfaa281ae043821a1a81d",
+      "image_sha256": "ab970bc51d6a0cc46a23f242348b350f1b13b252e627fda07d9969792b8fe256"
+    },
+    {
+      "index": 128,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_2048_4608_size512",
+      "sha256": "21b61fe4146fad0345f02e39174054c5af7c6f74e49470e7a72fba47aa184744",
+      "image_sha256": "f5d50cf38c1d9ee0927f2c21898fad0d634efda8c30620a9c259d982b3d1d65d"
+    },
+    {
+      "index": 129,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_2560_2048_size512",
+      "sha256": "fc4bab3e3898ffe07cf4114132b3c5a37e7739d939fd8b61952b05cadaf2d59f",
+      "image_sha256": "a23d1c07f88b9470226ecfe716aab4e15df2d87df32e2350d4a23dc677a3d200"
+    },
+    {
+      "index": 130,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_2560_4608_size512",
+      "sha256": "b43f1917f594ce5425d124d99a9c7e3f1e78b59e768211afbcabdd63a21fd311",
+      "image_sha256": "a560f5be52ebafbc5643ee0f073c3f2043c6a37839bbf4d06794452f825e5046"
+    },
+    {
+      "index": 131,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_3072_2560_size512",
+      "sha256": "f325b33ca03a0a0754f37c23e2acc6f1c4b35db08cb2ef8872c3e6c92e91090d",
+      "image_sha256": "c511f2c72e995eb2e2d625e090c8ae665eb8a4c3c20cad7481e63219a82d066b"
+    },
+    {
+      "index": 132,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_3072_512_size512",
+      "sha256": "5e89043e15d801117945e882504dbdce33935a31e8be0de2d14cb090fc8fa321",
+      "image_sha256": "bedbdaac17b6d48e3599874fb1d3a7950832beab73d90469c15da3d9be9fd476"
+    },
+    {
+      "index": 133,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_512_2560_size512",
+      "sha256": "62c7aa82770f902abd26efa714892f72713149938adfe56e92d8aac7e587ac69",
+      "image_sha256": "a1aa2721174edebb5f62baec873ffbfa5a98479eefd9482c37869b37c1796b15"
+    },
+    {
+      "index": 134,
+      "id": "TCGA-BH-A1EW-DX1_xmin66752_ymin42706_MPP-0_512_512_size512",
+      "sha256": "3609e37cb44a85d6373d7930c52e4118e13845b236edb945407b0f94655b274e",
+      "image_sha256": "60e7b6c0f0fbe7ef79638d9c385e2bd8ee5edd15d44e866f764d365755c2b007"
+    },
+    {
+      "index": 135,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_1024_2048_size512",
+      "sha256": "fd5a7027bd4641ccd56b49e34f1bdd61bfce084bc2bbaa1d8142c021ecba1436",
+      "image_sha256": "78dfb571798844beed783dfbfc16bf719bf5d9cd95fab4156cbdf253b0f94010"
+    },
+    {
+      "index": 136,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_1536_1536_size512",
+      "sha256": "1879807e97d7b6ed0c55074f35d259090b063413823f61c94b0b3a1ed25dcc04",
+      "image_sha256": "a097efe737b3bc07df5ad10be2f4b7458e7babe0d47156bddf6f117c6d854f45"
+    },
+    {
+      "index": 137,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_2048_1024_size512",
+      "sha256": "b09fee5d350bb0062a226ad0ffa7e4ac7f615122c789e737d28dd86276c26c41",
+      "image_sha256": "09417994f947baac967b867b3d499b144b9491dc580667ed43d2ee810d2ba211"
+    },
+    {
+      "index": 138,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_2048_3584_size512",
+      "sha256": "cefcbd8f2d553cc0481307c38012ad09a16313f603548f93d3722a846c93f216",
+      "image_sha256": "44c7db38911793ed50a30784e70f4d2d8566307d7f00792ca954c4bbdc13887f"
+    },
+    {
+      "index": 139,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_2560_3584_size512",
+      "sha256": "06f71ca2a29c800158adf9437db2dfd66dedaa6d6170446518e617ba07cda913",
+      "image_sha256": "687b4b29bb97532cd9cc1c73f27a909962dc57edc7d47c4e78de89194934378b"
+    },
+    {
+      "index": 140,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_3072_3072_size512",
+      "sha256": "b07d6a3c97ae7ceb61a7f2e9d6f3cc13ec323fe12767ee4b69c44da3e7e2453d",
+      "image_sha256": "1b5f0f1884fc928abac2614b51e57c70edf8422121c4348273973457e46d11f7"
+    },
+    {
+      "index": 141,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_3584_2560_size512",
+      "sha256": "c78424df0a3e01a89d0fa1f99467b558e94c42d82c20a2eba76430f3c7cf2beb",
+      "image_sha256": "7001184daec5147d61abf7f2087ebb19a534fa3b3b60753256f0c02ff6cf8a79"
+    },
+    {
+      "index": 142,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_3584_5120_size512",
+      "sha256": "d85ceffb04744d079d5ccfad12734eb11dd7e90deee93aeeba70df9f00eec7d8",
+      "image_sha256": "e9395de65e1c8efa37e3698fee2edde1a5a0ad059c55839ee00be28be9f70e15"
+    },
+    {
+      "index": 143,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_4096_4608_size512",
+      "sha256": "3166125387bf2509f067b8d7f09207fa2f07e6aee4fb7b57d5d890a9df17867c",
+      "image_sha256": "b627931b6e90e65747262d2039c59acfcc56641969e0dd12f77983bcb852d1c2"
+    },
+    {
+      "index": 144,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_4608_4096_size512",
+      "sha256": "4525ab28500a6c93f29da2c07257440cfef6576089ba5f79746b50a4f4b7a45c",
+      "image_sha256": "a9fef20a81f9b77fbecaa9df08889cf5d7420e411c28a74f7787e58cc4d849c5"
+    },
+    {
+      "index": 145,
+      "id": "TCGA-C8-A26Y-DX1_xmin29748_ymin36769_MPP-0_512_1024_size512",
+      "sha256": "6a001952d9c8b71b5ee7528ddff512f5e91cae29ecaff28a914ee9c930026d36",
+      "image_sha256": "55673e897786ae0be2d2d5b34cc580cb968159736d494ecc99cc9209954e3263"
+    },
+    {
+      "index": 146,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_0_1024_size512",
+      "sha256": "4f079120494cb1e510ae4e21793002e4aba37f77309ce3c2fecf1894e59d8e0e",
+      "image_sha256": "62ebaaf5d3f2acc2a754786ccc184da38992a1018ae83ae49795cc461878f31b"
+    },
+    {
+      "index": 147,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_0_3584_size512",
+      "sha256": "a9644f7fc361bd64e3691018aac1f6f5649e3e6445ea6b83d51104638ca6a896",
+      "image_sha256": "e2fef92df2e380f8145a52da355f5bf898744e9e1f25fe7b5e8c82fd05f12489"
+    },
+    {
+      "index": 148,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_1024_2560_size512",
+      "sha256": "6dab540ef8bdf2091fdaddc7ee3b9950878b971c230f5a64d3ca8572fe109ef6",
+      "image_sha256": "a67a6968556de84971a39cce5d5aa40ce9111a7ef93cf59dd13fd9222e1f2123"
+    },
+    {
+      "index": 149,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_1024_5120_size512",
+      "sha256": "c04e3dbb5dd090c9764c15791ebf9b87f8a5c3413c0922a6ecbdc828fe032bb1",
+      "image_sha256": "b08610b2863072fd935db329633a525de9b94cddd0d6b480622deea85fb7e6da"
+    },
+    {
+      "index": 150,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_1536_1536_size512",
+      "sha256": "c2fcfbe74d48ef52400f7be7b711f617f073890f41bc1bd2cb62c90d66040251",
+      "image_sha256": "a9f3996042dbeee28004a765f065b88e0584b84a91e886625c620f0547317898"
+    },
+    {
+      "index": 151,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_1536_4096_size512",
+      "sha256": "0c83d22b0010305f7dd56168968197008b3c6831e977f99b505187466a472458",
+      "image_sha256": "61c94aa11978a0000898fe9ce01c7f7d12cf18c445111838f18458b454fc6e44"
+    },
+    {
+      "index": 152,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_2048_3072_size512",
+      "sha256": "11cc0f6eb6cc8d3dc19192b38403b9fe30154637d7c2163e3a79e9c9a4f173e4",
+      "image_sha256": "1459ce4ee09d88d05b849e47113d3f583e3c04c185734ec758caa997e5e08d12"
+    },
+    {
+      "index": 153,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_2048_512_size512",
+      "sha256": "48652c86f2c61848e0b4cdd05158982179699bd3318ce54d09fe8b1abe6a736d",
+      "image_sha256": "be948d68d891741a66a88353dab5f79d8989a01b2961ceead288d82d20f5ae54"
+    },
+    {
+      "index": 154,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_2560_2048_size512",
+      "sha256": "9c14914f8872c4c8b7d390cd17d1008983556c970020f3cf9cbfc51348533304",
+      "image_sha256": "418094b9c41ad0d5bf6826dbc1b0b17dd1a4543ef6914d595f2a70c18d7e5671"
+    },
+    {
+      "index": 155,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_2560_4608_size512",
+      "sha256": "67ab3c2895f72580f0dfe6a41bbbd547550e64015a0c05cbf9c72b3e12511278",
+      "image_sha256": "f547d8d2c9d5251b50a786e8aa80f947dca71ba101c484cadbaa83ef0c987b83"
+    },
+    {
+      "index": 156,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_3072_1536_size512",
+      "sha256": "8a39340e410410de785f79d66273ceef70c7652c3146e9ad1378efc4e0f4ce96",
+      "image_sha256": "e613ab4ee82c7ee1a1a3b02d1a7871fa264494440d9377854dd396d0ad232e33"
+    },
+    {
+      "index": 157,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_3072_4096_size512",
+      "sha256": "89de5df29529668a69f6a3e2b59a9727cbab03dd6d4efe98f2b67a860b35c894",
+      "image_sha256": "7b5610834688be69d8119d350aecd935516cc3b6957307a2271d9400f40c7877"
+    },
+    {
+      "index": 158,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_3584_3072_size512",
+      "sha256": "9b14fb8f18369321a3d96538dde059fab66095ffa4b8b1834416a1235fa492b4",
+      "image_sha256": "032a598b827e3a81c9a17807997a0f5a41a4e1eeacd26d9c027ad72cddb92431"
+    },
+    {
+      "index": 159,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_3584_512_size512",
+      "sha256": "19930d048064088544c39a2e51f6c6173f9a4680573e37f06df5386f6c6271b3",
+      "image_sha256": "23e3721576535949763cc82e6461f2e0a342982073c0a427641a1585ea2e3973"
+    },
+    {
+      "index": 160,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_4096_2048_size512",
+      "sha256": "2ec678660312b6751e53960b5a46c1f597b7d5c1da0658b0a91cceebec874ace",
+      "image_sha256": "08396648fb666b243bdd9652f52fddefa6ffaa1293b5df29c87906b530061ca4"
+    },
+    {
+      "index": 161,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_4096_4608_size512",
+      "sha256": "5ce9feaf2961ba9abc28e528ac36d1d4cbdabb7acbffd08b72af74f34f9cd95c",
+      "image_sha256": "b5cc36d5de5cea622b16977bb2259bf41b1cd8e9e60f09119426cad41e165fec"
+    },
+    {
+      "index": 162,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_4608_1024_size512",
+      "sha256": "1d0b3f870896b9fa38272efa6a442aae1d337f4428f409d234b5f908812c64eb",
+      "image_sha256": "d6c348bbfcfb252da9e62ceab2fe8e89dfa0095aa7d788c0fe326d924cd5b554"
+    },
+    {
+      "index": 163,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_4608_3584_size512",
+      "sha256": "7b7705279e03f229472e147beb6bc34245f9068b592f55e3ca7f23232f9ce795",
+      "image_sha256": "99e6718ee75f3d4c101675024695d66c4327db88eb19af3a5d2fc83265ca6fbe"
+    },
+    {
+      "index": 164,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_4608_5632_size512",
+      "sha256": "73db772a90d4eefa8d20f76abac7166c58369792fb5b67fad1ab0a2a93b11ec5",
+      "image_sha256": "fe790c4149469f093623a227a4f018035829f13a78a617d37857096e06e8aba0"
+    },
+    {
+      "index": 165,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_5120_2560_size512",
+      "sha256": "25e0bf672c38c540f4603f55c5f45533fdae78720ed4be81bd63b55105aaa71e",
+      "image_sha256": "4efeb7470c78bcda19919dbf049fd90e68044a3dafbf90197535cf9c585e68cc"
+    },
+    {
+      "index": 166,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_5120_5120_size512",
+      "sha256": "2612ab7a46b407d22def7906de9651076c13b688b4dac7f3f89d3b286b452175",
+      "image_sha256": "8c231bce12784aced795f3618c959473a1231aa54d3f93fc3a7a5097b4f353c7"
+    },
+    {
+      "index": 167,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_512_1536_size512",
+      "sha256": "64132c085e538d7594b3f77d9e9de9b423cbc6b1c7a259eccc5b9cfcbf514ad7",
+      "image_sha256": "84a8027fd7d74d0d36373307e25da3c78ba12282086c6d0aff17f1ed8bbf4b6a"
+    },
+    {
+      "index": 168,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_512_4608_size512",
+      "sha256": "0c0992ec1de0516f3bb0a5b880b88a69cf849dced62aecba4f86821badebb270",
+      "image_sha256": "3d02b6df563da237d065b12225ed738d603ffd2c93ed3fbb0249212817fc9099"
+    },
+    {
+      "index": 169,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_5632_1024_size512",
+      "sha256": "02ef8655aa8f9ebc2bc7fc32fdfd9a1680c1ae0450e5aa5c422b0dec8bddff02",
+      "image_sha256": "e9b3b35b9e14507d987d20dd441ffbe6e07479e0a97acc64f7dd214ba981884a"
+    },
+    {
+      "index": 170,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_5632_3584_size512",
+      "sha256": "b23c9ddecdf82631709d61d0d44b2956eb820fa9d9ad410bd6567aaea6a79428",
+      "image_sha256": "90993255eebdce3fa9cf1666db34414455c388d9dc5a01b55bc20a7c7921b4dd"
+    },
+    {
+      "index": 171,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_6144_2560_size512",
+      "sha256": "b2617d6129d673088d606539265aabc050000c4bc954dd514055bf647758ae52",
+      "image_sha256": "d901a4424311ac61f1ef2a728411568bf4ec5307275d18341e98009560253a93"
+    },
+    {
+      "index": 172,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_6144_5120_size512",
+      "sha256": "4e6e1d9d01376563b83636072b8b29997d94d3d559f26417f2a56354eb5788ac",
+      "image_sha256": "601ba66513a3ae72116d739aab3c0bf43e78fb0e60e3638e726c40b6daaf4327"
+    },
+    {
+      "index": 173,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_6656_1536_size512",
+      "sha256": "bb2cb80d8739f05d0792f99f3603d97bd3aaebe6e459510d6ce0931241609ff4",
+      "image_sha256": "1031a5957e3478f52f5f61441bbe6540f6b473df48a87468b0e81bfb8d8addd6"
+    },
+    {
+      "index": 174,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_6656_4096_size512",
+      "sha256": "abd746d10136c65b99c33bcc3cbe9d2ebe36b7302688a46022a71084b28c0dab",
+      "image_sha256": "c94764b4e6481325f7efd1cdbd32a4cbbb141ffae8bdcb7fc04e7bb5aa3689dc"
+    },
+    {
+      "index": 175,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_7168_0_size512",
+      "sha256": "b11de4731968f02893a606d813b2309e28f855861209af4cca66482268e27549",
+      "image_sha256": "77dbd6dedcb071a39113a027336fe96ac07d5ace39b419f649b1e1ab648e2ff1"
+    },
+    {
+      "index": 176,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_7168_3072_size512",
+      "sha256": "3db695565ea25ead7f2e3edb79e58486831bebc66798bb63471834aa082489ea",
+      "image_sha256": "cc2a784f22e02d8cff24491d39d1296581dc39de399d6b9d3d80325a367d1d80"
+    },
+    {
+      "index": 177,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_7168_512_size512",
+      "sha256": "66f899387ef55d0de0dacc362df3648fa6e8a2da480098dd48e988ca3ce44fd8",
+      "image_sha256": "94c8ab17262b5c4242f973c971b2504c52a443143e41a46ce5495f37b9878cbd"
+    },
+    {
+      "index": 178,
+      "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_7680_2048_size512",
+      "sha256": "4e496e2049b47c69b6021ad3e0131c2587dc02082116cc7400c63375dba4f7b1",
+      "image_sha256": "41ef73ef08b056011e022dd3feba3d46bc27833a54c0d5f0f71cbf3774733ddb"
+    },
+    {
+      "index": 179,
+      "id": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843_MPP-0_0_1536_size512",
+      "sha256": "c3b2ffa9d3b315c97c81096a27c59aaf118c0bb748bfaa66f8b114ad500f963e",
+      "image_sha256": "ec8b30644457cdece03dc7b6e2a35434a05c562f847a692effffdd1bf88d5e9f"
+    },
+    {
+      "index": 180,
+      "id": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843_MPP-0_1024_0_size512",
+      "sha256": "db2611a4dc8337607759f44f7b34452cde92168cc9626052cf993d674793f38c",
+      "image_sha256": "b81067f5a85af145e64a0c49d5469b133c0d51e681801b78f87eb93594f3a280"
+    },
+    {
+      "index": 181,
+      "id": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843_MPP-0_1024_3072_size512",
+      "sha256": "23904891ae54a8ea31f3078c68f8f1241f0e7ee24815cdc146691aa03cc3aed5",
+      "image_sha256": "3fb382afe3a8c630707baf9b12a0b769f1f9620569544b5e571074d23a6d2fd8"
+    },
+    {
+      "index": 182,
+      "id": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843_MPP-0_1536_2048_size512",
+      "sha256": "48007409c9aa848da2461a53c8324dab7c9e78fe441951dc0ae1feaeeef97435",
+      "image_sha256": "7a20fed1e635154a10430229b14757951e5129091b4f850216ba765bebcaeb8f"
+    },
+    {
+      "index": 183,
+      "id": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843_MPP-0_512_1024_size512",
+      "sha256": "d2679495158302b352a80f13228e0bb00023b0094093276957bc7f97eb1f96eb",
+      "image_sha256": "db9aad466801ab30c062654dea13a98e734a59ec6d5828e6b839f4e971940093"
+    },
+    {
+      "index": 184,
+      "id": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843_MPP-0_512_512_size512",
+      "sha256": "c7b9364d8a4d6084bd6771a9b79a52bddc45fac44e82ece427aa282dc121eb6a",
+      "image_sha256": "066d007940ef3e29612386b14d804d211a277070325cae5e30835b9cf90fd2ff"
+    }
+  ],
+  "treatments": [
+    {
+      "name": "temp1_mu0",
+      "family": "temperature",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0"
+    },
+    {
+      "name": "temp1_mu1",
+      "family": "temperature",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1"
+    },
+    {
+      "name": "temp1.5_mu0",
+      "family": "temperature",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1.5,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0"
+    },
+    {
+      "name": "temp1.5_mu1",
+      "family": "temperature",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1.5,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1"
+    },
+    {
+      "name": "temp2_mu0",
+      "family": "temperature",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 2,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0"
+    },
+    {
+      "name": "temp2_mu1",
+      "family": "temperature",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 2,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1"
+    },
+    {
+      "name": "temp3_mu0",
+      "family": "temperature",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 3,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0"
+    },
+    {
+      "name": "temp3_mu1",
+      "family": "temperature",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 3,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1"
+    },
+    {
+      "name": "temp4_mu0",
+      "family": "temperature",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 4,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0"
+    },
+    {
+      "name": "temp4_mu1",
+      "family": "temperature",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 4,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1"
+    },
+    {
+      "name": "blockalpha0_mu1",
+      "family": "block_fidelity",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 0,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1"
+    },
+    {
+      "name": "blockalpha0.25_mu1",
+      "family": "block_fidelity",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 0.25,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1"
+    },
+    {
+      "name": "blockalpha0.5_mu1",
+      "family": "block_fidelity",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 0.5,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1"
+    },
+    {
+      "name": "presence40_mu0",
+      "family": "presence",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0",
+      "gamma": 40
+    },
+    {
+      "name": "presence40_mu1",
+      "family": "presence",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1",
+      "gamma": 40
+    },
+    {
+      "name": "presence120_mu0",
+      "family": "presence",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0",
+      "gamma": 120
+    },
+    {
+      "name": "presence120_mu1",
+      "family": "presence",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1",
+      "gamma": 120
+    },
+    {
+      "name": "presence400_mu0",
+      "family": "presence",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0",
+      "gamma": 400
+    },
+    {
+      "name": "presence400_mu1",
+      "family": "presence",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1",
+      "gamma": 400
+    },
+    {
+      "name": "presence1200_mu0",
+      "family": "presence",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0",
+      "gamma": 1200
+    },
+    {
+      "name": "presence1200_mu1",
+      "family": "presence",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1",
+      "gamma": 1200
+    },
+    {
+      "name": "presence4000_mu0",
+      "family": "presence",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0",
+      "gamma": 4000
+    },
+    {
+      "name": "presence4000_mu1",
+      "family": "presence",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1",
+      "gamma": 4000
+    },
+    {
+      "name": "presence12000_mu0",
+      "family": "presence",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0",
+      "gamma": 12000
+    },
+    {
+      "name": "presence12000_mu1",
+      "family": "presence",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1",
+      "gamma": 12000
+    },
+    {
+      "name": "regions_components_mu0",
+      "family": "region_moves",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0",
+      "regions": "components"
+    },
+    {
+      "name": "regions_components_mu1",
+      "family": "region_moves",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1",
+      "regions": "components"
+    },
+    {
+      "name": "regions_slic_mu0",
+      "family": "region_moves",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0",
+      "regions": "slic"
+    },
+    {
+      "name": "regions_slic_mu1",
+      "family": "region_moves",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1",
+      "regions": "slic"
+    },
+    {
+      "name": "hedcontrast1_mu0",
+      "family": "image_boundary",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 1,
+          "contrast_sigma": 0.1,
+          "color_space": "hed",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0"
+    },
+    {
+      "name": "hedcontrast1_mu1",
+      "family": "image_boundary",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 1,
+          "contrast_sigma": 0.1,
+          "color_space": "hed",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1"
+    },
+    {
+      "name": "hedcontrast4_mu0",
+      "family": "image_boundary",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 4,
+          "contrast_sigma": 0.1,
+          "color_space": "hed",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0"
+    },
+    {
+      "name": "hedcontrast4_mu1",
+      "family": "image_boundary",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 4,
+          "contrast_sigma": 0.1,
+          "color_space": "hed",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1"
+    },
+    {
+      "name": "appearance0.1_mu0",
+      "family": "regional_evidence",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0",
+      "appearance_weight": 0.1
+    },
+    {
+      "name": "appearance0.1_mu1",
+      "family": "regional_evidence",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1",
+      "appearance_weight": 0.1
+    },
+    {
+      "name": "appearance0.3_mu0",
+      "family": "regional_evidence",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0",
+      "appearance_weight": 0.3
+    },
+    {
+      "name": "appearance0.3_mu1",
+      "family": "regional_evidence",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1",
+      "appearance_weight": 0.3
+    },
+    {
+      "name": "appearance1_mu0",
+      "family": "regional_evidence",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0",
+      "appearance_weight": 1
+    },
+    {
+      "name": "appearance1_mu1",
+      "family": "regional_evidence",
+      "mu": 1,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 1,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu1",
+      "appearance_weight": 1
+    },
+    {
+      "name": "appearance_only",
+      "family": "appearance_control",
+      "mu": 0,
+      "config": {
+        "name": "bcss_multiscale_full512",
+        "dataset": {
+          "name": "bcss",
+          "root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+          "split": "dev",
+          "full_tile": true
+        },
+        "classifier": {
+          "name": "tia_unet_fullres",
+          "checkpoint": "data/outputs/tonight/full512/best.pt",
+          "weights": "data/tiatoolbox/models/fcn_resnet50_unet-bcss.pth",
+          "temperature": 1.0,
+          "cache_tag": "tonight_full512"
+        },
+        "problem": {
+          "alpha": 1.0,
+          "lam": 8,
+          "eta": 1.0,
+          "types": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normalize": true,
+          "table": "experiments/bcss_wcsp/configs/tables/bcss_elicited.csv",
+          "temperature": 1,
+          "contrast_beta": 0.0,
+          "contrast_sigma": 0.1,
+          "color_space": "rgb",
+          "instance_gamma": 0.0,
+          "long_distance": 8.0,
+          "long_probability": 0.0,
+          "long_seed": 0,
+          "long_max_edges": 2000000
+        },
+        "solver": {
+          "name": "hierarchy",
+          "levels": 3,
+          "size": 4,
+          "mu": 0,
+          "block_alpha": 1,
+          "block_lam": 8,
+          "block_types": [
+            1,
+            2
+          ],
+          "max_rounds": null,
+          "pixel": {
+            "name": "blocks",
+            "block": 100,
+            "max_rounds": null,
+            "inner": {
+              "name": "icm",
+              "max_sweeps": null
+            }
+          },
+          "block_max_sweeps": null
+        },
+        "paths": {
+          "cache": "$WCSP_FULLRES_CACHE",
+          "runs": "$WCSP_FULLRES_OUT/runs"
+        }
+      },
+      "control": "temp1_mu0"
+    }
+  ],
+  "class_order": [
+    "tumor",
+    "inflammatory",
+    "stroma",
+    "necrosis",
+    "other"
+  ],
+  "fit_root": "/scratch2/rnene/rnene/csci401/csci-401-capstone-histopathology/data/bcss",
+  "fitting_tiles": 7768,
+  "region_budget": {
+    "passes": 2,
+    "maximum_regions": 32,
+    "minimum_pixels": 64
+  },
+  "selection": "Development only; no validation inputs used.",
+  "temperature_semantics": "Temperature and appearance affect coarse evidence reconstructed from pixel unaries."
+}
