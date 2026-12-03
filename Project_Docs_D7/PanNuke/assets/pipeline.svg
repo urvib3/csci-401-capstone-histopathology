@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Frozen HoVer-Net and patch-wide type-set WCSP</title>
+<desc id="desc">An H and E patch goes through frozen HoVer-Net to get type probabilities and instance masks. Probabilities are pooled per nucleus and passed to a joint type-set WCSP. A Breast fit prior supplies patch context. Output keeps the same masks and revises types. The pixel and block hierarchy is a separate experiment.</desc>
+<rect width="1200" height="330" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" font-size="21" fill="#202b35" text-anchor="middle">
+<rect x="15" y="50" width="220" height="100" fill="#f5f7f8" stroke="#647783"/>
+<text x="125" y="87">256 x 256 patch</text><text x="125" y="119">Frozen HoVer-Net</text>
+<rect x="325" y="50" width="220" height="100" fill="#f5f7f8" stroke="#647783"/>
+<text x="435" y="87">Masks + six TP</text><text x="435" y="119">probabilities</text>
+<rect x="635" y="50" width="220" height="100" fill="#f5f7f8" stroke="#647783"/>
+<text x="745" y="87">Pool each nucleus</text><text x="745" y="119">Joint type-set WCSP</text>
+<rect x="945" y="50" width="240" height="100" fill="#f5f7f8" stroke="#647783"/>
+<text x="1065" y="87">Same masks</text><text x="1065" y="119">Revised type labels</text>
+<text x="745" y="238">Breast fit GT: learn type-set prior</text>
+<text x="600" y="303" font-size="19">Background stays fixed. No other patches are read during optimization.</text>
+</g>
+<g stroke="#647783" stroke-width="2" fill="none">
+<path d="M235 100H310m-12-7 12 7-12 7M545 100H620m-12-7 12 7-12 7M855 100H930m-12-7 12 7-12 7M745 210V160m-7 12 7-12 7 12"/>
+</g></svg>
