@@ -1,0 +1,38 @@
+# Deliverable 7: Task Division
+
+**Internal task division. Website publishing follows the final review checklist below.**
+
+Each person owns one component and provides their own finished content, figures and document exports. Reuse existing work; no new experiment sweeps or separate demo recording are needed.
+
+| Owner | Component | Tasks | Done when |
+| --- | --- | --- | --- |
+| **Kashvi** | **PanNuke guide** | Setup/dependencies, data and checkpoint downloads, configuration variables, exact run commands and expected outputs. Explain the pipeline, experiments, results, limitations, troubleshooting and how to extend it. Include diagrams and patch examples. | The guide is complete, commands are checked, and website-ready content plus a PDF export are supplied. |
+| **Ryan** | **BCSS guide** | Same scope as PanNuke: setup, downloads, configuration, commands, outputs, pipeline, experiments, results, limitations, troubleshooting and extension steps. Include diagrams and before/after examples. | The guide is complete, commands are checked, and website-ready content plus a PDF export are supplied. |
+| **Abhishek** | **Architecture and maintenance reference** | System overview, repository map, architecture/data-flow diagrams, design choices, shared CLI/script and data/artifact reference. Write the operations runbook: logs, common failures, backup/restore, recovery and applicable key rotation. | The reference and runbook explain how the system connects, runs and can be maintained; final documents and website content are supplied. |
+| **Aakanksha** | **QA and handoff** | Independently check both guides with minimal smoke runs and existing tests; record findings. Compile owner-supplied known issues, roadmap and changelog. Complete the dated access/expiry/handoff checklist, final-release/tag and submission checks. Coordinate stakeholder acknowledgment. | QA evidence and the handoff pack are complete; pending items are identified; submission and stakeholder access are verified. Guide owners fix their own issues. |
+| **Urvi** | **GitHub Pages website** | Build the homepage/Quick Start, navigation and simple responsive layout. Integrate finished guides, figures and downloads. Include privacy/research-limitations notes and the existing presentation-video link. Configure deployment and document publishing/rollback. Check links, images, downloads, video and mobile readability. | The complete website preview works and is ready for approval. Other owners provide their own writing and PDF exports. |
+
+## Everyone
+
+- Finish and check your own component, including commands, figures, results and limitations.
+- Give Aakanksha your known issues, changelog entries and completion evidence.
+- Give Urvi finished content and downloads; review your section after integration.
+- Keep credentials, datasets, caches, large weights and video files out of ordinary Git commits. Use appropriate download/storage links.
+- Mark inapplicable requirements N/A rather than inventing APIs, databases or services.
+
+## GitHub Pages
+
+- Expected URL after configuration: **https://urvib3.github.io/csci-401-capstone-histopathology/**
+- Build the project-wide site separately, proposed source: `docs/site/`.
+- Leave `docs/deliverable7/index.html` and its assets unchanged. Preserve its separate path when publishing.
+- The site hosts documentation/results; the research code runs separately.
+
+## Final checks
+
+- [ ] Both pipeline guides, architecture/reference, operations runbook, QA summary, known issues/roadmap and changelog are complete.
+- [ ] Configuration examples explain required variables; applicable backup/restore, credential rotation and expiration details are documented.
+- [ ] Stakeholder repo/service ownership, OWNER/ADMIN access and applicable 2FA/recovery transfer are verified.
+- [ ] Existing presentation video serves as the demo, per TA confirmation; playback, audio, access and absence of exposed secrets are checked.
+- [ ] After approval, create/verify the final D7 release/tag and publish the reviewed site.
+- [ ] Submit one ZIP or top-level link containing the documentation, video/link, repo links and completed handoff checklist.
+- [ ] Email the stakeholder, cc the mentor, requesting approval/edits within 48–72 hours.
