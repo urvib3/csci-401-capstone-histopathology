@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-12-05T15:56:11.405684-08:00",
+  "duration_seconds": 0.534,
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "wcsp",
+    "--help"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "10_bcss_help.log"
+}

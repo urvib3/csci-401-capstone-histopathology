@@ -1,0 +1,10 @@
+Collecting numpy
+  Downloading numpy-2.5.5-cp312-cp312-macosx_14_0_arm64.whl.metadata (6.6 kB)
+Downloading numpy-2.5.5-cp312-cp312-macosx_14_0_arm64.whl (5.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 42.1 MB/s eta 0:00:00
+Installing collected packages: numpy
+Successfully installed numpy-2.5.5
+WARNING: The directory '${HOME}/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+
+[notice] A new release of pip is available: 24.3.1 -> 26.3
+[notice] To update, run: ${QA_CLONE}/.venv/bin/python -m pip install --upgrade pip

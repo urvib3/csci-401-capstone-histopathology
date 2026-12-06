@@ -1,0 +1,22 @@
+{
+  "started_at": "2026-12-05T15:52:19.280547-08:00",
+  "duration_seconds": 180.876,
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "pip",
+    "install",
+    "-r",
+    "requirements.txt",
+    "tiatoolbox==2.1.2",
+    "numba",
+    "pyyaml",
+    "scipy",
+    "matplotlib",
+    "scikit-image",
+    "opencv-python-headless"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "04_pannuke_full_install.log"
+}

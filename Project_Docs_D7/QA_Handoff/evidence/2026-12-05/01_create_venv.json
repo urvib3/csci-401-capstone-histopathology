@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-12-05T15:51:27.325661-08:00",
+  "duration_seconds": 1.671,
+  "command": [
+    "python3.12",
+    "-m",
+    "venv",
+    ".venv"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "01_create_venv.log"
+}

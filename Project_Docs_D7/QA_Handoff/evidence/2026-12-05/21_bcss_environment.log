@@ -1,0 +1,23 @@
+{
+  "python": "3.12.8",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "pipeline": "bcss",
+  "packages": {
+    "numpy": "2.4.3",
+    "pillow": "12.1.1",
+    "pytest": "9.2.0",
+    "pytoulbar2": "1.4.0.3",
+    "torch": "2.5.1",
+    "torchvision": "0.20.1",
+    "tiatoolbox": "2.1.3",
+    "numba": "0.65.1",
+    "scipy": "1.17.0",
+    "pandas": "3.0.2",
+    "pyyaml": "6.0.2",
+    "matplotlib": "3.11.0",
+    "scikit-image": "0.26.0",
+    "opencv-python": "4.14.0.94",
+    "opencv-python-headless": null
+  },
+  "scope": "Installed metadata; no model inference or native-library import test"
+}

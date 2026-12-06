@@ -1,0 +1,24 @@
+usage: python -m wcsp [-h] --config CONFIG [--split SPLIT] [--shard SHARD]
+                      [--shards SHARDS] [--run RUN] [--against AGAINST]
+                      [--set KEY=VALUE] [--limit LIMIT]
+                      [--batch-size BATCH_SIZE] [--id ID] [--out OUT]
+                      {predict,calibrate,solve,summarize,compare,elicit,show}
+
+positional arguments:
+  {predict,calibrate,solve,summarize,compare,elicit,show}
+
+options:
+  -h, --help            show this help message and exit
+  --config CONFIG
+  --split SPLIT
+  --shard SHARD         i/n, 0-based; defaults to
+                        $SLURM_ARRAY_TASK_ID/--shards
+  --shards SHARDS
+  --run RUN             run name under paths.runs (default: config name)
+  --against AGAINST     baseline run name for `compare`
+  --set KEY=VALUE       override a config value, e.g. problem.lam=2
+  --limit LIMIT         use N samples spread over the split (0 = all), before
+                        sharding
+  --batch-size BATCH_SIZE
+  --id ID               sample id for `show`
+  --out OUT             output path for `elicit` / `show`

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "${REPO}/Project_Docs_D7/QA_Handoff/verify_bcss_saved.py", line 140, in <module>
+    main()
+  File "${REPO}/Project_Docs_D7/QA_Handoff/verify_bcss_saved.py", line 136, in main
+    print(json.dumps(verify(args.repo.resolve()), indent=2))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${REPO}/Project_Docs_D7/QA_Handoff/verify_bcss_saved.py", line 70, in verify
+    ignored_ids = {row["id"] for row in protocol["ignored_tiles"]}
+                   ~~~^^^^^^
+TypeError: string indices must be integers, not 'str'

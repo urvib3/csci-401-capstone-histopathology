@@ -1,0 +1,108 @@
+.............................................................FFFF....... [ 59%]
+.................................................                        [100%]
+=================================== FAILURES ===================================
+____________ test_icm_counts_distinguish_convergence_and_sweep_cap _____________
+
+    def test_icm_counts_distinguish_convergence_and_sweep_cap():
+        pr, labels, _ = toy()
+        limited = ICMSolver(max_sweeps=1).solve(pr, labels)
+>       assert limited.stats['sweeps'] == 1
+               ^^^^^^^^^^^^^
+E       AttributeError: 'SolveResult' object has no attribute 'stats'
+
+tests/wcsp/test_iteration_instrumentation.py:23: AttributeError
+___________ test_nested_stage_and_block_counts_match_streamed_events ___________
+
+    def test_nested_stage_and_block_counts_match_streamed_events():
+        pr, labels, _ = toy()
+        solver = get_solver({'name': 'blocks', 'block': 3, 'max_rounds': 2, 'inner': {
+            'name': 'chain', 'stages': [{'name': 'icm', 'max_sweeps': 3}, {'name': 'icm', 'max_sweeps': 2}]}})
+        events = []
+        with capture_events(events.append):
+            result = solver.solve(pr, labels)
+>       counts = iteration_totals(result.stats)
+                                  ^^^^^^^^^^^^
+E       AttributeError: 'SolveResult' object has no attribute 'stats'
+
+tests/wcsp/test_iteration_instrumentation.py:41: AttributeError
+_________________ test_real_toulbar_counts_and_no_search_limit _________________
+
+    def test_real_toulbar_counts_and_no_search_limit():
+        pytest.importorskip('pytoulbar2')
+        pr, init, _ = toy((1, 3))
+        events = []
+        with capture_events(events.append):
+>           result = get_solver({'name': 'toulbar2', 'time_limit': None}).solve(pr, init)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/wcsp/test_iteration_instrumentation.py:55: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <wcsp.solve.toulbar2.Toulbar2Solver object at 0x12b0422d0>
+problem = GridProblem(unary=array([[[0.2224147 , 0.        , 0.74574418, 2.60957568, 0.21894632],
+        [0.41300714, 0.       ...one, active=None, constant=0.0, long_edges=array([], shape=(0, 2), dtype=int64), long_weights=array([], dtype=float64))
+init = array([[3, 3, 4]])
+
+    def solve(self, problem, init):
+        start = time.perf_counter()
+        labels = np.array(init, dtype=np.int64)
+        cfn, flat = self.build(problem, labels)
+        build_seconds = time.perf_counter() - start
+>       result = cfn.Solve(showSolutions=0, timeLimit=int(np.ceil(self.time_limit)))
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: must be real number, not NoneType
+
+wcsp/solve/toulbar2.py:111: TypeError
+________________ test_pipeline_persists_details_and_csv_totals _________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x12b083230>
+tmp_path = PosixPath('/private${TMPDIR}/pytest-of-user/pytest-0/test_pipeline_persists_details0')
+
+    def test_pipeline_persists_details_and_csv_totals(monkeypatch, tmp_path):
+        from wcsp import pipeline
+        from wcsp.classifiers.base import Prediction
+        from wcsp.data.base import Sample
+        _, target, probs = toy()
+        sample = Sample('tile', np.zeros((9, 9, 3), dtype=np.uint8), target)
+        class Data:
+            ids = ['tile']
+            def __len__(self): return 1
+            def __getitem__(self, index): return sample
+        class Store:
+            def __contains__(self, key): return True
+            def load(self, key): return Prediction(probs)
+        monkeypatch.setattr(pipeline, 'dataset_for', lambda *args: Data())
+        monkeypatch.setattr(pipeline, 'store_for', lambda *args: Store())
+        cfg = ExperimentConfig('test', {'name': 'bcss', 'split': 'dev'},
+            {'name': 'fake', 'temperature': 1}, ProblemConfig(),
+            {'name': 'blocks', 'whole': True, 'max_rounds': 2, 'inner': {'name': 'icm', 'max_sweeps': 3}})
+        path = pipeline.solve(cfg, 'dev', run_dir=tmp_path, save_labels=False)
+>       events = [json.loads(line) for line in path.with_suffix('.iterations.jsonl').read_text().splitlines()]
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/wcsp/test_iteration_instrumentation.py:81: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/private${TMPDIR}/pytest-of-user/pytest-0/test_pipeline_persists_details0/shard_0000_of_0001.iterations.jsonl')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/private${TMPDIR}/pytest-of-user/pytest-0/test_pipeline_persists_details0/shard_0000_of_0001.iterations.jsonl'
+
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py:1013: FileNotFoundError
+----------------------------- Captured stdout call -----------------------------
+  1/1 tile: E 91.9 -> 51.4, changed 37.0%, 0.0s
+4 failed, 117 passed in 73.47s (0:01:13)

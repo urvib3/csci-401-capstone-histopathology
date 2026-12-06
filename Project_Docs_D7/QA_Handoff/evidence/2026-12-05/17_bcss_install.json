@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-05T15:58:01.482528-08:00",
+  "duration_seconds": 193.744,
+  "command": [
+    "../bcss-env/bin/python",
+    "-m",
+    "pip",
+    "install",
+    "-r",
+    "experiments/bcss_wcsp/requirements-training.txt"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "17_bcss_install.log"
+}

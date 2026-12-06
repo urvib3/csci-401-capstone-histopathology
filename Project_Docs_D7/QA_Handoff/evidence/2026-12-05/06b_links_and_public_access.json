@@ -1,0 +1,407 @@
+{
+  "checked_at": "2026-12-05T15:54:41.467081-08:00",
+  "source_commit": "f71f4fe3cc49173c233ca43e3586dd50b47f9400",
+  "local_links": [
+    {
+      "document": "Project_Docs_D7/PanNuke/README.md",
+      "target": "PanNuke_HowTo.pdf",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/README.md",
+      "target": "index.html",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/README.md",
+      "target": "smoke_report.json",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/README.md",
+      "target": "HANDOFF.md",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/README.md",
+      "target": "assets/pipeline.svg",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/README.md",
+      "target": "assets/family_gains.png",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/README.md",
+      "target": "assets/correction_0100.png",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/README.md",
+      "target": "assets/failure_0081.png",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/README.md",
+      "target": "HANDOFF.md",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/index.html",
+      "target": "PanNuke_HowTo.pdf",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/index.html",
+      "target": "index.html",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/index.html",
+      "target": "smoke_report.json",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/index.html",
+      "target": "HANDOFF.md",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/index.html",
+      "target": "assets/pipeline.svg",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/index.html",
+      "target": "assets/family_gains.png",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/index.html",
+      "target": "assets/correction_0100.png",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/index.html",
+      "target": "assets/failure_0081.png",
+      "exists": true
+    },
+    {
+      "document": "Project_Docs_D7/PanNuke/index.html",
+      "target": "HANDOFF.md",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "../../wcsp/README.md",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "TONIGHT.md",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "TONIGHT.md",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "configs/tables/",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "configs/bcss_unet.yaml",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "configs/bcss_unet_native.yaml",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "configs/bcss_unet_fullres.yaml",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "configs/sweeps/",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "configs/tables/",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "configs/tonight/",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "TONIGHT.md",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "TONIGHT.md",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "multiscale/fullres_expanded.py",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "multiscale/convergence_solver.py",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "slurm/fullres_expanded.sbatch",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "slurm/submit_fullres_expanded.sh",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "slurm/fullres_expanded_report.sbatch",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "multiscale/fullres_corrections.py",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "multiscale/correction_methods.py",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "slurm/corrections_prepare.sbatch",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "slurm/submit_corrections.sh",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "../../data/fullres_multiscale_20261115/README.md",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "multiscale/FULLRES_VALIDATION.md",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "multiscale/FULLRES.md",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "results/full512_20261129/README.md",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "multiscale/frozen_runtime.py",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "../../models/bcss_fullres_unet/README.md",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "configs/",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "configs/sweeps/",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "configs/tables/",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "configs/tonight/",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "slurm/",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "figures/",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "make_figures.py",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "smoke_training.py",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "TONIGHT.md",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "../../wcsp/README.md",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/README.md",
+      "target": "figures/",
+      "exists": true
+    },
+    {
+      "document": "models/bcss_fullres_unet/README.md",
+      "target": "best.pt",
+      "exists": true
+    },
+    {
+      "document": "models/bcss_fullres_unet/README.md",
+      "target": "../../benchmarks/bcss/scripts/train_experiments.py",
+      "exists": true
+    },
+    {
+      "document": "models/bcss_fullres_unet/README.md",
+      "target": "settings.json",
+      "exists": true
+    },
+    {
+      "document": "models/bcss_fullres_unet/README.md",
+      "target": "log.csv",
+      "exists": true
+    },
+    {
+      "document": "models/bcss_fullres_unet/README.md",
+      "target": "../../experiments/bcss_wcsp/results/full512_20261123/validation.json",
+      "exists": true
+    },
+    {
+      "document": "models/bcss_fullres_unet/README.md",
+      "target": "../../wcsp/classifiers/tia_unet.py",
+      "exists": true
+    },
+    {
+      "document": "models/bcss_fullres_unet/README.md",
+      "target": "../../wcsp/classifiers/fullres_unet.py",
+      "exists": true
+    },
+    {
+      "document": "models/bcss_fullres_unet/README.md",
+      "target": "../../experiments/bcss_wcsp/requirements-training.txt",
+      "exists": true
+    },
+    {
+      "document": "models/bcss_fullres_unet/README.md",
+      "target": "../../experiments/bcss_wcsp/multiscale/FULLRES.md",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/results/full512_20261129/README.md",
+      "target": "comparison.png",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/results/full512_20261129/README.md",
+      "target": "../full512_20261123/expanded_dev.json",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/results/full512_20261129/README.md",
+      "target": "../../../../deliverables/figures_20261123/bcss_full512_region_examples.png",
+      "exists": true
+    },
+    {
+      "document": "experiments/bcss_wcsp/results/full512_20261129/README.md",
+      "target": "../full512_20261123/README.md",
+      "exists": true
+    }
+  ],
+  "remote_links": [
+    {
+      "url": "https://github.com/urvib3/csci-401-capstone-histopathology",
+      "status": "200",
+      "resolved_url": "https://github.com/urvib3/csci-401-capstone-histopathology",
+      "exit_code": 0,
+      "error": "",
+      "scope": "Anonymous HEAD only"
+    },
+    {
+      "url": "https://urvib3.github.io/csci-401-capstone-histopathology/",
+      "status": "200",
+      "resolved_url": "https://urvib3.github.io/csci-401-capstone-histopathology/",
+      "exit_code": 0,
+      "error": "",
+      "scope": "Anonymous HEAD only"
+    },
+    {
+      "url": "https://urvib3.github.io/csci-401-capstone-histopathology/deliverable7/",
+      "status": "200",
+      "resolved_url": "https://urvib3.github.io/csci-401-capstone-histopathology/deliverable7/",
+      "exit_code": 0,
+      "error": "",
+      "scope": "Anonymous HEAD only"
+    },
+    {
+      "url": "https://warwick.ac.uk/fac/cross_fac/tia/data/pannuke/fold_2.zip",
+      "status": "200",
+      "resolved_url": "https://warwick.ac.uk/fac/cross_fac/tia/data/pannuke/fold_2.zip",
+      "exit_code": 0,
+      "error": "",
+      "scope": "Anonymous HEAD only"
+    },
+    {
+      "url": "https://huggingface.co/TIACentre/TIAToolbox_pretrained_weights/resolve/main/hovernet_fast-pannuke.pth",
+      "status": "200",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/686bf0c46d6772c5b9cf5bf7/614e6538bf6b2c595c80e4286d07ef67dda05014f8ca435a56533ad908580122",
+      "exit_code": 0,
+      "error": "",
+      "scope": "Anonymous HEAD only"
+    }
+  ],
+  "public_repository_metadata": {
+    "repository": {
+      "full_name": "urvib3/csci-401-capstone-histopathology",
+      "private": false,
+      "default_branch": "main",
+      "has_pages": true,
+      "archived": false,
+      "pushed_at": "2026-12-03T04:05:32Z"
+    },
+    "/releases": [],
+    "/tags": []
+  },
+  "unverified": "Authenticated stakeholder roles, 2FA, recovery, expiring tokens, video playback and final website integration",
+  "transport": "System curl with certificate verification enabled; system Python lacked its CA bundle"
+}

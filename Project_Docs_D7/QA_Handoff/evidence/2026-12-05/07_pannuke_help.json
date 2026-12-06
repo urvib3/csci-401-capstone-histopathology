@@ -1,0 +1,12 @@
+{
+  "started_at": "2026-12-05T15:55:43.125236-08:00",
+  "duration_seconds": 0.25,
+  "command": [
+    ".venv/bin/python",
+    "experiments/pannuke_wcsp/organ_wcsp/breast/run_all.py",
+    "--help"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "07_pannuke_help.log"
+}

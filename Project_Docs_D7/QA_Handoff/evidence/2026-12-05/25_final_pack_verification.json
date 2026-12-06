@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-05T16:18:06.831234-08:00",
+  "passed": true,
+  "source_commit": "f71f4fe3cc49173c233ca43e3586dd50b47f9400",
+  "local_link_targets": 55,
+  "missing_local_links": [],
+  "python_scripts_parsed": 4,
+  "json_files_parsed": 29,
+  "qa_pack_files_hashed": 61,
+  "reviewed_source_files_hashed": 15,
+  "manifest_sha256": "fcec3b627e2703856a0633579c79817da557974b5612ebd831d1f82c8a971bcd",
+  "legacy_d7_index_sha256": "1196c1c5ad4a43873fb684e407ba14cc995b6678a453f9819a5d00110f964957",
+  "tracked_or_staged_changes": [],
+  "secrets_pattern_scan": "No unmasked GitHub tokens or private key blocks matched; not a comprehensive credential audit",
+  "all_qa_changes_within": "Project_Docs_D7/QA_Handoff/",
+  "preexisting_untracked_folders_preserved": [
+    "experiments/pannuke_nucleus_wcsp_tp/",
+    "experiments/pannuke_wcsp/confidence_gated_20261115/"
+  ],
+  "publication_branch": "d7-qa-handoff",
+  "publication_preflight": "Only publication wording/summary and manifest updated; prior experiment/test logs preserved"
+}

@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-12-05T16:07:38.917415-08:00",
+  "duration_seconds": 0.703,
+  "command": [
+    "../bcss-env/bin/python",
+    "-m",
+    "wcsp",
+    "--help"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "23_bcss_pinned_help.log"
+}

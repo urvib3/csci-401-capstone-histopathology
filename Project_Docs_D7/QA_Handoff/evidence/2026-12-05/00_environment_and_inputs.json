@@ -1,0 +1,41 @@
+{
+  "source_commit": "f71f4fe3cc49173c233ca43e3586dd50b47f9400",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "system_python": "3.12.8",
+  "original_venv": [
+    "home = ${HOME}/Applications/miniconda3/bin",
+    "include-system-site-packages = false",
+    "version = 3.13.5"
+  ],
+  "available_artifacts": [
+    {
+      "path": "models/bcss_fullres_unet/best.pt",
+      "exists": true,
+      "bytes": 147627952,
+      "sha256": "9cceca988b77f0b08b276a7dac0d8ee83e9574e922fe93bfdddb8d6759fd8e17"
+    },
+    {
+      "path": "benchmarks/pannuke/data/cache/models/hovernet_fast-pannuke.pth",
+      "exists": false
+    },
+    {
+      "path": "benchmarks/pannuke/data/fold_2.zip",
+      "exists": false
+    }
+  ],
+  "preexisting_untracked": [
+    "experiments/pannuke_nucleus_wcsp_tp/",
+    "experiments/pannuke_wcsp/confidence_gated_20261115/"
+  ],
+  "clone": "Fresh local shared-object clone of exact fetched commit; ordinary clean working tree and independent new Python 3.12 .venv; no preexisting caches copied",
+  "remote_branches": [
+    "  origin/HEAD -> origin/main",
+    "  origin/bcss-loader-and-seg-design",
+    "  origin/bcss-native-res-unet",
+    "  origin/bcss-wcsp",
+    "  origin/main",
+    "  origin/organ-wcsp-breast",
+    "  origin/type-set-sweep"
+  ]
+}
