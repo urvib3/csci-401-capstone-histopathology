@@ -1,0 +1,7 @@
+test_scale_factors (test_scaling.Checks.test_scale_factors) ... ok
+test_zero_siblings (test_scaling.Checks.test_zero_siblings) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.005s
+
+OK

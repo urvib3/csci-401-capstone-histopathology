@@ -1,0 +1,10 @@
+test_graph (test_core.Checks.test_graph) ... ok
+test_independent_energy (test_core.Checks.test_independent_energy) ... ok
+test_solver_audit (test_core.Checks.test_solver_audit) ... ok
+test_table_and_majority (test_core.Checks.test_table_and_majority) ... ok
+test_unary_toggle_and_zero_equivalence (test_core.Checks.test_unary_toggle_and_zero_equivalence) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.410s
+
+OK

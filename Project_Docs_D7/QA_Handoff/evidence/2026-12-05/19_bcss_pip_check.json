@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-12-05T16:01:42.140024-08:00",
+  "duration_seconds": 0.441,
+  "command": [
+    "../bcss-env/bin/python",
+    "-m",
+    "pip",
+    "check"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "19_bcss_pip_check.log"
+}

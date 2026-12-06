@@ -12,6 +12,20 @@ Each person owns one component and provides their own finished content, figures 
 | **Aakanksha** | **QA and handoff** | Independently check both guides with minimal smoke runs and existing tests; record findings. Compile owner-supplied known issues, roadmap and changelog. Complete the dated access/expiry/handoff checklist, final-release/tag and submission checks. Coordinate stakeholder acknowledgment. | QA evidence and the handoff pack are complete; pending items are identified; submission and stakeholder access are verified. Guide owners fix their own issues. |
 | **Urvi** | **GitHub Pages website** | Build the homepage/Quick Start, navigation and simple responsive layout. Integrate finished guides, figures and downloads. Include privacy/research-limitations notes and the existing presentation-video link. Configure deployment and document publishing/rollback. Check links, images, downloads, video and mobile readability. | The complete website preview works and is ready for approval. Other owners provide their own writing and PDF exports. |
 
+## Aakanksha's QA and handoff status — 5 December 2026
+
+The [QA/handoff pack](QA_Handoff/README.md) contains the work completed against repository snapshot `f71f4fe`, with evidence and remaining dependencies. Documentation delivery does **not** mean the final release, stakeholder access or submission has been approved.
+
+| Responsibility | Finished and available to the team | Pending / next owner action |
+| --- | --- | --- |
+| Independent QA | Fresh PanNuke and BCSS environments; saved-result checks; existing tests; available guide links and PanNuke PDF review. See [QA report](QA_Handoff/QA_REPORT.md). | Ryan supplies the final BCSS guide/export; code owners address four shared test failures and clarify the legacy PanNuke cache requirement; Aakanksha reruns affected checks. |
+| Known issues, roadmap and changelog | [Issue register and roadmap](QA_Handoff/KNOWN_ISSUES_ROADMAP.md) and [sourced changelog](QA_Handoff/CHANGELOG.md) compiled from available owner materials. | Remaining owners provide final known issues, completion evidence and changelog entries. |
+| Access and handoff checklist | [Dated checklist](QA_Handoff/HANDOFF_CHECKLIST.md) records observed checks, unknowns and the evidence needed to close each item. | Abhishek supplies the reference/runbook; resource owners and stakeholder verify applicable access, expiry, recovery and restore details. |
+| Final integration, release and submission | Review gates and packaging/submission checklist prepared; existing results page preserved. | Urvi supplies the integrated site/video; team approves the final release and records actual submission. Aakanksha performs final QA when those artifacts exist. |
+| Stakeholder acknowledgment | [Team requests, email draft and response tracker](QA_Handoff/HANDOFF_REQUESTS.md) prepared. | Confirm recipients and final materials, then send the authorized request and record the response; no email has been sent. |
+
+**Verification summary:** PanNuke's 23 saved method scores and BCSS's five saved method scores were reproduced. The shared suite returned **117 passes and four failures in each environment**; the four failures are the same tests, not eight distinct failures. One separate legacy PanNuke test needs a missing cache. These findings are recorded for follow-up; no experiment was rerun and final sign-off remains pending.
+
 ## Everyone
 
 - Finish and check your own component, including commands, figures, results and limitations.

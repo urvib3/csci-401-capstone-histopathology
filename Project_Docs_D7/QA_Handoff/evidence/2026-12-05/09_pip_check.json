@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-12-05T15:55:43.125235-08:00",
+  "duration_seconds": 0.397,
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "pip",
+    "check"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "09_pip_check.log"
+}

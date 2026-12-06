@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-12-05T15:57:47.889250-08:00",
+  "duration_seconds": 1.342,
+  "command": [
+    "python3.12",
+    "-m",
+    "venv",
+    "../bcss-env"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "16_bcss_venv.log"
+}

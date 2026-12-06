@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-12-05T16:06:53.642700-08:00",
+  "duration_seconds": 0.112,
+  "command": [
+    "../bcss-env/bin/python",
+    "${REPO}/Project_Docs_D7/QA_Handoff/environment_probe.py",
+    "--pipeline",
+    "bcss"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "21_bcss_environment.log"
+}

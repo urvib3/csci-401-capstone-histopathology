@@ -1,0 +1,16 @@
+{
+  "started_at": "2026-12-05T15:56:11.405678-08:00",
+  "duration_seconds": 1.468,
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "experiments/pannuke_wcsp/scaling_siblings_20261109",
+    "-v"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "13_pannuke_scaling_tests.log"
+}

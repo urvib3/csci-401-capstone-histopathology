@@ -1,0 +1,113 @@
+{
+  "checked_at": "2026-12-05T16:07:39.022563-08:00",
+  "passed": true,
+  "source_commit": "1ac322c42d31a758c6077f804b35fcca20f63a9a",
+  "branch": "organ-wcsp-colon",
+  "worktree_location": "${WORKSPACE}/colon-wcsp",
+  "clean": true,
+  "counts": {
+    "fit": 105,
+    "dev": 52,
+    "test": 106
+  },
+  "exclusions": 1235,
+  "development_rows": 252,
+  "frozen_families": 8,
+  "method_patch_rows": 2756,
+  "hash_chain_matches": true,
+  "changes_vs_main": [
+    "A\texperiments/pannuke_wcsp/organ_wcsp/colon/.gitignore",
+    "A\texperiments/pannuke_wcsp/organ_wcsp/colon/README.md",
+    "A\texperiments/pannuke_wcsp/organ_wcsp/colon/development.json",
+    "A\texperiments/pannuke_wcsp/organ_wcsp/colon/environment.json",
+    "A\texperiments/pannuke_wcsp/organ_wcsp/colon/evaluation.json",
+    "A\texperiments/pannuke_wcsp/organ_wcsp/colon/frozen.json",
+    "A\texperiments/pannuke_wcsp/organ_wcsp/colon/inference.json",
+    "A\texperiments/pannuke_wcsp/organ_wcsp/colon/per_patch.csv",
+    "A\texperiments/pannuke_wcsp/organ_wcsp/colon/priors_and_tables.json",
+    "A\texperiments/pannuke_wcsp/organ_wcsp/colon/protocol.json",
+    "A\texperiments/pannuke_wcsp/organ_wcsp/colon/run_all.py",
+    "A\texperiments/pannuke_wcsp/organ_wcsp/colon/split.json",
+    "A\texperiments/pannuke_wcsp/organ_wcsp/colon/summary.png",
+    "A\texperiments/pannuke_wcsp/organ_wcsp/colon/verification.json"
+  ],
+  "files": [
+    {
+      "path": "experiments/pannuke_wcsp/organ_wcsp/colon/.gitignore",
+      "bytes": 20,
+      "sha256": "fba3161fc0773b7851ddc424b0e52a8a9bdd249cf70e6c274c84ea365c19f396"
+    },
+    {
+      "path": "experiments/pannuke_wcsp/organ_wcsp/colon/README.md",
+      "bytes": 7991,
+      "sha256": "6e996983e4a4c7159078ca31605150201147a21524d7bfdfb8f57ff683e8ea00"
+    },
+    {
+      "path": "experiments/pannuke_wcsp/organ_wcsp/colon/development.json",
+      "bytes": 340072,
+      "sha256": "f7e4d2261843ed8cac25c15ce90dc596fdc2601464d1f6d5b34eee4fcc69d6df"
+    },
+    {
+      "path": "experiments/pannuke_wcsp/organ_wcsp/colon/environment.json",
+      "bytes": 1121,
+      "sha256": "ff2f7bbfc8e4bbbe8ccca02bd0a49d9fd59f7baaebd6a09755e6ba332d78fca2"
+    },
+    {
+      "path": "experiments/pannuke_wcsp/organ_wcsp/colon/evaluation.json",
+      "bytes": 28343,
+      "sha256": "9da1aa1b40515ebb85f5f21ea92051da5deb13c162848247fed70e1d80716d8c"
+    },
+    {
+      "path": "experiments/pannuke_wcsp/organ_wcsp/colon/frozen.json",
+      "bytes": 4476,
+      "sha256": "7c2cb67a4ba1a062383140a11376f01f70a088650fadd3c08a55416ade1b07bf"
+    },
+    {
+      "path": "experiments/pannuke_wcsp/organ_wcsp/colon/inference.json",
+      "bytes": 5264,
+      "sha256": "f5781bfe506a203ed14be3d16174c3dfa1cfb1abe25abdcf92c47836c83ce5d4"
+    },
+    {
+      "path": "experiments/pannuke_wcsp/organ_wcsp/colon/per_patch.csv",
+      "bytes": 321765,
+      "sha256": "dabc8ef92d8127809b7aa43ff6f01df01dbe1b09d253e84f58b9dbffc59d7957"
+    },
+    {
+      "path": "experiments/pannuke_wcsp/organ_wcsp/colon/priors_and_tables.json",
+      "bytes": 25961,
+      "sha256": "786f3c0271824f5f5deedd71501900965aede6d515c73c2dc019e5e7c118e6a3"
+    },
+    {
+      "path": "experiments/pannuke_wcsp/organ_wcsp/colon/protocol.json",
+      "bytes": 53743,
+      "sha256": "011d734c061bc1dfb48253de1f404f4004a36fb87ccb27d1af12d7ad3ab89c3d"
+    },
+    {
+      "path": "experiments/pannuke_wcsp/organ_wcsp/colon/run_all.py",
+      "bytes": 37914,
+      "sha256": "f0e95de13aee47456609bcd13135cf7c1b1afbd49acd61a457153aedb9348478"
+    },
+    {
+      "path": "experiments/pannuke_wcsp/organ_wcsp/colon/split.json",
+      "bytes": 14575,
+      "sha256": "667d0f2cace5b590bf1a318814a9a8c5a214115a890067ca7468c8a51c6707c8"
+    },
+    {
+      "path": "experiments/pannuke_wcsp/organ_wcsp/colon/summary.png",
+      "bytes": 65608,
+      "sha256": "b515be56b17bfe6b9e9840539bba3ba3754f414c58aaaa2b1518d2b67a14b5ec"
+    },
+    {
+      "path": "experiments/pannuke_wcsp/organ_wcsp/colon/verification.json",
+      "bytes": 992,
+      "sha256": "87dbb5f733a4d897cea4da3f8c310271507d01f445698618b9a91a537fa0d92b"
+    }
+  ],
+  "not_verified": [
+    "Fresh inference",
+    "Metric recount from raw pixels/confusions",
+    "Bootstrap intervals",
+    "Patient independence",
+    "Fold tissue labels from raw data"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-12-05T16:07:38.917415-08:00",
+  "duration_seconds": 0.133,
+  "command": [
+    "python3",
+    "${REPO}/Project_Docs_D7/QA_Handoff/inspect_colon_archive.py",
+    "--repo",
+    "."
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "22_colon_archive_inventory.log"
+}

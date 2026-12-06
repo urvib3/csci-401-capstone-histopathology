@@ -1,0 +1,10 @@
+{
+  "review_date": "2026-12-05",
+  "file": "Project_Docs_D7/PanNuke/PanNuke_HowTo.pdf",
+  "sha256": "2055ca7f976dca79c09c1afbe56d643555ec6786b766f85efc2161f27399207c",
+  "pages": 13,
+  "method": "Rendered all 13 pages with Poppler; inspected four contact sheets at readable resolution",
+  "result": "No visible clipped commands, overlapping tables, missing diagrams or blank pages",
+  "limits": "No screen-reader accessibility certification or exhaustive PDF hyperlink click-through; local HTML/Markdown link targets checked separately",
+  "tool_note": "Bundled Poppler emitted fontconfig/cache warnings, but completed all 13 rendered pages"
+}

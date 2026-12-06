@@ -1,0 +1,11 @@
+usage: run_all.py [-h] [--gpu]
+                  {prepare,infer_dev,dev,infer_test,test,all_dev,all_test}
+
+Breast-only pilot with frozen type-set selection and a gated family expansion.
+
+positional arguments:
+  {prepare,infer_dev,dev,infer_test,test,all_dev,all_test}
+
+options:
+  -h, --help            show this help message and exit
+  --gpu

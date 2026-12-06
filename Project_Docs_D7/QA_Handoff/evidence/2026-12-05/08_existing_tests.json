@@ -1,0 +1,18 @@
+{
+  "started_at": "2026-12-05T15:55:43.134974-08:00",
+  "duration_seconds": 75.691,
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "pytest",
+    "tests",
+    "-q",
+    "-rs",
+    "-p",
+    "no:cacheprovider",
+    "--junitxml=${HOME}/Documents/Codex/2026-10-26/inspect-the-existing-pannuke-hover-net/qa_d7_2026-12-05/tests.xml"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 1,
+  "log": "08_existing_tests.log"
+}

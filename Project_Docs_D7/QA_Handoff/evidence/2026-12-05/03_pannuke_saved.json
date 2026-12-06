@@ -1,0 +1,11 @@
+{
+  "started_at": "2026-12-05T15:52:11.234886-08:00",
+  "duration_seconds": 0.709,
+  "command": [
+    ".venv/bin/python",
+    "Project_Docs_D7/PanNuke/smoke_check.py"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "03_pannuke_saved.log"
+}

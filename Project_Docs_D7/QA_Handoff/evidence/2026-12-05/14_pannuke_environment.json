@@ -1,0 +1,12 @@
+{
+  "started_at": "2026-12-05T15:57:22.050513-08:00",
+  "duration_seconds": 0.126,
+  "command": [
+    ".venv/bin/python",
+    "${REPO}/Project_Docs_D7/QA_Handoff/environment_probe.py"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "14_pannuke_environment.log",
+  "command_note": "Identical probe copied into handoff pack after execution for reproducibility."
+}

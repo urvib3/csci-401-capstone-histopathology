@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "scope": "Saved confusion matrices and protocol only",
+  "scored_tiles": 3229,
+  "ignored_tiles": 799,
+  "roi_groups": 45,
+  "methods_checked_including_baseline": 5,
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 0,
+  "validation_protocol_sha256": "0ec5cd1f5653fbcda31e496d65b1338fa7537c967f661c2910252ca99b693b8d",
+  "development_settings_preserved": true,
+  "miou": {
+    "unet": 0.6706648280384393,
+    "temp1_mu0": 0.6724139508202915,
+    "temp1_mu1": 0.6738510712746647,
+    "presence4000_mu1": 0.6763412945098768,
+    "regions_components_mu0": 0.6789470596809606
+  },
+  "comparisons": [
+    {
+      "method": "temp1_mu0",
+      "control": "unet",
+      "delta": 0.0017491227818522415,
+      "ci95": [
+        0.0013476463181830239,
+        0.002120562996992073
+      ]
+    },
+    {
+      "method": "temp1_mu0",
+      "control": "temp1_mu0",
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "temp1_mu1",
+      "control": "unet",
+      "delta": 0.0031862432362254056,
+      "ci95": [
+        0.0024110899074896498,
+        0.003917034377716092
+      ]
+    },
+    {
+      "method": "temp1_mu1",
+      "control": "temp1_mu1",
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "presence4000_mu1",
+      "control": "unet",
+      "delta": 0.005676466471437491,
+      "ci95": [
+        0.0033414145192129678,
+        0.00772926201934061
+      ]
+    },
+    {
+      "method": "presence4000_mu1",
+      "control": "temp1_mu1",
+      "delta": 0.0024902232352120857,
+      "ci95": [
+        0.0007850673419337983,
+        0.0040891894622914066
+      ]
+    },
+    {
+      "method": "regions_components_mu0",
+      "control": "unet",
+      "delta": 0.008282231642521287,
+      "ci95": [
+        0.0038265291915997703,
+        0.012291712164363333
+      ]
+    },
+    {
+      "method": "regions_components_mu0",
+      "control": "temp1_mu0",
+      "delta": 0.006533108860669046,
+      "ci95": [
+        0.0023768748430565033,
+        0.010275602485793314
+      ]
+    }
+  ],
+  "not_verified": [
+    "Raw images or inference",
+    "Per-pixel edit locations",
+    "Solver trajectories, convergence or timings",
+    "Development scores from per-tile matrices",
+    "Patient independence or a new unseen test cohort"
+  ]
+}
