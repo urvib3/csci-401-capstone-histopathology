@@ -107,7 +107,7 @@ python3.12 -m venv ../bcss-env
 ../bcss-env/bin/python -m pytest tests -q -rs -p no:cacheprovider
 ```
 
-New QA scripts can be run by absolute path while this pack is uncommitted, with the current directory set to the review checkout. After integrating the pack, use:
+From a checkout containing this QA pack, use the commands below. To audit an earlier checkout, invoke these helpers by absolute path with the current directory set to that review checkout; the BCSS verifier also accepts an explicit `--repo` path.
 
 ```sh
 .venv/bin/python Project_Docs_D7/QA_Handoff/environment_probe.py --pipeline pannuke

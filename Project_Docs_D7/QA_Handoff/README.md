@@ -35,7 +35,7 @@ Kashvi's [PanNuke handoff](../PanNuke/HANDOFF.md) and exports are present. Ryan'
 
 ## Repeat the lightweight checks
 
-Run from a clean checkout of the reviewed commit, with NumPy installed:
+Run from a checkout containing this QA pack, with NumPy installed. The experiment inputs audited here are tied to the reviewed source commit above:
 
 ```sh
 python Project_Docs_D7/PanNuke/smoke_check.py
@@ -58,6 +58,6 @@ The full test and installation commands, including known failures, are in [QA_RE
 
 Urvi can integrate these Markdown documents and link the evidence directory into the new project-wide documentation site. Resolve repository-relative links when moving content. Keep the research-results page at `docs/deliverable7/` intact. This pack does not deploy a site or replace any experiment, guide, result or model.
 
-This QA pack is submitted for review on `d7-qa-handoff`. Its branch publication is separate from the final D7 release, site deployment and stakeholder acknowledgment, which remain explicitly pending. The evidence records describe the review at their recorded timestamps; later publication does not retroactively change those observations.
+The [team task list](../tasks.md#aakankshas-qa-and-handoff-status--5-december-2026) summarizes finished documents and pending owner actions. [PR #4](https://github.com/urvib3/csci-401-capstone-histopathology/pull/4) records this pack's integration into the shared repository. Documentation integration is separate from the final D7 release, site deployment and stakeholder acknowledgment, which remain explicitly pending. Evidence describes the review at its recorded timestamps; later publication does not retroactively change those observations.
 
 Separately, the user authorized publication of the existing Colon work during this review. The unchanged archive commit `1ac322c` was pushed to `organ-wcsp-colon` and opened as [draft PR #3](https://github.com/urvib3/csci-401-capstone-histopathology/pull/3). It adds only 14 Colon files and has not been merged into main. See the [publication receipt](evidence/2026-12-05/24_colon_publication.json). This is not the final D7 release or a rerun of the experiment.

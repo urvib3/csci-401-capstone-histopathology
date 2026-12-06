@@ -19,4 +19,4 @@ The [QA report](../../QA_REPORT.md) interprets these records. Numbered command J
 
 An exit code of 1 in the retained failing test logs is intentional evidence of an unresolved finding. No output was changed to make a failing check appear to pass. The initial `05`/`06` failures are tooling issues explained in the report, not attributed to the experiment owners.
 
-The final file manifest excludes itself and the final-verification receipt to avoid recursive hashes. It includes every other QA-pack file plus selected reviewed source/artifact hashes. Logs prove what ran within their stated scope; they do not establish patient independence, stakeholder access or final approval.
+The final file manifest excludes itself and the final-verification receipt to avoid recursive hashes. It includes every other QA-pack file and the current navigation documents. Its `reviewed_sources` hashes describe artifacts at `source_commit`, not later edits to the live task list; use that commit when checking those historical hashes. Logs prove what ran within their stated scope; they do not establish patient independence, stakeholder access or final approval.

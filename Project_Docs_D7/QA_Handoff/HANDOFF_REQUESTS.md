@@ -8,7 +8,7 @@ I pulled main and completed the available D7 QA checks. PanNuke's saved-result s
 
 There are open solver/instrumentation test failures and a cache-dependent legacy PanNuke test. Please use the exact logs and closure criteria in `Project_Docs_D7/QA_Handoff/QA_REPORT.md` and `KNOWN_ISSUES_ROADMAP.md` when fixing or documenting them.
 
-My original Colon archive is now on `organ-wcsp-colon`, with [draft PR #3](https://github.com/urvib3/csci-401-capstone-histopathology/pull/3) for review. It publishes the existing 105/52/106-patch experiment; no new experiment was run. The QA/handoff pack is submitted separately on `d7-qa-handoff`.
+My original Colon archive is now on `organ-wcsp-colon`, with [draft PR #3](https://github.com/urvib3/csci-401-capstone-histopathology/pull/3) for review. It publishes the existing 105/52/106-patch experiment; no new experiment was run. My D7 documents and pending items are linked from the [team task list](../tasks.md#aakankshas-qa-and-handoff-status--5-december-2026) and [QA/handoff overview](README.md).
 
 - **Kashvi:** review the PanNuke findings, confirm the supported dependency/setup route and provide the final revised guide/export if changes are needed. Clarify the cache-dependent legacy test scope.
 - **Ryan:** provide the dedicated BCSS guide/PDF, exact supported setup and minimal smoke command, known issues and completion evidence. Review the shared solver test failures and identify the appropriate fix owner.

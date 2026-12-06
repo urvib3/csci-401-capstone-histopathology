@@ -1,12 +1,12 @@
 {
-  "created_at": "2026-12-05T16:18:06.783558-08:00",
+  "created_at": "2026-12-05T16:26:12.618147-08:00",
   "source_commit": "f71f4fe3cc49173c233ca43e3586dd50b47f9400",
   "paths_relative_to": "repository root",
   "qa_pack": [
     {
       "path": "Project_Docs_D7/QA_Handoff/CHANGELOG.md",
-      "bytes": 2772,
-      "sha256": "1f7dc6ad5b8ff7181ba355a9149cf4dc0786995f3027d3483488850225704b27"
+      "bytes": 3178,
+      "sha256": "0fc918e04ca94b145bd0efb86154ca63d7e75cf50d032888764f1138889792b4"
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/HANDOFF_CHECKLIST.md",
@@ -15,8 +15,8 @@
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/HANDOFF_REQUESTS.md",
-      "bytes": 3537,
-      "sha256": "a538d09533c02abf36f296c0a6a5035d39842d28f5b202d9264f44e85e05ed7b"
+      "bytes": 3645,
+      "sha256": "3abdc45c622a3dc723da6a574e06e21fac4c83701eaea2c6a3f5ef5d5806256d"
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/KNOWN_ISSUES_ROADMAP.md",
@@ -25,13 +25,13 @@
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/QA_REPORT.md",
-      "bytes": 13301,
-      "sha256": "570b5b8f2dc11c66d30b432acce7b9caa1405f20331b457eb7ec2b5017b0b78e"
+      "bytes": 13385,
+      "sha256": "b1d55da67b1820b9eacdbc27da37b2e11ff94ed897c3239d0244131a322e2d4a"
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/README.md",
-      "bytes": 5380,
-      "sha256": "fbdd4d8bd5122f20afcba28d9931b339cd9129fb2d91d48a490bac08265659e9"
+      "bytes": 5665,
+      "sha256": "52e7864fc12ddda68ce7a602d7568d97b7de45db9425b63d9940d6771c5064f4"
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/capture_check.py",
@@ -290,8 +290,8 @@
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/README.md",
-      "bytes": 2075,
-      "sha256": "030ea8be9a62b4f80fbc925078b1145e48a8220553d6150937fd58cb489b60a1"
+      "bytes": 2229,
+      "sha256": "93bbf26f36e3c051ff44a741f2d82fd7016b73b520f80cbd9b779b2441a52584"
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/inspect_colon_archive.py",
@@ -300,8 +300,8 @@
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/qa_summary.json",
-      "bytes": 1642,
-      "sha256": "46813f8e25526a5709a9655c38c2225ebf4078005e9fde064b895d3424460c58"
+      "bytes": 1777,
+      "sha256": "d5e4a6381bf1a15e5d790f1e970f17d2c82e4f4d6db6774e458cf39bf332ca94"
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/verify_bcss_saved.py",
@@ -389,5 +389,18 @@
   "excluded_from_self_hash": [
     "Project_Docs_D7/QA_Handoff/manifest.json",
     "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/25_final_pack_verification.json"
-  ]
+  ],
+  "navigation_files": [
+    {
+      "path": "README.md",
+      "bytes": 5922,
+      "sha256": "270590f8c2b4658998279582a35020cddea66b0c0ff1b5f1f18aa1de6a403874"
+    },
+    {
+      "path": "Project_Docs_D7/tasks.md",
+      "bytes": 6595,
+      "sha256": "cedb305764b94d64e1d288e785ca99611a0ad032ba417f8591088893418c2b03"
+    }
+  ],
+  "reviewed_sources_note": "Historical hashes at source_commit; navigation_files hashes describe current documentation."
 }

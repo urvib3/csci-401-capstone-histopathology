@@ -4,6 +4,8 @@ AI methods for histopathology: labeling tissue regions (tumor, stroma, healthy, 
 using Weighted Constraint Satisfaction Problems (WCSP) and related combinatorial
 optimization techniques.
 
+**Deliverable 7 handoff:** see the [team task list and Aakanksha's completion status](Project_Docs_D7/tasks.md#aakankshas-qa-and-handoff-status--5-december-2026) and the [QA/handoff pack](Project_Docs_D7/QA_Handoff/README.md) for finished documents, verification evidence, findings and pending owner actions.
+
 ## Layout
 
 - `deliverables/` - deliverable write-ups only (`deliverable_3.md`, `deliverable_4.md`, `deliverable_5.md`, `deliverable_6.md`).

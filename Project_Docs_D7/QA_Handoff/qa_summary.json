@@ -47,6 +47,7 @@
     "Stakeholder acknowledgment"
   ],
   "new_experiments_run": false,
-  "qa_review_branch": "d7-qa-handoff",
-  "publication_scope": "Review pack; final release, site deployment and stakeholder acceptance remain pending"
+  "documentation_path": "Project_Docs_D7/QA_Handoff/",
+  "integration_pull_request": "https://github.com/urvib3/csci-401-capstone-histopathology/pull/4",
+  "publication_scope": "Shared QA/handoff documentation; final release, site deployment and stakeholder acceptance remain pending"
 }
