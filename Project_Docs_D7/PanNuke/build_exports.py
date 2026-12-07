@@ -198,7 +198,7 @@ def pdf_export(parts):
     def footer(canvas, doc):
         canvas.setFont('Helvetica', 8)
         canvas.setFillColor(colors.HexColor('#667782'))
-        canvas.drawString(54, 30, 'PanNuke developer guide   /   2 December 2026')
+        canvas.drawString(54, 30, 'PanNuke developer guide   /   6 December 2026')
         canvas.drawRightString(558, 30, str(doc.page))
     doc = SimpleDocTemplate(str(HERE / 'PanNuke_HowTo.pdf'), pagesize=letter, leftMargin=54, rightMargin=54,
                             topMargin=45, bottomMargin=48, title='PanNuke Developer How-To Guide', author='CSCI 401 PanNuke workstream')

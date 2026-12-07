@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-02",
+  "checked_on": "2026-12-06",
   "source_main_commit": "addcd21c82c6b2413fc3970f985c15a1caa98ae1",
   "saved_artifact_smoke": {
     "passed": true,
@@ -38,7 +38,7 @@
   ],
   "html_local_links_and_anchors_checked": true,
   "html_image_alt_text_checked": true,
-  "pdf_pages": 13,
+  "pdf_pages": 14,
   "pdf_pages_rendered_and_visually_reviewed": [
     1,
     2,
@@ -52,19 +52,19 @@
     10,
     11,
     12,
-    13
+    13,
+    14
   ],
   "export_source": "README.md",
   "fresh_inference_not_run": true,
-  "public_website_not_deployed": true,
   "files_sha256": {
-    "index.html": "8a12cb50ef600997ccf8266fba39428a16f341c40246fd18a7bb9fadc98fa1dd",
-    "build_exports.py": "e23e3fae1ed2951243f5094d65e9de0dc9789eb4f482c7120e5162f452ab7ff6",
+    "index.html": "cf61f2ed6a7038ccf2bc94029f09736e0205126df7ee5c526587242a0a29664b",
+    "build_exports.py": "a778246701a2633d77cfba5f1b5d4ccbf3e8914e72db8a1439756aa24551bb6d",
     "smoke_report.json": "f57578c040aad3b3eaceb23072402da5cbbfab4b813d2d0ac588498f19e44cc9",
-    "README.md": "083fdd0949f2e140fc9c3670ea88ea12659a5148fa0695d62f1fdcb2d3d697d0",
-    "PanNuke_HowTo.pdf": "2055ca7f976dca79c09c1afbe56d643555ec6786b766f85efc2161f27399207c",
+    "README.md": "6cc0dac793eb213177df655eab04788ac4e51046de2f467832abc28df98ee418",
+    "PanNuke_HowTo.pdf": "10d8d68fc4122ddcc102df34d40e4f6114e7b409c2cbe34fc253bc540c58bc4b",
     ".gitattributes": "547f59603028195ff9f8a87d04c4651551e8bd0d68f075257dfd549cd846b25b",
-    "HANDOFF.md": "67de3759621e293284324122126be7496e7b4ecc985523802569e6ef33e2aba8",
+    "HANDOFF.md": "f5f89356893781a74fc04036c6a2b7d20b09cf74b868ca1cabdc2c33a1cfbe65",
     "smoke_check.py": "58d1574e3d2363ba7939a330813f2fe6b0fa7c5c8ca4842d8cfcae2ebc9a0c20",
     "assets/family_gains.png": "3f35107f3619cf2e2d601f51c8e2e8925d91fe8bd1b9f8e1e3497ef1bc08e018",
     "assets/correction_0100.png": "b9e66f1e6e7922d271dd298e3f70b01bc3a66866ea1788ffcbe10e4108387efe",
@@ -84,7 +84,8 @@
     10,
     11,
     12,
-    13
+    13,
+    14
   ],
   "organ_summary_sources_checked": "Reviewed origin/main team organ summary and Adrenal evaluation; Colon raw archive unavailable",
   "historical_repo_links_verified": true,
@@ -92,5 +93,59 @@
     "organ selection and results",
     "prior experiment history",
     "smoke-check explanation"
-  ]
+  ],
+  "previous_checked_on": "2026-12-02",
+  "documentation_base_main_commit": "a4a8b5e91fa6df751280b1e87e4133c62db76dcd",
+  "website_copy_synced": true,
+  "documentation_followup": {
+    "addressed_findings": [
+      "QA-02: legacy cache scope explicitly separated; full real-output verification remains unavailable",
+      "QA-04: committed main quick-start wording and synchronized HTML/PDF"
+    ],
+    "saved_artifact_smoke_rerun": {
+      "passed": true,
+      "scope": "Read-only saved-artifact smoke check; not a new inference or independent setup validation",
+      "counts": {
+        "fit": 168,
+        "dev": 84,
+        "test": 169
+      },
+      "exclusions": 1235,
+      "eight_frozen_configs_checked": true,
+      "source_hashes_and_receipt_checked": true,
+      "fit_only_prior_ids_checked": true,
+      "saved_methods_checked": 23,
+      "winner_ci_replicates": 5000,
+      "raw_tp": 0.43234841906928895,
+      "vote": 0.4343741026932193,
+      "breast_type_set": 0.448441035592975,
+      "gain_vs_raw_tp": 0.016092616523686043,
+      "python": "3.12.16",
+      "numpy": "2.3.5",
+      "not_run": [
+        "checkpoint download/verification",
+        "data extraction",
+        "HoVer-Net inference",
+        "WCSP tuning or protected test rerun",
+        "full cache-dependent validation.py"
+      ]
+    },
+    "synthetic_d5_unit_tests": {
+      "passed": true,
+      "tests_run": 9,
+      "python": "3.12.16",
+      "numpy": "2.3.5",
+      "numba": "0.68.1",
+      "environment": "Temporary isolated venv with runtime NumPy; original project environment unchanged",
+      "log": "test_probabilities (test_experiment.ExperimentTests.test_probabilities) ... ok\ntest_crop_overlap (test_experiment.ExperimentTests.test_crop_overlap) ... ok\ntest_edge_counts (test_experiment.ExperimentTests.test_edge_counts) ... ok\ntest_tables (test_experiment.ExperimentTests.test_tables) ... ok\ntest_beta_zero_and_energy (test_experiment.ExperimentTests.test_beta_zero_and_energy) ... ok\ntest_round_limit_status (test_experiment.ExperimentTests.test_round_limit_status) ... ok\ntest_fixed_pooled_metrics (test_experiment.ExperimentTests.test_fixed_pooled_metrics) ... ok\ntest_bootstrap_reproducibility (test_experiment.ExperimentTests.test_bootstrap_reproducibility) ... ok\ntest_probability_unary (test_experiment.ExperimentTests.test_probability_unary) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.465s\n\nOK\n"
+    },
+    "not_run": [
+      "HoVer-Net inference",
+      "new experiments or protected evaluation",
+      "full legacy cache-dependent D5 suite",
+      "full shared tests/ suite; referenced independent dated QA evidence"
+    ],
+    "exports": "Rebuilt from README.md; rendered all final pages; inspected layout and changed-page text",
+    "prior_verification": "Other historical checks above describe the 2 December guide review; new checks are limited to this documentation_followup record."
+  }
 }

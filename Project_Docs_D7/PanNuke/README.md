@@ -58,16 +58,10 @@ python3 -m venv .venv
 .venv/bin/python -m pip install numpy
 ```
 
-After this guide is integrated into the repo, run:
+Run the committed checker from the repository root:
 
 ```sh
 .venv/bin/python Project_Docs_D7/PanNuke/smoke_check.py
-```
-
-While reviewing the uncommitted guide, use its local path with `--repo` pointing at the clone:
-
-```sh
-python3 /path/to/PanNuke/smoke_check.py --repo /path/to/repo
 ```
 
 Expected output is JSON containing `"passed": true`, split counts 168/84/169, `saved_methods_checked: 23`, raw TP mIoU 0.432348 and Breast type-set mIoU 0.448441. It checks split/exclusion isolation, fit-prior IDs, source hashes, the frozen receipt, all saved pooled scores and three ordinary paired winner intervals. It does not download data, invoke HoVer-Net, tune, rerun test or modify experiment files.
@@ -79,7 +73,7 @@ To save a new verification record outside the experiment archive:
   --output /tmp/pannuke-smoke-report.json
 ```
 
-If only `main` at an earlier commit is available, update to `addcd21` or later. The guide itself must also be supplied until its separate documentation changes are merged.
+Use the current `main` branch: both this guide and its checker are committed. The NumPy-only saved-results check is the supported lightweight route; use the separate Python 3.12 setup below for inference and legacy tests.
 
 ## 3. Full inference environment and inputs
 
@@ -349,14 +343,43 @@ Caches, the fold archive and weights are excluded from normal Git storage. The c
 - Small dev support, absent Dead nuclei and mixed-organ priors changing alongside tuning limit inference about generalization.
 - The patch model relabels existing detections only. Outline errors, false detections and missed nuclei remain.
 - Some historical full-patch comparisons were later found to overlap earlier development IDs; use their reports as exploratory context, not the primary independent evidence.
-- Colon and Adrenal work belongs to separate teammates/runs. Their results and source limitations are summarized in section 1; the verified replay recipe and saved-results check remain Breast-specific. The older top-level PanNuke overview still has stale pending statuses.
+- Colon and Adrenal work belongs to separate teammates/runs. Their results and source limitations are summarized in section 1; the verified replay recipe and saved-results check remain Breast-specific. The root overview links the published organ results; the Colon archive remains a separate draft PR until merged.
 - Complete the paused follow-up provenance/cache recovery and any independent cross-fold confirmation as separately authorized work. This guide does not resume them or claim fold 3 is complete.
 
 ## 10. Verification, handoff and sources
 
+### Which checks need data?
+
+| Check | Inputs needed | What a pass establishes |
+| --- | --- | --- |
+| `Project_Docs_D7/PanNuke/smoke_check.py` | NumPy and committed Breast result files; no probability cache | Saved metrics, split/provenance checks and reported intervals can be recounted |
+| Selected D5 synthetic unit tests below | NumPy and Numba; no downloaded data or model | Basic probability, metric and pixel-solver behavior on small synthetic inputs |
+| Full D5 `unittest discover` | Full legacy setup and original D5 caches/predictions | Includes archive-dependent checks; not a clean-clone smoke command |
+
+After installing the inference/test dependencies in section 3, run only the nine explicit dataset-free D5 tests from the repository root:
+
+```sh
+PYTHONPATH=experiments/pannuke_wcsp/pannuke_d5 .venv/bin/python -m unittest -v \
+  test_experiment.ExperimentTests.test_probabilities \
+  test_experiment.ExperimentTests.test_crop_overlap \
+  test_experiment.ExperimentTests.test_edge_counts \
+  test_experiment.ExperimentTests.test_tables \
+  test_experiment.ExperimentTests.test_beta_zero_and_energy \
+  test_experiment.ExperimentTests.test_round_limit_status \
+  test_experiment.ExperimentTests.test_fixed_pooled_metrics \
+  test_experiment.ExperimentTests.test_bootstrap_reproducibility \
+  test_experiment.ExperimentTests.test_probability_unary
+```
+
+**Legacy cache limitation (QA-02):** `pannuke_d5/test_experiment.py::test_real_outputs` loads `cache/tp_NNNN.npz` and `predictions/patch_NNNN.npz` for each patch in the original D5 `results.json`. A clean clone lacks the probability cache; QA encountered missing `tp_2324.npz`. The Breast wrapper's full-patch cache is a different artifact and must not be substituted. No complete, checksum-verified original D5 cache recovery bundle is currently supplied. Full real-output verification therefore remains unavailable from a clean clone. Obtain the exact original artifacts and provenance from the archive owner before running it; do not fabricate caches, delete results or rerun a protected experiment to make a test pass.
+
+The other legacy real-data checks can skip portions when their inputs are absent. A passing discovery run alone is not evidence that all real-image checks executed. The explicit synthetic command above excludes those methods without changing or hiding the archived tests. It does not run HoVer-Net or verify real-image outputs.
+
+Independent QA on 5-6 December verified the documented fresh setup, model-source hashes and channel mapping, and reproduced all 23 Breast saved scores and intervals. The current shared `tests/` suite passed 121 tests after the solver instrumentation fix; this is separate from the legacy D5 cache-dependent suite. See the [dated QA follow-up](../QA_Handoff/QA_FOLLOWUP_2026-12-06.md). Full model inference was not repeated for this documentation update.
+
 **Checked for this guide:** wrapper help, split/exclusions, fit-prior membership, source hashes and frozen receipt, all 23 saved method scores, eight selected configurations and three winner confidence intervals. See `smoke_report.json`. The same read-only check was also run against the isolated merged-main checkout.
 
-**Not newly verified:** fresh environment installation, download bytes/model execution, full data/cache reconstruction, full legacy `validate.py`, website deployment or another person's independent setup. The archived `validation.json` records the original stronger audit; it is not a new check performed for this guide. Independent setup verification remains with the QA owner.
+**Not newly verified:** fresh environment installation, download bytes/model execution, full data/cache reconstruction, full legacy `validate.py`, website deployment or another person's independent setup. The archived `validation.json` records the original stronger audit; it is not a new check performed for this guide. The later independent setup and saved-result verification are linked above; fresh inference and full legacy cache validation remain outside that evidence.
 
 [Handoff notes](HANDOFF.md) give the website owner integration instructions and the QA owner the exact checks and remaining issues. No credentials, application database, API service or PanNuke-specific `.env` are needed here. Public site integration and deployment belong to the website component; existing D7 pages are unchanged.
 

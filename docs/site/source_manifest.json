@@ -5,9 +5,9 @@
   "files": [
     {
       "source": "Project_Docs_D7/PanNuke/PanNuke_HowTo.pdf",
-      "source_sha256": "2055ca7f976dca79c09c1afbe56d643555ec6786b766f85efc2161f27399207c",
+      "source_sha256": "10d8d68fc4122ddcc102df34d40e4f6114e7b409c2cbe34fc253bc540c58bc4b",
       "output": "docs/site/PanNuke/PanNuke_HowTo.pdf",
-      "output_sha256": "2055ca7f976dca79c09c1afbe56d643555ec6786b766f85efc2161f27399207c"
+      "output_sha256": "10d8d68fc4122ddcc102df34d40e4f6114e7b409c2cbe34fc253bc540c58bc4b"
     },
     {
       "source": "Project_Docs_D7/PanNuke/assets/correction_0100.png",
@@ -35,9 +35,9 @@
     },
     {
       "source": "Project_Docs_D7/PanNuke/index.html",
-      "source_sha256": "8a12cb50ef600997ccf8266fba39428a16f341c40246fd18a7bb9fadc98fa1dd",
+      "source_sha256": "cf61f2ed6a7038ccf2bc94029f09736e0205126df7ee5c526587242a0a29664b",
       "output": "docs/site/PanNuke/index.html",
-      "output_sha256": "b364e066f049f7fa7765cdbde5ecc7cf75f409fa631c61e85f28779223d49e6b"
+      "output_sha256": "3ecfd60b2bded1c086bba7adefd7f24437bf1430fde747ac75d90cecb0e22ce1"
     },
     {
       "source": "Project_Docs_D7/PanNuke/smoke_report.json",
@@ -47,9 +47,9 @@
     },
     {
       "source": "Project_Docs_D7/PanNuke/verification.json",
-      "source_sha256": "fba9faef061f61882b89b23c2066df97b10f1d7aa5a24ccbad5a56fcba546e19",
+      "source_sha256": "fb779436747be3b02e2bb70db40a7748e3d03f9fccc8b70c230f71bec5788f01",
       "output": "docs/site/PanNuke/verification.json",
-      "output_sha256": "fba9faef061f61882b89b23c2066df97b10f1d7aa5a24ccbad5a56fcba546e19"
+      "output_sha256": "fb779436747be3b02e2bb70db40a7748e3d03f9fccc8b70c230f71bec5788f01"
     },
     {
       "source": "Project_Docs_D7/BCSS/BCSS_HowTo.pdf",

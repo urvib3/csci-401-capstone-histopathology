@@ -17,7 +17,7 @@ The research code was merged and pushed to `main` at `addcd21`. Publish the docu
 2. Verify fresh Python 3.12 `.venv` setup and wrapper `--help`. Confirm the installed TIAToolbox 2.1.2 source paths; compare architecture hashes from the inference receipt.
 3. Verify the data download and checkpoint SHA256 if fresh inference is in scope. CPU omits `--gpu`; that flag is Apple MPS-only.
 4. For reconstruction, follow the fresh sibling-folder recipe. Do not delete or rerun the archived frozen/test stage. A replay uses known patch IDs and is not new independent test evidence.
-5. Record failures and the actual environment. Do not mark full inference/cache-dependent validation complete on the strength of the lightweight check.
+5. Record failures and the actual environment. Do not mark full inference/cache-dependent validation complete on the strength of the lightweight check. Section 10 now explicitly separates the nine synthetic D5 unit tests from the unavailable real-output cache check (QA-02).
 
 ## Verification completed for this guide
 
@@ -45,3 +45,10 @@ Fresh dependency installation, checkpoint/data downloads, model inference, full 
 2 December 2026: prepared PanNuke handoff guide, web/PDF exports, pipeline and patch figures, exact archive/replay instructions, output schemas, troubleshooting and extension guidance. Added a read-only saved-artifact smoke check and evidence. No new model training, tuning, protected test evaluation or paused-run resumption.
 
 Documentation update: added the three-organ selection rationale, sourced Colon/Adrenal summary (including the Adrenal raw-TP comparison), a short earlier-experiment history, and a plain-language explanation of the saved-results smoke check. Preserved the user's edited introduction.
+
+## 6 December 2026: PanNuke QA follow-up
+
+- QA-04: made the committed main-branch smoke command the primary quick start; removed obsolete uncommitted-guide instructions.
+- QA-02: documented exact D5 cache/prediction dependencies and the missing recovery bundle. Full real-output verification remains unavailable; the guide gives a separate explicit nine-test synthetic command. No archived test or experiment was changed.
+- The independent QA reports verify fresh setup, saved scores and the shared 121-test suite. These do not certify legacy real-image caches or fresh inference.
+- Rebuilt the HTML/PDF and synchronized the generated `docs/site/PanNuke/` copies. The dated verification record documents this update. QA owners can review these closure changes without rewriting earlier evidence.
