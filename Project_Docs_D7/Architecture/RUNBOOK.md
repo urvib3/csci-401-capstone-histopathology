@@ -127,7 +127,11 @@ Then run the section 3 health check.
 
 **Probability caches and runs:** regenerate with `python -m wcsp predict`, then `solve` (or the PanNuke `infer` stage). Outputs are deterministic for a given checkpoint, data and config. Floating-point differences across hardware can move individual pixels.
 
-**BCSS validation caches (gap):** the November 29 validation replay needs probability maps that are not in the repository. They are identified by the hashes in `experiments/bcss_wcsp/results/full512_20261129/validation_protocol.json`. Until Ryan publishes a durable storage link, the restore route is: regenerate the full-resolution U-Net predictions on val, then check that their hashes match the protocol. If they don't match, the replay is a new run, not a reproduction. The saved metrics themselves can always be recounted with `verify_bcss_saved.py`.
+**BCSS validation caches (gap):** the November 29 validation replay needs probability maps that are not in the repository: `protocol.json` and the 3,229 scored tiles `inputs/<index>.npz` from `data/fullres_multiscale_val_20261115/`. Their hashes are recorded in `experiments/bcss_wcsp/results/full512_20261129/validation_protocol.json` (`source_protocol_sha256` and each sample's `sha256`). The saved metrics themselves can always be recounted with `verify_bcss_saved.py`; the cache is needed only to re-run the solver.
+
+- **Durable copy:** pending from Ryan. Storage location, access owner and retention: not yet provided (6 December 2026).
+- **Restore from the durable copy:** download it into `data/fullres_multiscale_val_20261115/` (keeping `protocol.json` and `inputs/`), then run `python3 Project_Docs_D7/Architecture/verify_validation_cache.py`. It reads only, checks every scored tile against the protocol and prints `"passed": true` only when all match. Then recover the November 22 dev sources (section 7.3) before replaying.
+- **If no copy is available:** regenerate the predictions with `experiments/bcss_wcsp/multiscale/fullres_validation.py predict` and `prepare` (GPU), then run the same checker. If the hashes don't match, the replay is a new run, not a reproduction; report it that way.
 
 **Colon archive:** fetch branch `organ-wcsp-colon` (commit `1ac322c`) until PR #3 is merged.
 
