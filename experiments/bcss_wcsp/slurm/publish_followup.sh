@@ -63,6 +63,7 @@ if ! git diff --cached --quiet; then
   exit 1
 fi
 git add deliverables/deliverable_7.md deliverables/bcss_full512_details.md \
+  deliverables/handoff_20261206 create_handoff_20261206.sh \
   experiments/bcss_wcsp/README.md experiments/bcss_wcsp/results/full512_20261129 \
   experiments/bcss_wcsp/multiscale/frozen_runtime.py \
   experiments/bcss_wcsp/multiscale/fullres_followup_validation.py \
@@ -79,7 +80,7 @@ git add deliverables/deliverable_7.md deliverables/bcss_full512_details.md \
   models/bcss_fullres_unet/log.csv
 git diff --cached --stat
 if ! git diff --cached --quiet; then
-  git commit -m "Complete full-resolution BCSS correction evidence and share checkpoint"
+  git commit -m "Complete Deliverable 7 BCSS evidence, checkpoint, and handoff checksums"
 fi
 if ((commit_only)); then
   git log -1 --oneline

@@ -7,6 +7,9 @@
 For updated full-resolution BCSS results after this snapshot, see the
 [presentation evidence and fixed-choice validation follow-up](../experiments/bcss_wcsp/results/full512_20261129/README.md).
 
+The [December 6 scratch handoff](handoff_20261206/README.md) records archive
+locations, sizes, and SHA256 checksums for the full-resolution caches.
+
 ---
 
 ## Recap of results
