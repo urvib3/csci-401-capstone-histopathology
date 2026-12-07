@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "scope": "Read-only saved-artifact smoke check; not a new inference or independent setup validation",
+  "counts": {
+    "fit": 168,
+    "dev": 84,
+    "test": 169
+  },
+  "exclusions": 1235,
+  "eight_frozen_configs_checked": true,
+  "source_hashes_and_receipt_checked": true,
+  "fit_only_prior_ids_checked": true,
+  "saved_methods_checked": 23,
+  "winner_ci_replicates": 5000,
+  "raw_tp": 0.43234841906928895,
+  "vote": 0.4343741026932193,
+  "breast_type_set": 0.448441035592975,
+  "gain_vs_raw_tp": 0.016092616523686043,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "not_run": [
+    "checkpoint download/verification",
+    "data extraction",
+    "HoVer-Net inference",
+    "WCSP tuning or protected test rerun",
+    "full cache-dependent validation.py"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "checked_on": "2026-12-02",
+  "source_main_commit": "addcd21c82c6b2413fc3970f985c15a1caa98ae1",
+  "saved_artifact_smoke": {
+    "passed": true,
+    "scope": "Read-only saved-artifact smoke check; not a new inference or independent setup validation",
+    "counts": {
+      "fit": 168,
+      "dev": 84,
+      "test": 169
+    },
+    "exclusions": 1235,
+    "eight_frozen_configs_checked": true,
+    "source_hashes_and_receipt_checked": true,
+    "fit_only_prior_ids_checked": true,
+    "saved_methods_checked": 23,
+    "winner_ci_replicates": 5000,
+    "raw_tp": 0.43234841906928895,
+    "vote": 0.4343741026932193,
+    "breast_type_set": 0.448441035592975,
+    "gain_vs_raw_tp": 0.016092616523686043,
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "not_run": [
+      "checkpoint download/verification",
+      "data extraction",
+      "HoVer-Net inference",
+      "WCSP tuning or protected test rerun",
+      "full cache-dependent validation.py"
+    ]
+  },
+  "same_smoke_passed_on_merged_main": true,
+  "wrapper_help_checked": true,
+  "shell_blocks_syntax_checked": 11,
+  "python_files_ast_checked": [
+    "build_exports.py",
+    "smoke_check.py"
+  ],
+  "html_local_links_and_anchors_checked": true,
+  "html_image_alt_text_checked": true,
+  "pdf_pages": 13,
+  "pdf_pages_rendered_and_visually_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "export_source": "README.md",
+  "fresh_inference_not_run": true,
+  "public_website_not_deployed": true,
+  "files_sha256": {
+    "index.html": "8a12cb50ef600997ccf8266fba39428a16f341c40246fd18a7bb9fadc98fa1dd",
+    "build_exports.py": "e23e3fae1ed2951243f5094d65e9de0dc9789eb4f482c7120e5162f452ab7ff6",
+    "smoke_report.json": "f57578c040aad3b3eaceb23072402da5cbbfab4b813d2d0ac588498f19e44cc9",
+    "README.md": "083fdd0949f2e140fc9c3670ea88ea12659a5148fa0695d62f1fdcb2d3d697d0",
+    "PanNuke_HowTo.pdf": "2055ca7f976dca79c09c1afbe56d643555ec6786b766f85efc2161f27399207c",
+    ".gitattributes": "547f59603028195ff9f8a87d04c4651551e8bd0d68f075257dfd549cd846b25b",
+    "HANDOFF.md": "67de3759621e293284324122126be7496e7b4ecc985523802569e6ef33e2aba8",
+    "smoke_check.py": "58d1574e3d2363ba7939a330813f2fe6b0fa7c5c8ca4842d8cfcae2ebc9a0c20",
+    "assets/family_gains.png": "3f35107f3619cf2e2d601f51c8e2e8925d91fe8bd1b9f8e1e3497ef1bc08e018",
+    "assets/correction_0100.png": "b9e66f1e6e7922d271dd298e3f70b01bc3a66866ea1788ffcbe10e4108387efe",
+    "assets/failure_0081.png": "5c1053fe5eee1f069a364b5b787ce926e9a7cb744a45ee0c5e48fe7b18a0e539",
+    "assets/pipeline.svg": "8651a05e220288a4930e4e9573111f17f707a765fba7dd57e5a290288debbfed"
+  },
+  "final_render_changed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "organ_summary_sources_checked": "Reviewed origin/main team organ summary and Adrenal evaluation; Colon raw archive unavailable",
+  "historical_repo_links_verified": true,
+  "updated_sections": [
+    "organ selection and results",
+    "prior experiment history",
+    "smoke-check explanation"
+  ]
+}
