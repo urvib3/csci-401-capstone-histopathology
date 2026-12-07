@@ -1,0 +1,38 @@
+[
+ {
+  "id": "30532",
+  "dir": "img1",
+  "before": 20,
+  "after": 21,
+  "total": 21,
+  "changed": 1,
+  "kind": "gain"
+ },
+ {
+  "id": "10252",
+  "dir": "img2",
+  "before": 26,
+  "after": 32,
+  "total": 39,
+  "changed": 8,
+  "kind": "gain"
+ },
+ {
+  "id": "10225",
+  "dir": "img3",
+  "before": 11,
+  "after": 18,
+  "total": 20,
+  "changed": 10,
+  "kind": "gain"
+ },
+ {
+  "id": "10172",
+  "dir": "img4",
+  "before": 2,
+  "after": 1,
+  "total": 3,
+  "changed": 1,
+  "kind": "loss"
+ }
+]

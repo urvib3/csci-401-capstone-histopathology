@@ -1,0 +1,306 @@
+[
+ {
+  "id": "TCGA-D8-A1JG-DX1_xmin15677_ymin69205_MPP-0_512_3072_size512",
+  "dir": "tile1",
+  "size": [
+   256,
+   256
+  ],
+  "superpixels": 192,
+  "acc": {
+   "unet": 80.7,
+   "pixel": 80.8,
+   "cluster": 84.5,
+   "presence": 96.6,
+   "presence_cluster": 96.3
+  },
+  "classes": {
+   "truth": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "unet": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "pixel": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "cluster": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "presence": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "presence_cluster": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  "kept": {
+   "presence": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "presence_cluster": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "id": "TCGA-GI-A2C9-DX1_xmin20882_ymin11843_MPP-0_1024_2560_size512",
+  "dir": "tile2",
+  "size": [
+   256,
+   256
+  ],
+  "superpixels": 205,
+  "acc": {
+   "unet": 80.6,
+   "pixel": 81.7,
+   "cluster": 85.5,
+   "presence": 94.2,
+   "presence_cluster": 94.0
+  },
+  "classes": {
+   "truth": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "unet": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "pixel": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "cluster": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "presence": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "presence_cluster": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  "kept": {
+   "presence": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "presence_cluster": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "id": "TCGA-AN-A0AL-DX1_xmin15698_ymin29806_MPP-0_1024_1536_size512",
+  "dir": "tile3",
+  "size": [
+   256,
+   256
+  ],
+  "superpixels": 193,
+  "acc": {
+   "unet": 90.5,
+   "pixel": 91.1,
+   "cluster": 90.9,
+   "presence": 100.0,
+   "presence_cluster": 100.0
+  },
+  "classes": {
+   "truth": [
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "unet": [
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "pixel": [
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "cluster": [
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "presence": [
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "presence_cluster": [
+    false,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  "kept": {
+   "presence": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "presence_cluster": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "id": "TCGA-BH-A0BL-DX1_xmin25219_ymin42847_MPP-0_1536_4096_size512",
+  "dir": "tile4",
+  "size": [
+   256,
+   256
+  ],
+  "superpixels": 220,
+  "acc": {
+   "unet": 80.6,
+   "pixel": 80.3,
+   "cluster": 80.2,
+   "presence": 89.4,
+   "presence_cluster": 88.5
+  },
+  "classes": {
+   "truth": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "unet": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "pixel": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "cluster": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "presence": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "presence_cluster": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  "kept": {
+   "presence": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "presence_cluster": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  }
+ }
+]

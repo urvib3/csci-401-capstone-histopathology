@@ -1,5 +1,615 @@
 <!DOCTYPE html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=deliverable7/">
-<title>Redirecting</title>
-<a href="deliverable7/">Deliverable 7</a>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Histopathology segmentation with U-Nets and WCSP</title>
+<meta name="description" content="Combining deep segmentation networks with weighted constraint optimization to label breast cancer tissue (BCSS) and cell nuclei (PanNuke).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/project/site.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>histo-wcsp</a>
+    <ul>
+      <li><a href="#quickstart">Quick start</a></li>
+      <li><a href="#demo">Demo</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#resources">Guides</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a class="gh" href="https://github.com/urvib3/csci-401-capstone-histopathology">GitHub ↗</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Table of contents rail: dots on a line, the current section is filled -->
+<nav class="rail" aria-label="Sections">
+  <a href="#top"><span>Overview</span><i></i></a>
+  <a href="#quickstart"><span>Quick start</span><i></i></a>
+  <a href="#problem"><span>Problem</span><i></i></a>
+  <a href="#method"><span>Method</span><i></i></a>
+  <a href="#demo"><span>Demo</span><i></i></a>
+  <a href="#results"><span>Results</span><i></i></a>
+  <a href="#results-bcss" class="sub"><span>BCSS</span><i></i></a>
+  <a href="#results-pannuke" class="sub"><span>PanNuke</span><i></i></a>
+  <a href="#resources"><span>Guides</span><i></i></a>
+  <a href="#limits"><span>Limitations</span><i></i></a>
+  <a href="#team"><span>Team</span><i></i></a>
+</nav>
+
+<main id="top">
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="rise">
+        <p class="eyebrow">CSCI 401 Capstone · USC · Team 20</p>
+        <h1>Correcting tissue segmentation with constraint optimization</h1>
+        <p class="lede">A neural network labels every pixel of a stained tissue image. A weighted constraint
+          satisfaction problem (WCSP) then fixes those labels using rules learned from the data.</p>
+        <div class="pills">
+          <a class="pill acc" href="#demo">Try the demo</a>
+          <a class="pill" href="#quickstart">Quick start</a>
+          <a class="pill" href="#results">Results</a>
+          <a class="pill" href="deliverable7/">Full report</a>
+        </div>
+      </div>
+
+      <figure class="hero-viz rise">
+        <div class="hv-stage">
+          <img src="assets/project/demo/bcss/tile1/image.jpg" alt="A BCSS breast tissue tile. The U-Net labels one region Other; after WCSP that region becomes stroma.">
+          <img class="hv-a" src="assets/project/demo/bcss/tile1/unet.png" alt="">
+          <img class="hv-b" src="assets/project/demo/bcss/tile1/presence_cluster.png" alt="">
+          <span class="hv-scan"></span>
+        </div>
+        <span class="hv-tag t1">U-Net · 80.7%</span>
+        <span class="hv-tag t2">WCSP · 96.3%</span>
+        <span class="hv-chip"><i></i>Other <em>dropped</em></span>
+        <figcaption class="caption">A real BCSS dev tile: pixel accuracy before and after WCSP.</figcaption>
+      </figure>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="num">+0.0161<small>mIoU</small></div>
+        <h3>PanNuke Breast, test set</h3>
+        <p class="caption">0.4323 → 0.4484 over the raw HoVer-Net.</p>
+      </div>
+      <div class="stat">
+        <div class="num">+0.0075<small>mIoU</small></div>
+        <h3>BCSS, unseen hospitals</h3>
+        <p class="caption">0.6489 → 0.6564 over the U-Net on 2,124 tiles.</p>
+      </div>
+      <div class="stat">
+        <div class="num">+0.1186<small>mIoU</small></div>
+        <h3>Still open on BCSS</h3>
+        <p class="caption">What perfect class identification would add (0.6524 → 0.7710).</p>
+      </div>
+    </div>
+    <p class="src">Source: <code>deliverables/deliverable_7.md</code> (Recap; BCSS Test 2).</p>
+  </div>
+</section>
+
+<!-- Quick start -->
+<section id="quickstart">
+  <div class="wrap">
+    <div class="head rise">
+      <p class="eyebrow">Quick start</p>
+      <h2>Run it in four steps</h2>
+      <p class="lede">The tests need only Python 3. The dataset and trained model are only needed to rerun experiments.</p>
+    </div>
+    <ol class="qs rise">
+      <li>
+        <b>Get the code</b>
+        <pre><code>git clone https://github.com/urvib3/csci-401-capstone-histopathology.git
+cd csci-401-capstone-histopathology</code></pre>
+      </li>
+      <li>
+        <b>Install</b>
+        <pre><code>python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt</code></pre>
+      </li>
+      <li>
+        <b>Run the tests</b>
+        <span class="caption">No dataset needed.</span>
+        <pre><code>python3 -m pytest tests</code></pre>
+      </li>
+      <li>
+        <b>Get data and model (optional)</b>
+        <span class="caption">BCSS is ~8.3 GB (no Kaggle login). The U-Net is 141 MiB via Git LFS.</span>
+        <pre><code>python3 scripts/download_bcss.py
+git lfs pull --include="models/bcss_fullres_unet/best.pt" --exclude=""</code></pre>
+      </li>
+    </ol>
+    <p class="src rise">Source: <code>README.md</code> (Setup) and <code>models/bcss_fullres_unet/README.md</code>.</p>
+  </div>
+</section>
+
+<!-- Problem -->
+<section id="problem">
+  <div class="wrap">
+    <div class="head rise">
+      <p class="eyebrow">Problem</p>
+      <h2>Where the networks go wrong</h2>
+      <p class="lede">Networks segment tissue well, but their mistakes are whole regions with the wrong class,
+        not noisy borders. Plain smoothing cannot fix that.</p>
+    </div>
+
+    <div class="two rise">
+      <div class="panel">
+        <p class="tag">Dataset · tissue</p>
+        <h3>BCSS</h3>
+        <p class="caption">Breast cancer slides from TCGA, 151 regions labeled by pathologists. Five classes: tumor,
+          stroma, inflammatory, necrosis, other. Validation holds out 6 hospitals.</p>
+      </div>
+      <div class="panel">
+        <p class="tag">Dataset · cells</p>
+        <h3>PanNuke</h3>
+        <p class="caption">Cell nuclei from many organs, each labeled by nucleus type. We report Breast, Colon and
+          Adrenal gland, with a frozen HoVer-Net as the network.</p>
+      </div>
+      <div class="panel">
+        <p class="tag">Error type 1 · 9.4%</p>
+        <h3>Segmentation</h3>
+        <p class="caption">One true region is broken into pieces.</p>
+      </div>
+      <div class="panel">
+        <p class="tag">Error type 2 · 12.2%</p>
+        <h3>Class identification</h3>
+        <p class="caption">A whole region gets the wrong class, or a class that is not in the tile at all.</p>
+      </div>
+    </div>
+    <p class="src rise">Error shares are the average per class on BCSS. Sources: <code>README.md</code> (BCSS dataset); <code>deliverables/deliverable_7.md</code> (BCSS Test 1).</p>
+
+    <figure class="figure rise">
+      <img src="assets/project/issue_examples.png" alt="Two BCSS tiles: image, ground truth and U-Net output. Top, an inflammatory region broken into pieces; bottom, a region of other tissue labeled necrosis." loading="lazy" width="1300" height="1205">
+      <figcaption>
+        <b>Both error types on BCSS</b>
+        <span class="caption">Image, pathologist labels and U-Net output.</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Method -->
+<section id="method">
+  <div class="wrap">
+    <div class="head rise">
+      <p class="eyebrow">Method</p>
+      <h2>Pipeline</h2>
+      <p class="lede">The network gives each pixel a probability per class. WCSP turns those probabilities and
+        the rules into costs, and a solver picks the labeling with the lowest total cost.</p>
+    </div>
+
+    <svg class="diagram rise" viewBox="0 0 1056 300" role="img" aria-labelledby="pipe-title">
+      <title id="pipe-title">Pipeline: input tile, segmentation network, WCSP costs (unary, pairwise and cluster, presence), solver, refined labels</title>
+      <defs>
+        <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M0,0 L10,5 L0,10 z" fill="#0d0f0e"/>
+        </marker>
+      </defs>
+
+      <!-- Data packets travelling through the pipeline (drawn under the boxes, so they pass "through" them) -->
+      <g class="packets" fill="#2f4bff">
+        <circle r="4"><animateMotion dur="3.6s" repeatCount="indefinite" path="M146 150 H948"/></circle>
+        <circle r="4"><animateMotion dur="3.6s" begin="1.2s" repeatCount="indefinite" path="M146 150 H948"/></circle>
+        <circle r="4"><animateMotion dur="3.6s" begin="2.4s" repeatCount="indefinite" path="M146 150 H948"/></circle>
+      </g>
+
+      <rect x="4" y="100" width="140" height="100" rx="16" fill="#2f4bff"/>
+      <text x="74" y="144" text-anchor="middle" fill="#fff" font-size="16" font-weight="620">H&amp;E tile</text>
+      <text x="74" y="166" text-anchor="middle" fill="#eef0ff" font-size="12.5">BCSS or PanNuke</text>
+
+      <rect x="196" y="100" width="164" height="100" rx="16" fill="#fff" stroke="#e7e8e3" stroke-width="1.5"/>
+      <text x="278" y="144" text-anchor="middle" fill="#0d0f0e" font-size="16" font-weight="620">U-Net / HoVer-Net</text>
+      <text x="278" y="166" text-anchor="middle" fill="#6b716c" font-size="12.5">class probabilities</text>
+
+      <rect x="410" y="22" width="320" height="256" rx="20" fill="none" stroke="#2f4bff" stroke-width="1.5" stroke-dasharray="6 5"/>
+      <rect x="436" y="12" width="96" height="20" fill="#fff"/>
+      <text x="484" y="27" text-anchor="middle" class="lbl" style="fill:#2f4bff">WCSP COSTS</text>
+
+      <rect x="432" y="50" width="276" height="62" rx="14" fill="#fff" stroke="#e7e8e3" stroke-width="1.5"/>
+      <text x="450" y="77" fill="#0d0f0e" font-size="14.5" font-weight="620">Unary</text>
+      <text x="450" y="97" fill="#6b716c" font-size="12.5">−log p: stay close to the network</text>
+
+      <rect x="432" y="120" width="276" height="62" rx="14" fill="#fff" stroke="#e7e8e3" stroke-width="1.5"/>
+      <text x="450" y="147" fill="#0d0f0e" font-size="14.5" font-weight="620">Pairwise and cluster</text>
+      <text x="450" y="167" fill="#6b716c" font-size="12.5">neighbours and superpixels agree</text>
+
+      <rect x="432" y="190" width="276" height="62" rx="14" fill="#fff" stroke="#ff5a1f" stroke-width="1.5"/>
+      <text x="450" y="217" fill="#0d0f0e" font-size="14.5" font-weight="620">Presence</text>
+      <text x="450" y="237" fill="#6b716c" font-size="12.5">rare class sets cost more</text>
+      <text x="694" y="217" text-anchor="end" fill="#ff5a1f" font-size="11.5" font-family="JetBrains Mono, monospace">BEST RULE</text>
+
+      <g class="glow" fill="none" stroke="#2f4bff" stroke-width="2.5">
+        <rect x="432" y="50" width="276" height="62" rx="14"/>
+        <rect x="432" y="120" width="276" height="62" rx="14"/>
+        <rect x="432" y="190" width="276" height="62" rx="14" stroke="#ff5a1f"/>
+      </g>
+
+      <rect x="780" y="100" width="130" height="100" rx="16" fill="#fff" stroke="#e7e8e3" stroke-width="1.5"/>
+      <text x="845" y="144" text-anchor="middle" fill="#0d0f0e" font-size="16" font-weight="620">Solver</text>
+      <text x="845" y="166" text-anchor="middle" fill="#6b716c" font-size="12.5">ICM / toulbar2</text>
+
+      <rect x="950" y="100" width="102" height="100" rx="16" fill="#0d0f0e"/>
+      <text x="1001" y="144" text-anchor="middle" fill="#fff" font-size="16" font-weight="620">Labels</text>
+      <text x="1001" y="166" text-anchor="middle" fill="#c9ccc6" font-size="12.5">per pixel</text>
+
+      <g stroke="#0d0f0e" stroke-width="1.6" fill="none" marker-end="url(#ah)">
+        <path class="flow" d="M146 150 H190"/>
+        <path class="flow" d="M362 150 H404"/>
+        <path class="flow" d="M732 150 H774"/>
+        <path class="flow" d="M912 150 H944"/>
+      </g>
+    </svg>
+
+    <div class="steps rise">
+      <div><b>Network</b><span class="caption">U-Net for tissue, HoVer-Net for nuclei. WCSP never changes it.</span></div>
+      <div><b>Costs from data</b><span class="caption">Pair costs and class-set priors are counted from training labels.</span></div>
+      <div><b>Presence</b><span class="caption">Penalizes class sets that are rare in training, such as a class that does not belong in the tile.</span></div>
+      <div><b>Solver</b><span class="caption">ICM local search. The exact toulbar2 solver did no better on BCSS.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Demo -->
+<section id="demo">
+  <div class="wrap">
+    <div class="head rise">
+      <p class="eyebrow">Interactive demo</p>
+      <h2>Watch WCSP fix a real tile</h2>
+      <p class="lede">Pick a dataset and an example, then step through the pipeline. Every layer is a real output from our runs.</p>
+    </div>
+
+    <div id="demo-app" class="demo rise" tabindex="-1">
+      <div class="demo-bar">
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab on" data-ds="bcss" role="tab">BCSS · tissue</button>
+          <button type="button" class="tab" data-ds="pannuke" role="tab">PanNuke · cells</button>
+        </div>
+        <div class="thumbs" aria-label="Examples"></div>
+      </div>
+
+      <div class="demo-body">
+        <div class="demo-side">
+          <ol class="demo-steps"></ol>
+          <p class="step-text caption"></p>
+          <div class="metric">
+            <p class="lbl"></p>
+            <div class="num"></div>
+            <div class="bar"><i></i></div>
+            <p class="sub"></p>
+          </div>
+          <div class="classes">
+            <p class="lbl">Classes in the tile</p>
+            <div class="chips"></div>
+            <p class="truthset"></p>
+          </div>
+        </div>
+
+        <div class="demo-view">
+          <div class="stage" role="img"></div>
+          <div class="demo-ctrl">
+            <button type="button" class="prev" aria-label="Previous step">←</button>
+            <button type="button" class="play">Play</button>
+            <button type="button" class="next" aria-label="Next step">→</button>
+            <button type="button" class="truth" aria-pressed="false">Show truth</button>
+          </div>
+          <div class="legend"></div>
+        </div>
+      </div>
+    </div>
+    <p class="src rise"><span class="demo-note"></span> Single-example scores; the dataset-wide results are below.
+      Sources: BCSS dev runs from <code>deliverables/deliverable_7.md</code>; PanNuke panels from <code>docs/deliverable7/pannuke_breast_examples.png</code>.</p>
+  </div>
+</section>
+
+<!-- Results -->
+<section id="results">
+  <div class="wrap">
+    <div class="head rise">
+      <p class="eyebrow">Results</p>
+      <h2>What helped</h2>
+      <p class="lede">Mean intersection-over-union (mIoU, 0 to 1, higher is better). Settings are picked on dev,
+        then scored once on held-out data.</p>
+    </div>
+
+    <div class="cards rise">
+      <div class="card"><span class="k">01</span><b>Smoothing barely helps</b><span class="caption">Pixel, multi-scale and decay rules add under +0.003 on held-out data.</span></div>
+      <div class="card"><span class="k">02</span><b>Presence works on both</b><span class="caption">Removing classes that should not be in a tile is the best rule for cells and tissue.</span></div>
+      <div class="card"><span class="k">03</span><b>Most headroom is still open</b><span class="caption">Perfect class identification would add +0.1186 on BCSS.</span></div>
+    </div>
+
+    <figure class="figure rise">
+      <img src="deliverable7/gains_both_datasets.png" alt="Bar charts of mIoU for every method on PanNuke Breast test, BCSS dev and BCSS val. Smoothing methods sit near the base line; presence methods are highest on all three." loading="lazy" width="2832" height="964">
+      <figcaption>
+        <b>Every method on both datasets</b>
+        <span class="caption">Grey: smoothing. Blue: presence. Dashed line: the base network.</span>
+      </figcaption>
+    </figure>
+
+    <!-- BCSS -->
+    <div class="dataset rise" id="results-bcss">
+      <div class="ds-head">
+        <span class="ds-tag">Dataset 1</span>
+        <h3>BCSS · breast tissue regions</h3>
+        <p class="caption">Five tissue classes per pixel. Val holds out 6 hospitals the model never saw.</p>
+        <div class="minis">
+          <div><span class="v">+0.0075</span><span class="l">best val gain</span></div>
+          <div><span class="v">+0.0175</span><span class="l">best dev gain</span></div>
+          <div><span class="v">+0.1186</span><span class="l">headroom left</span></div>
+        </div>
+      </div>
+
+      <div class="tcard">
+        <div class="tcard-head"><b>Pretrained U-Net, central 256 px</b><span>dev 185 tiles · val 2,124 tiles</span></div>
+        <div class="tbl-wrap">
+          <table class="tbl">
+            <thead><tr><th>Method</th><th>Dev</th><th>Val</th><th class="g">Val gain</th></tr></thead>
+            <tbody>
+              <tr><td>U-Net</td><td>0.7067</td><td>0.6489</td><td class="g"><span class="gain">—</span><span class="gbar"><i style="--w:0%"></i></span></td></tr>
+              <tr><td>Pixel WCSP, handwritten costs</td><td>0.7097</td><td>0.6507</td><td class="g"><span class="gain">+0.0019</span><span class="gbar"><i style="--w:25%"></i></span></td></tr>
+              <tr><td>Pixel WCSP, data-derived costs</td><td>0.7090</td><td>0.6506</td><td class="g"><span class="gain">+0.0018</span><span class="gbar"><i style="--w:24%"></i></span></td></tr>
+              <tr><td>Multi-scale</td><td>0.7107</td><td>0.6517</td><td class="g"><span class="gain">+0.0028</span><span class="gbar"><i style="--w:37%"></i></span></td></tr>
+              <tr><td>Multi-scale with decay</td><td>0.7108</td><td>0.6517</td><td class="g"><span class="gain">+0.0029</span><span class="gbar"><i style="--w:39%"></i></span></td></tr>
+              <tr><td>Cluster (superpixels)</td><td>0.7163</td><td>0.6544</td><td class="g"><span class="gain">+0.0055</span><span class="gbar"><i style="--w:73%"></i></span></td></tr>
+              <tr><td>Presence</td><td>0.7229</td><td>0.6550</td><td class="g"><span class="gain">+0.0061</span><span class="gbar"><i style="--w:81%"></i></span></td></tr>
+              <tr class="best"><td>Presence + cluster</td><td>0.7242</td><td>0.6564</td><td class="g"><span class="gain">+0.0075</span><span class="gbar"><i style="--w:100%"></i></span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tcard">
+        <div class="tcard-head"><b>Retrained full-resolution U-Net, 512 px</b><span>dev 185 tiles · val 3,229 tiles</span></div>
+        <div class="tbl-wrap">
+          <table class="tbl">
+            <thead><tr><th>Method</th><th>Dev</th><th>Val</th><th class="g">Dev gain</th></tr></thead>
+            <tbody>
+              <tr><td>U-Net</td><td>0.6524</td><td>0.6707</td><td class="g"><span class="gain">—</span><span class="gbar"><i style="--w:0%"></i></span></td></tr>
+              <tr><td>Pixel WCSP</td><td>0.6547</td><td>0.6724</td><td class="g"><span class="gain">+0.0023</span><span class="gbar"><i style="--w:16%"></i></span></td></tr>
+              <tr><td>Multi-scale WCSP</td><td>0.6570</td><td>0.6736</td><td class="g"><span class="gain">+0.0046</span><span class="gbar"><i style="--w:32%"></i></span></td></tr>
+              <tr><td>Presence + multi-scale</td><td>0.6648</td><td><span class="na">not run</span></td><td class="g"><span class="gain">+0.0124</span><span class="gbar"><i style="--w:85%"></i></span></td></tr>
+              <tr class="best"><td>Region moves</td><td>0.6670</td><td><span class="na">not run</span></td><td class="g"><span class="gain">+0.0146</span><span class="gbar"><i style="--w:100%"></i></span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="src">Sources: <code>deliverables/deliverable_7.md</code> (Recap; Full-resolution corrections); tile counts <code>deliverables/deliverable_5.md</code>; full-res val <code>experiments/bcss_wcsp/results/full512_20261123/validation.json</code>.</p>
+    </div>
+
+    <!-- PanNuke -->
+    <div class="dataset rise" id="results-pannuke">
+      <div class="ds-head">
+        <span class="ds-tag">Dataset 2</span>
+        <h3>PanNuke · cell nuclei</h3>
+        <p class="caption">Five nucleus types. HoVer-Net is frozen; WCSP is fit on one organ at a time.</p>
+        <div class="minis">
+          <div><span class="v">+0.0161</span><span class="l">Breast, vs. raw</span></div>
+          <div><span class="v">+0.0124</span><span class="l">sweep, vs. voting</span></div>
+          <div><span class="v">3</span><span class="l">organs tested</span></div>
+        </div>
+      </div>
+
+      <div class="tcard">
+        <div class="tcard-head"><b>Breast test set, every method</b><span>169 patches</span></div>
+        <div class="tbl-wrap">
+          <table class="tbl">
+            <thead><tr><th>Method</th><th>mIoU</th><th class="g">Gain</th></tr></thead>
+            <tbody>
+              <tr><td>HoVer-Net</td><td>0.4323</td><td class="g"><span class="gain">—</span><span class="gbar"><i style="--w:0%"></i></span></td></tr>
+              <tr><td>Pixel WCSP, data-derived costs</td><td>0.4324</td><td class="g"><span class="gain">+0.0001</span><span class="gbar"><i style="--w:1%"></i></span></td></tr>
+              <tr><td>Multi-scale</td><td>0.4323</td><td class="g"><span class="gain">0.0000</span><span class="gbar"><i style="--w:0%"></i></span></td></tr>
+              <tr><td>Multi-scale with decay</td><td>0.4323</td><td class="g"><span class="gain">0.0000</span><span class="gbar"><i style="--w:0%"></i></span></td></tr>
+              <tr><td>Cluster (one label per nucleus)</td><td>0.4344</td><td class="g"><span class="gain">+0.0020</span><span class="gbar"><i style="--w:12%"></i></span></td></tr>
+              <tr class="best"><td>Presence + cluster</td><td>0.4484</td><td class="g"><span class="gain">+0.0161</span><span class="gbar"><i style="--w:100%"></i></span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tcard">
+        <div class="tcard-head"><b>Presence per organ, vs. one-label-per-nucleus voting</b><span>bars: 95% interval · line: zero</span></div>
+        <div class="tbl-wrap">
+          <table class="tbl">
+            <thead><tr><th>Organ</th><th>Patches</th><th>Voting</th><th>Presence</th><th class="g">Gain</th><th class="ci">95% interval</th></tr></thead>
+            <tbody>
+              <tr class="best"><td>Breast</td><td>169</td><td>0.4344</td><td>0.4484</td><td class="g"><span class="gain">+0.0141</span></td><td class="ci"><span class="forest" style="--lo:46.0%;--hi:91.0%;--pt:67.0%;--zero:20%"><b></b><i></i></span></td></tr>
+              <tr><td>Colon</td><td>106</td><td>0.4267</td><td>0.4286</td><td class="g"><span class="gain">+0.0019</span></td><td class="ci"><span class="forest" style="--lo:15.7%;--hi:38.3%;--pt:26.3%;--zero:20%"><b></b><i></i></span></td></tr>
+              <tr><td>Adrenal gland</td><td>144</td><td>0.3404</td><td>0.3429</td><td class="g"><span class="gain">+0.0026</span></td><td class="ci"><span class="forest" style="--lo:2.7%;--hi:57.0%;--pt:28.7%;--zero:20%"><b></b><i></i></span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tcard">
+        <div class="tcard-head"><b>Wider presence sweep, all organs</b><span>600 fresh patches (folds 1 and 3)</span></div>
+        <div class="tbl-wrap">
+          <table class="tbl">
+            <thead><tr><th>Method</th><th>Patches</th><th>Voting</th><th>Presence</th><th class="g">Gain</th><th class="ci">95% interval</th></tr></thead>
+            <tbody>
+              <tr><td>Presence, original setting</td><td>600</td><td>0.4326</td><td>0.4369</td><td class="g"><span class="gain">+0.0043</span></td><td class="ci"><span class="forest" style="--lo:26.7%;--hi:44.0%;--pt:34.3%;--zero:20%"><b></b><i></i></span></td></tr>
+              <tr class="best"><td>Presence, swept (1,584 settings)</td><td>600</td><td>0.4326</td><td>0.4450</td><td class="g"><span class="gain">+0.0124</span></td><td class="ci"><span class="forest" style="--lo:27.0%;--hi:97.7%;--pt:61.3%;--zero:20%"><b></b><i></i></span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="src">Sources: <code>deliverables/deliverable_7.md</code> (Recap; PanNuke per organ; intervals); sweep <code>experiments/pannuke_wcsp/type_set_sweep_20261123/evaluation.json</code>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Guides and downloads -->
+<section id="resources">
+  <div class="wrap">
+    <div class="head rise">
+      <p class="eyebrow">Guides and downloads</p>
+      <h2>Read more, get the files</h2>
+    </div>
+    <div class="links rise">
+      <a class="link feature" href="site/">
+        <span class="tag">Start here</span><b>Documentation hub</b>
+        <span class="caption">Guides, system diagrams, runbook and QA evidence in one place.</span>
+      </a>
+      <a class="link" href="site/BCSS/index.html">
+        <span class="tag">Guide</span><b>BCSS guide</b>
+        <span class="caption">Setup, methods, outputs and limits for tissue regions.</span>
+      </a>
+      <a class="link" href="site/PanNuke/index.html">
+        <span class="tag">Guide</span><b>PanNuke guide</b>
+        <span class="caption">HoVer-Net inputs, nucleus refinement and the Breast comparison.</span>
+      </a>
+      <a class="link" href="site/Architecture/index.html">
+        <span class="tag">Reference</span><b>Architecture</b>
+        <span class="caption">How data, models, caches, solvers and results fit together.</span>
+      </a>
+      <a class="link" href="site/Architecture/runbook.html">
+        <span class="tag">Reference</span><b>Operations runbook</b>
+        <span class="caption">Environment checks, troubleshooting, backup and recovery.</span>
+      </a>
+      <a class="link" href="deliverable7/">
+        <span class="tag">Report</span><b>Deliverable 7 results</b>
+        <span class="caption">Every method, result and example figure.</span>
+      </a>
+    </div>
+
+    <div class="dl rise">
+      <p class="lbl">Downloads</p>
+      <a href="site/BCSS/BCSS_HowTo.pdf">BCSS guide <span>PDF</span></a>
+      <a href="site/PanNuke/PanNuke_HowTo.pdf">PanNuke guide <span>PDF</span></a>
+      <a href="site/Architecture/Architecture_Reference.pdf">Architecture <span>PDF</span></a>
+      <a href="site/Architecture/Operations_Runbook.pdf">Runbook <span>PDF</span></a>
+      <a href="https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/models/bcss_fullres_unet/README.md">Trained BCSS U-Net <span>Git LFS · 141 MiB</span></a>
+      <a href="https://github.com/urvib3/csci-401-capstone-histopathology/archive/refs/heads/main.zip">Source code <span>ZIP</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Privacy and limitations -->
+<section id="limits">
+  <div class="wrap">
+    <div class="head rise">
+      <p class="eyebrow">Privacy and limitations</p>
+      <h2>A research prototype, not a diagnostic tool</h2>
+    </div>
+    <div class="two rise">
+      <div class="panel">
+        <p class="tag">Privacy</p>
+        <h3>Public, de-identified data only</h3>
+        <ul class="caption list">
+          <li>BCSS (TCGA, CC0 release) and PanNuke are public research datasets.</li>
+          <li>We collected no patient data. This page has no analytics or cookies, and no upload or live inference: the demo shows saved outputs.</li>
+          <li>Fonts load from Google Fonts, so your browser contacts Google.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <p class="tag">Limitations</p>
+        <h3>Small, partly tested gains</h3>
+        <ul class="caption list">
+          <li>Gains are small: +0.0075 mIoU on BCSS val, +0.0141 over voting on PanNuke Breast.</li>
+          <li>On PanNuke Colon and Adrenal gland the 95% intervals include zero.</li>
+          <li>The best full-resolution BCSS methods were only run on the 185-tile dev set.</li>
+          <li>BCSS is breast tissue only; the rules may not transfer to other organs.</li>
+          <li>PanNuke patient independence is unverified, so its results are exploratory.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team -->
+<section id="team">
+  <div class="wrap">
+    <div class="head rise">
+      <p class="eyebrow">Team</p>
+      <h2>Team 20</h2>
+      <p class="lede">Two workstreams, one method: PanNuke nuclei and BCSS tissue regions.</p>
+    </div>
+    <div class="team rise">
+      <div class="member"><div class="ini">A</div><h3>Aakanksha</h3><p class="caption">PanNuke baselines, cost tuning and validation audits</p></div>
+      <div class="member"><div class="ini">A</div><h3>Abhishek</h3><p class="caption">PanNuke presence sweep and error analysis</p></div>
+      <div class="member"><div class="ini">K</div><h3>Kashvi</h3><p class="caption">PanNuke patch-wide WCSP and per-organ experiments</p></div>
+      <div class="member"><div class="ini">R</div><h3>Rishi</h3><p class="caption">Results analysis and research impact</p></div>
+      <div class="member"><div class="ini">R</div><h3>Ryan</h3><p class="caption">BCSS full-resolution U-Net and region moves</p></div>
+      <div class="member"><div class="ini">U</div><h3>Urvi</h3><p class="caption">BCSS WCSP, presence rules and error analysis</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>CSCI 401 Capstone, University of Southern California, 2026.</span>
+    <span>Data: <a href="https://github.com/PathologyDataScience/BCSS">BCSS</a> (Amgad et al., <i>Bioinformatics</i> 2019) and PanNuke.</span>
+  </div>
+</footer>
+
+<script>
+  // Fade sections in as they scroll into view; off when the user prefers reduced motion.
+  (function () {
+    var els = document.querySelectorAll('.rise');
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var svg = document.querySelector('.diagram');
+      if (svg && svg.pauseAnimations) svg.pauseAnimations();
+      els.forEach(function (e) { e.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    els.forEach(function (e) { io.observe(e); });
+  })();
+
+  // Side rail: highlight the section under the reading line and fill the line up to it.
+  (function () {
+    var rail = document.querySelector('.rail');
+    if (!rail) return;
+    var links = Array.prototype.slice.call(rail.querySelectorAll('a'));
+    var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var line = window.innerHeight * 0.35, cur = 0;
+      targets.forEach(function (t, i) { if (t && t.getBoundingClientRect().top <= line) cur = i; });
+      links.forEach(function (a, i) {
+        a.classList.toggle('on', i === cur);
+        a.classList.toggle('passed', i < cur);
+        if (i === cur) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+      });
+      var first = links[0].offsetTop;
+      rail.style.setProperty('--progress', (links[cur].offsetTop - first) + 'px');
+    }
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  })();
+
+  // Copy buttons on the Quick start commands.
+  (function () {
+    if (!navigator.clipboard) return;
+    document.querySelectorAll('.qs pre').forEach(function (pre) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'copy';
+      b.textContent = 'Copy';
+      b.addEventListener('click', function () {
+        navigator.clipboard.writeText(pre.querySelector('code').textContent).then(function () {
+          b.textContent = 'Copied';
+          setTimeout(function () { b.textContent = 'Copy'; }, 1400);
+        });
+      });
+      pre.appendChild(b);
+    });
+  })();
+</script>
+<script src="assets/project/demo.js"></script>
+</body>
+</html>
