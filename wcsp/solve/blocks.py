@@ -24,6 +24,7 @@ import numpy as np
 from .base import SolveResult
 from .condition import condition
 from .energy import energy
+from .instrumentation import solver_scope
 
 # Largest offset coordinate of any neighbor (type 5 is (2, 2)).
 REACH = 2
@@ -86,6 +87,10 @@ def _solve_region(inner, sub, init):
     return inner.solve(sub, init)
 
 
+def _bounds(window):
+    return [[int(s.start), int(s.stop)] for s in window]
+
+
 class BlockCoordinateDescent:
     """
     inner:
@@ -120,6 +125,7 @@ class BlockCoordinateDescent:
         active = problem.active_mask
         current = energy(problem, labels)
         trace = [{"round": 0, "phase": None, "energy": current, "seconds": 0.0}]
+        details, rounds, stop = [], 0, "round_limit"   # one details row per inner solve
         pool = None
         if self.workers > 1:
             from concurrent.futures import ProcessPoolExecutor
@@ -131,7 +137,7 @@ class BlockCoordinateDescent:
 
         try:
             for round_ in range(1, self.max_rounds + 1):
-                round_start = current
+                rounds, round_start = round_, current
                 for phase, regions in enumerate(layout.phases):
                     if out_of_time():
                         break
@@ -148,9 +154,13 @@ class BlockCoordinateDescent:
                                 continue
                             sub, window = condition(problem, labels, region)
                             before = labels[window].copy()
-                            result = self.inner.solve(sub, before)
-                            if result.energy < energy(sub, before) - self.tol:
+                            with solver_scope(round=round_, phase=phase, window=_bounds(window)):
+                                result = self.inner.solve(sub, before)
+                            accepted = bool(result.energy < energy(sub, before) - self.tol)
+                            if accepted:
                                 labels[window] = np.where(sub.active, result.labels, labels[window])
+                            details.append({"round": round_, "phase": phase, "window": _bounds(window),
+                                            "accepted": accepted, "stats": result.stats})
                         current = energy(problem, labels)
                         trace.append({"round": round_, "phase": phase, "energy": current,
                                       "seconds": time.perf_counter() - start})
@@ -168,23 +178,37 @@ class BlockCoordinateDescent:
                             if energy(sub, before) > bound + self.tol:
                                 jobs.append((sub, window, before))
                     if pool is None:
-                        results = [self.inner.solve(sub, before) for sub, _, before in jobs]
+                        results = []
+                        for sub, window, before in jobs:
+                            with solver_scope(round=round_, phase=phase, window=_bounds(window)):
+                                results.append(self.inner.solve(sub, before))
                     else:
+                        # Worker processes return their stats; they cannot stream live events.
                         futures = [pool.submit(_solve_region, self.inner, sub, before)
                                    for sub, _, before in jobs]
                         results = [f.result() for f in futures]
                     for (sub, window, before_labels), result in zip(jobs, results):
-                        if result.energy < energy(sub, before_labels) - self.tol:
+                        accepted = bool(result.energy < energy(sub, before_labels) - self.tol)
+                        if accepted:
                             labels[window] = np.where(sub.active, result.labels, labels[window])
+                        details.append({"round": round_, "phase": phase, "window": _bounds(window),
+                                        "accepted": accepted, "stats": result.stats})
                     current = energy(problem, labels)
                     trace.append({
                         "round": round_, "phase": phase, "energy": current,
                         "seconds": time.perf_counter() - start,
                     })
-                if current >= round_start - self.tol or out_of_time():
+                if current >= round_start - self.tol:
+                    stop = "energy_plateau"
+                    break
+                if out_of_time():
+                    stop = "time_limit"
                     break
         finally:
             if pool is not None:
                 pool.shutdown()
 
-        return SolveResult(labels, current, time.perf_counter() - start, trace=trace)
+        # converged = energy plateau under the inner solver; not a global optimum.
+        stats = {"solver": "blocks", "rounds": rounds, "max_rounds": self.max_rounds,
+                 "stop_reason": stop, "converged": stop == "energy_plateau", "blocks": details}
+        return SolveResult(labels, current, time.perf_counter() - start, trace=trace, stats=stats)

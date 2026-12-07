@@ -11,6 +11,7 @@ import numpy as np
 
 from .base import SolveResult
 from .energy import energy, local_costs
+from .instrumentation import emit
 
 STRIDE = 3
 
@@ -46,6 +47,7 @@ class ICMSolver:
             colors = colors + STRIDE**2 * extra.reshape(problem.shape)
         batches = [active & (colors == c) for c in np.unique(colors[active])]
 
+        updates, stop = [], "sweep_limit"
         for _ in range(self.max_sweeps):
             changed = 0
             for batch in batches:
@@ -56,8 +58,17 @@ class ICMSolver:
                 labels[better] = best[better]
                 changed += int(better.sum())
             trace.append(energy(problem, labels))
-            timed_out = self.time_limit and time.perf_counter() - start > self.time_limit
-            if not changed or timed_out:
+            updates.append(changed)
+            emit("icm_sweep", sweep=len(updates), changed_pixels=changed, energy=trace[-1])
+            if not changed:
+                stop = "no_changes"
+                break
+            if self.time_limit and time.perf_counter() - start > self.time_limit:
+                stop = "time_limit"
                 break
 
-        return SolveResult(labels, trace[-1], time.perf_counter() - start, trace=trace)
+        # converged = no single-pixel move lowers the energy; not a global optimum.
+        stats = {"solver": "icm", "sweeps": len(updates), "max_sweeps": self.max_sweeps,
+                 "pixel_updates_per_sweep": updates, "energies": trace,
+                 "stop_reason": stop, "converged": stop == "no_changes"}
+        return SolveResult(labels, trace[-1], time.perf_counter() - start, trace=trace, stats=stats)

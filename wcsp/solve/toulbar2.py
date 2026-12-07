@@ -13,6 +13,7 @@ import numpy as np
 
 from .base import SolveResult
 from .energy import energy, partial_energy
+from .instrumentation import emit
 from ..model.neighborhood import pair_slices
 
 
@@ -60,7 +61,7 @@ class Toulbar2Solver:
     """
     time_limit:
         Seconds per call (toulbar2 is anytime: it returns its best solution
-        when the limit hits).
+        when the limit hits). None searches without a time limit.
     resolution:
         Decimal digits kept when toulbar2 turns float costs into integers.
     options:
@@ -108,7 +109,13 @@ class Toulbar2Solver:
         labels = np.array(init, dtype=np.int64)
         cfn, flat = self.build(problem, labels)
         build_seconds = time.perf_counter() - start
-        result = cfn.Solve(showSolutions=0, timeLimit=int(np.ceil(self.time_limit)))
+        limit = 0 if self.time_limit is None else int(np.ceil(self.time_limit))   # toulbar2: 0 = no limit
+        emit("toulbar_search_start", variables=len(flat), search_limit_seconds=limit)
+        result = cfn.Solve(showSolutions=0, timeLimit=limit)
+        # Counters are None, not zero, when this pytoulbar2 build does not report them.
+        nodes, backtracks = (getattr(cfn, name)() if hasattr(cfn, name) else None
+                             for name in ("GetNbNodes", "GetNbBacktracks"))
+        emit("toulbar_search_end", search_nodes=nodes, backtracks=backtracks, found=bool(result))
         lower_bound = None
         if result:
             solution = np.asarray(result[0], dtype=np.int64)
@@ -124,4 +131,6 @@ class Toulbar2Solver:
             labels, energy(problem, labels), time.perf_counter() - start,
             lower_bound=lower_bound,
             trace=[{"build_seconds": build_seconds, "found": bool(result)}],
+            stats={"solver": "toulbar2", "search_limit_seconds": limit, "search_nodes": nodes,
+                   "backtracks": backtracks, "found": bool(result)},
         )

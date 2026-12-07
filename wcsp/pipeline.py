@@ -7,6 +7,7 @@
 
 import json
 import time
+import uuid
 from pathlib import Path
 
 import numpy as np
@@ -23,6 +24,7 @@ from .model.problem import build_problem
 from .solve.argmax import ArgmaxSolver
 from .solve.energy import energy
 from .solve.factory import get_solver
+from .solve.instrumentation import capture_events, iteration_totals
 
 
 def dataset_for(cfg, split=None):
@@ -156,6 +158,14 @@ def solve(cfg, split, shard=(0, 1), run_dir=None, limit=0, save_labels=True):
         return out_path
 
     positions = [i for i in select(len(data), shard, limit) if data.ids[i] in store]
+    # Solver events, one JSON line each. Appended, so a rerun after a crash adds a new attempt_id.
+    events = out_path.with_suffix(".iterations.jsonl").open("a", buffering=1)
+    attempt = uuid.uuid4().hex
+
+    def record(event, sample_id):
+        events.write(json.dumps({**event, "id": sample_id, "attempt_id": attempt,
+                                 "timestamp": time.time()}, default=float) + "\n")
+
     rows, arrays = [], {"ids": [], "argmax": [], "wcsp": []}
     scores = {"argmax": [], "wcsp": [], "truth_rules": []}
     for n, i in enumerate(positions):
@@ -167,7 +177,13 @@ def solve(cfg, split, shard=(0, 1), run_dir=None, limit=0, save_labels=True):
         init = ArgmaxSolver().solve(problem, np.zeros(problem.shape, dtype=np.int64))
         if hasattr(solver, "prepare"):   # solvers that need the tile itself (image, id)
             solver.prepare(sample, prediction)
-        result = solver.solve(problem, init.labels)
+        with capture_events(lambda event: record(event, sample.id)):
+            result = solver.solve(problem, init.labels)
+        stats = getattr(result, "stats", {})
+        # Solvers that report no stats get no count columns, rather than zeros.
+        totals = {**iteration_totals(stats), "stop_reason": stats.get("stop_reason"),
+                  "converged": stats.get("converged"), "instrumentation_version": 1} if stats else {}
+        record({"event": "sample_end", **totals, "stats": stats}, sample.id)
         scores["argmax"].append(_score(sample, prediction, init.labels))
         scores["wcsp"].append(_score(sample, prediction, result.labels))
         scores["truth_rules"].append(pair_counts(sample.grid_target))
@@ -180,6 +196,7 @@ def solve(cfg, split, shard=(0, 1), run_dir=None, limit=0, save_labels=True):
             "seconds": result.seconds,
             "rounds": max((t.get("round") or 0) if isinstance(t, dict) else 0 for t in result.trace) if result.trace else 0,
             **getattr(result, "info", {}),
+            **totals,
         })
         if result.trace and isinstance(result.trace[0], dict):   # per-step trace, e.g. per hierarchy level
             with (run_dir / f"trace_{index:04d}_of_{count:04d}.jsonl").open("a") as stream:
@@ -190,6 +207,7 @@ def solve(cfg, split, shard=(0, 1), run_dir=None, limit=0, save_labels=True):
         print(f"  {n + 1}/{len(positions)} {sample.id}: E {init.energy:.1f} -> {result.energy:.1f}, "
               f"changed {rows[-1]['changed']:.1%}, {result.seconds:.1f}s", flush=True)
 
+    events.close()
     payload = {"ids": np.array(arrays["ids"])}
     if save_labels:
         payload["argmax"] = np.stack(arrays["argmax"]) if arrays["argmax"] else np.empty(0)
