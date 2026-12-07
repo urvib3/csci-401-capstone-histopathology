@@ -1,0 +1,836 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BCSS Developer How-To Guide</title><style>body{font:16px/1.6 Arial,sans-serif;color:#24313a;background:#fff;margin:0}main{max-width:1050px;margin:auto;padding:32px 28px 64px}h1{font-size:32px;line-height:1.25}h2{font-size:25px;margin-top:44px}h3{font-size:20px;margin-top:30px}a{color:#195375}pre{background:#f4f6f8;padding:16px;overflow:auto;line-height:1.45;font-size:13px}code{font-family:Consolas,Menlo,monospace;overflow-wrap:anywhere}.table-scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;margin:18px 0}th,td{border-bottom:1px solid #ccd4da;text-align:left;vertical-align:top;padding:10px 12px}th{background:#f4f6f8}img{max-width:100%;height:auto}@media(max-width:650px){main{padding:18px}h1{font-size:26px}}@media print{body{font-size:11pt}main{padding:0;max-width:none}pre{white-space:pre-wrap;font-size:9pt}table{font-size:9pt}h2,h3{break-after:avoid}img,tr,pre{break-inside:avoid}}@page{margin:16mm 14mm}</style></head><body><main><h1 id="bcss-developer-how-to-guide">BCSS: Developer How-To Guide</h1>
+<p><strong>Scope:</strong> a U-Net labels breast-tissue regions pixel by pixel; a weighted constraint satisfaction problem (WCSP) then corrects those labels. This guide covers setup, data, commands, outputs, methods, results, limits, troubleshooting and how to extend the BCSS pipeline.</p>
+<p><a href="BCSS_HowTo.pdf">PDF guide</a> · <a href="index.html">HTML content</a> · <a href="smoke_report.json">Smoke-check record</a> · <a href="verification.json">Verification record</a> · <a href="HANDOFF.md">Teammate handoff notes</a></p>
+<h2 id="1-what-this-pipeline-does">1. What this pipeline does</h2>
+<p>The input is a 512 x 512 pixel tile of an H&amp;E-stained breast-cancer slide from the BCSS dataset. The U-Net gives every pixel five class probabilities. The WCSP makes every pixel a variable with five possible labels and searches for a labeling with low total cost. The goal is <strong>higher mean intersection-over-union (mIoU) than the U-Net's own most-likely label (argmax) on the same tiles</strong>.</p>
+<p><img src="assets/pipeline.png" alt="BCSS pipeline: tile, U-Net probabilities, WCSP labels, ground truth" /></p>
+<p>The figure shows the earlier protocol, which scores the central 256 x 256 pixels. The later full-resolution protocol scores all 512 x 512 pixels.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>What it does</th>
+<th>Code</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data</td>
+<td>Loads 512 px tiles and masks; splits them into fit, dev and val</td>
+<td><code>benchmarks/bcss/loader/</code>, <code>wcsp/data/bcss.py</code></td>
+</tr>
+<tr>
+<td>Classifier</td>
+<td>U-Net probabilities, cached once per split</td>
+<td><code>wcsp/classifiers/</code>, <code>python -m wcsp predict</code></td>
+</tr>
+<tr>
+<td>Problem</td>
+<td>Unary costs from probabilities, pairwise costs from a class-pair table</td>
+<td><code>wcsp/model/</code></td>
+</tr>
+<tr>
+<td>Solver</td>
+<td>Lowers the total cost, starting from the U-Net labels</td>
+<td><code>wcsp/solve/</code>, <code>python -m wcsp solve</code></td>
+</tr>
+<tr>
+<td>Scoring</td>
+<td>Pooled mIoU, per-class scores, paired bootstrap over tissue regions</td>
+<td><code>wcsp/evaluate/</code>, <code>python -m wcsp summarize</code></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="labels">Labels</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>WCSP ID</th>
+<th>WCSP name</th>
+<th>BCSS class</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>neoplastic</td>
+<td>Tumor</td>
+<td></td>
+</tr>
+<tr>
+<td>1</td>
+<td>inflammatory</td>
+<td>Inflammatory</td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>connective</td>
+<td>Stroma</td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>dead</td>
+<td>Necrosis</td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>healthy</td>
+<td>Other</td>
+<td>Fat, vessels, normal ducts and more. It is <strong>not</strong> healthy epithelium; the name comes from the shared cost table.</td>
+</tr>
+<tr>
+<td>255</td>
+<td>ignored</td>
+<td>BCSS codes 0 (outside region) and 7 (exclude)</td>
+<td>Never scored</td>
+</tr>
+</tbody>
+</table></div>
+<p>BCSS classes are remapped to WCSP order on load (<code>wcsp/labels.py</code>). Result files use the WCSP names, so <code>IoU_healthy</code> means BCSS &quot;other&quot;.</p>
+<h3 id="splits">Splits</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Split</th>
+<th>Contents</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fit</td>
+<td>Training-hospital tiles outside the dev regions</td>
+<td>Cost tables, priors, U-Net training</td>
+</tr>
+<tr>
+<td>dev</td>
+<td>Every eighth training region, sorted by name</td>
+<td>Choosing settings</td>
+</tr>
+<tr>
+<td>val</td>
+<td>Hospitals OL, LL, E2, EW, GM and S3, held out</td>
+<td>Final scores only</td>
+</tr>
+</tbody>
+</table></div>
+<p>A region (ROI) is one annotated area of a slide; BCSS has 151. Tiles from one region never cross splits.</p>
+<h2 id="2-quick-start-three-checks-no-dataset-needed">2. Quick start: three checks, no dataset needed</h2>
+<p>These need only the repository and its Git LFS files (about 690 MB: 185 cached probability tiles and one model checkpoint).</p>
+<pre><code class="language-sh">git lfs install
+git clone https://github.com/urvib3/csci-401-capstone-histopathology.git
+cd csci-401-capstone-histopathology
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r experiments/bcss_wcsp/requirements-training.txt
+</code></pre>
+<p>With <code>uv</code>, the equivalent is:</p>
+<pre><code class="language-sh">uv venv --python 3.12 .venv
+uv pip install --python .venv/bin/python -r experiments/bcss_wcsp/requirements-training.txt
+</code></pre>
+<p>The install pins <code>torch==2.5.1</code>, <code>torchvision==0.20.1</code> and <code>tiatoolbox==2.1.3</code>. It took about 10 minutes on a slow connection. On a Mac, the Python must be an Apple Silicon (arm64) build; see section 9 if <code>pip</code> reports a <code>torch</code> conflict.</p>
+<p><strong>Check 1: recount the published validation scores (under one second).</strong></p>
+<pre><code class="language-sh">.venv/bin/python Project_Docs_D7/QA_Handoff/verify_bcss_saved.py --repo .
+</code></pre>
+<p>Expected: <code>&quot;passed&quot;: true</code>, 3,229 scored tiles, 45 regions, and mIoU 0.670665 (U-Net) up to 0.678947 (connected-region moves). It reads saved per-tile confusion matrices only.</p>
+<p><strong>Check 2: run the four validated methods on one real tile (about 4 minutes).</strong></p>
+<pre><code class="language-sh">.venv/bin/python Project_Docs_D7/BCSS/smoke_check.py
+</code></pre>
+<p>Expected: <code>&quot;passed&quot;: true</code>, <code>&quot;inputs_verified&quot;: 185</code>, <code>&quot;dev_unet_miou&quot;: 0.6524144074620204</code>, and four methods whose <code>energy_after</code> is below <code>energy_before</code>. The script verifies the checkpoint and all 185 input checksums, recounts the U-Net baseline, then solves the top-left 256 px of tile 0 with pixel WCSP, multiscale WCSP, presence and region moves. Every solve must pass the same no-improving-move audit the experiments used. <a href="smoke_report.json">Recorded output</a>.</p>
+<p>One cropped tile says nothing about accuracy. On this crop, three methods change pixel accuracy by less than 0.004 and region moves raise it from 0.549 to 0.579; the pooled results are in section 6.</p>
+<p><strong>Check 3: run the tests (about 90 seconds).</strong></p>
+<pre><code class="language-sh">.venv/bin/python -m pytest tests -q
+</code></pre>
+<p>Expected: <code>121 passed</code>. The tests need no dataset.</p>
+<h2 id="3-data-checkpoint-and-configuration">3. Data, checkpoint and configuration</h2>
+<h3 id="model-checkpoint">Model checkpoint</h3>
+<p><code>models/bcss_fullres_unet/best.pt</code> (147,627,952 bytes) is the trained full-resolution U-Net. Verify it and the shared inputs after cloning:</p>
+<pre><code class="language-sh">(cd models/bcss_fullres_unet &amp;&amp; shasum -a 256 -c SHA256SUMS)
+(cd data/fullres_multiscale_20261115 &amp;&amp; shasum -a 256 -c SHA256SUMS | grep -vc ': OK$')
+</code></pre>
+<p>The first command prints three <code>OK</code> lines. The second prints <code>0</code>, the number of files that failed. On Linux, <code>sha256sum -c</code> works in place of <code>shasum -a 256 -c</code>.</p>
+<p>The pretrained TIAToolbox base weights (<code>fcn_resnet50_unet-bcss.pth</code>, 147 MB) download automatically from Hugging Face to <code>data/tiatoolbox/models/</code> the first time a classifier loads.</p>
+<h3 id="dataset-two-routes">Dataset: two routes</h3>
+<p>The experiments used two different tilings of the same 151 regions. Pick the one that matches the result you want to reproduce, and keep them in separate folders.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Route A: Kaggle release</th>
+<th>Route B: upstream, preparation version 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Used by</td>
+<td>Central-256 experiments (Deliverables 5 to 7 recap table)</td>
+<td>Full-resolution experiments (the checkpoint and section 6 headline results)</td>
+</tr>
+<tr>
+<td>Tiles</td>
+<td>6,000 train / 2,768 val</td>
+<td>7,768 fit / 1,012 dev / 4,028 val at 0.25 microns per pixel</td>
+</tr>
+<tr>
+<td>Size</td>
+<td>8.3 GB download, about 17 GB free while extracting</td>
+<td>151 regions fetched one by one; the one region prepared for this guide took 42 MB, so expect roughly 6 GB</td>
+</tr>
+<tr>
+<td>Login</td>
+<td>None</td>
+<td>None</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-sh"># Route A (not re-run for this guide; the dataset was already on the test machine)
+.venv/bin/python scripts/download_bcss.py --out data/bcss
+
+# Route B (add --limit 1 to try a single region first)
+.venv/bin/python scripts/prepare_bcss_upstream.py --workers 4 --out data_v2/bcss
+</code></pre>
+<p>Route B resumes per region and lists failures in <code>download_errors.json</code>. Start work only when <code>manifest.json</code> exists and says <code>&quot;preparation_version&quot;: 2</code>. Its tiles are <strong>not</strong> byte-identical to Kaggle's, so scores from the two routes must not be compared. For Route B commands, set <code>WCSP_DATA</code> to the folder that contains it (<code>data_v2</code> above).</p>
+<p>One Route B region was prepared for this guide. Its ground truth matched the shared dev input exactly, and the published checkpoint run on a CPU agreed with the cached GPU labels on 99.91% of that tile's pixels.</p>
+<p>BCSS is released CC0. Cite Amgad et al., <em>Bioinformatics</em> 2019, doi:10.1093/bioinformatics/btz083. The images come from public TCGA slides and contain no patient identifiers. This is research code, not a diagnostic tool.</p>
+<h3 id="environment-variables">Environment variables</h3>
+<p>There is no <code>.env</code> file, API key, database or secret anywhere in this pipeline. These shell variables only set locations and job sizes.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Meaning</th>
+<th>Default if unset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>WCSP_DATA</code></td>
+<td>Folder that contains <code>bcss/</code></td>
+<td><strong>None. Set it.</strong></td>
+</tr>
+<tr>
+<td><code>WCSP_OUT</code></td>
+<td>Where probability caches and runs are written</td>
+<td><strong>None. Set it.</strong></td>
+</tr>
+<tr>
+<td><code>BCSS_ROOT</code></td>
+<td>Dataset folder for the loader, training and inspection scripts</td>
+<td><code>data/bcss</code></td>
+</tr>
+<tr>
+<td><code>TIATOOLBOX_HOME</code></td>
+<td>Where pretrained base weights are cached</td>
+<td><code>data/tiatoolbox</code></td>
+</tr>
+<tr>
+<td><code>WCSP_FULLRES_CACHE</code>, <code>WCSP_FULLRES_OUT</code></td>
+<td>Cache and output roots for <code>bcss_multiscale_full512.yaml</code>; set by its runner</td>
+<td>Set by <code>fullres_sweep.py</code></td>
+</tr>
+<tr>
+<td><code>WCSP_ENV</code></td>
+<td>Virtual environment the SLURM scripts activate</td>
+<td><code>.venv</code>, or <code>/scratch1/$USER/envs/wcsp</code> in older scripts</td>
+</tr>
+<tr>
+<td><code>HF_HOME</code></td>
+<td>Hugging Face cache, set by SLURM scripts</td>
+<td><code>data/huggingface</code></td>
+</tr>
+<tr>
+<td><code>OMP_NUM_THREADS</code>, <code>MKL_NUM_THREADS</code>, <code>OPENBLAS_NUM_THREADS</code></td>
+<td>Set to 1 when many solver processes share a node</td>
+<td>Library default</td>
+</tr>
+<tr>
+<td><code>DRY_RUN=1</code></td>
+<td>Makes the <code>submit_*.sh</code> helpers print jobs instead of submitting</td>
+<td>Off</td>
+</tr>
+<tr>
+<td><code>EPOCHS</code>, <code>BATCH</code>, <code>DEV_LIMIT</code>, <code>PREDICT_SHARDS</code>, <code>TRAIN_JOB</code>, <code>BCSS_WEIGHTS</code>, <code>TRAIN_OUT_ROOT</code></td>
+<td>Overrides read by <code>slurm/submit_tonight.sh</code> and <code>slurm/train.sbatch</code></td>
+<td>10, 4, 200, script values</td>
+</tr>
+<tr>
+<td><code>SLURM_ARRAY_TASK_ID</code></td>
+<td>Set by SLURM; selects the shard when <code>--shard</code> is omitted</td>
+<td>Shard 0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="experiment-files">Experiment files</h3>
+<p>Each run is described by one YAML file in <code>experiments/bcss_wcsp/configs/</code>. Any value can be overridden on the command line with <code>--set section.key=value</code>.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>dataset.root</code>, <code>dataset.split</code>, <code>dataset.full_tile</code></td>
+<td>Data folder; <code>fit</code>, <code>dev</code> or <code>val</code>; <code>true</code> scores all 512 px instead of the central 256</td>
+</tr>
+<tr>
+<td><code>classifier.name</code></td>
+<td><code>tia_unet</code> (pretrained), <code>tia_unet_native</code> (shift-and-stitch), <code>tia_unet_trained</code>, <code>tia_unet_fullres</code> (needs <code>checkpoint</code>)</td>
+</tr>
+<tr>
+<td><code>classifier.checkpoint</code>, <code>classifier.weights</code>, <code>classifier.cache_tag</code></td>
+<td>Trained weights; local copy of the base weights; cache folder name</td>
+</tr>
+<tr>
+<td><code>problem.lam</code>, <code>problem.alpha</code>, <code>problem.eta</code></td>
+<td>Pairwise strength; U-Net fidelity; distance exponent</td>
+</tr>
+<tr>
+<td><code>problem.table</code></td>
+<td><code>handwritten</code>, <code>potts</code>, or a CSV such as <code>configs/tables/bcss_elicited.csv</code> (fitted from data)</td>
+</tr>
+<tr>
+<td><code>problem.types</code>, <code>problem.normalize</code>, <code>problem.temperature</code></td>
+<td>Neighbor types used; keep total pair weight fixed; soften probabilities</td>
+</tr>
+<tr>
+<td><code>solver.name</code></td>
+<td><code>argmax</code>, <code>icm</code>, <code>toulbar2</code>, <code>blocks</code>, <code>chain</code>, <code>hierarchy</code>, <code>presence</code>, <code>clusters</code>, <code>min_region</code> (see <code>wcsp/solve/factory.py</code>)</td>
+</tr>
+<tr>
+<td><code>paths.cache</code>, <code>paths.runs</code></td>
+<td>Output locations, normally <code>$WCSP_OUT/cache</code> and <code>$WCSP_OUT/runs</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-run-the-pipeline">4. Run the pipeline</h2>
+<p>All commands run from the repository root. Every command below was run for this guide on Route A data, on a laptop CPU.</p>
+<pre><code class="language-sh">export WCSP_DATA=&quot;$PWD/data&quot; WCSP_OUT=&quot;$PWD/data/outputs&quot;
+CONFIG=experiments/bcss_wcsp/configs/bcss_presence.yaml
+
+# 1. Cache U-Net probabilities for 4 dev tiles (about 2 s per tile after the weights download).
+.venv/bin/python -m wcsp predict --config $CONFIG --split dev --limit 4
+
+# 2. Build and solve the WCSP for those tiles (6 to 75 s per tile).
+.venv/bin/python -m wcsp solve --config $CONFIG --split dev --limit 4 --run my_run
+
+# 3. Merge results and print scores.
+.venv/bin/python -m wcsp summarize --config $CONFIG --split dev --run my_run
+
+# 4. Draw one tile. Take an id from the first column of per_sample.csv.
+.venv/bin/python -m wcsp show --config $CONFIG --split dev --run my_run \
+  --id TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_0_0_size512
+</code></pre>
+<p>Remove <code>--limit 4</code> to use the whole split. <code>--limit N</code> picks N tiles spread evenly over the split, so the same N always gives the same tiles. The solve step prints one line per tile:</p>
+<pre><code class="language-text">1/4 TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_0_0_size512: E 8937.6 -&gt; 7439.4, changed 0.5%, 23.1s
+</code></pre>
+<p><code>E</code> is the total cost before and after; it must not rise. <code>summarize</code> prints a row for <code>argmax</code> (the U-Net), a row for <code>wcsp</code>, and how often each breaks the biological rules. Step 4 writes this figure:</p>
+<p><img src="assets/show_output.png" alt="Output of the show command: image, ground truth, U-Net, WCSP and changed pixels" /></p>
+<h3 id="use-the-trained-full-resolution-model">Use the trained full-resolution model</h3>
+<pre><code class="language-sh">.venv/bin/python -m wcsp predict \
+  --config experiments/bcss_wcsp/configs/tonight/full512.yaml --split dev --limit 2 \
+  --set classifier.checkpoint=models/bcss_fullres_unet/best.pt
+.venv/bin/python -m wcsp solve \
+  --config experiments/bcss_wcsp/configs/tonight/full512.yaml --split dev --limit 2 --run full512_try
+</code></pre>
+<p>This took about 6 s per tile to predict and 2 to 4 minutes per tile to solve on a CPU, because the grid is four times larger. The config expects the base weights at <code>data/tiatoolbox/models/</code>; they are there after any pretrained run, or add <code>--set classifier.weights=null</code> to download them. The checkpoint was trained on Route B tiles, so use Route B data for meaningful scores.</p>
+<p>To load the model from Python, see the <a href="https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/models/bcss_fullres_unet/README.md">model notes</a>.</p>
+<h3 id="other-commands">Other commands</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>python -m wcsp compare --config C --split S --run B --against A</code></td>
+<td>Paired bootstrap of run B against run A on shared tiles</td>
+</tr>
+<tr>
+<td><code>python -m wcsp calibrate --config C --split dev</code></td>
+<td>Fit a temperature on cached dev probabilities</td>
+</tr>
+<tr>
+<td><code>python -m wcsp elicit --config C --split fit</code></td>
+<td>Build a class-pair cost table from fit ground truth</td>
+</tr>
+<tr>
+<td><code>python scripts/inspect_bcss.py --variant 512 --coarse --stitch</code></td>
+<td>Dataset statistics and a stitched region</td>
+</tr>
+<tr>
+<td><code>python benchmarks/bcss/scripts/train_experiments.py --architecture fullres --field full --root data_v2/bcss --out OUT</code></td>
+<td>Train the full-resolution U-Net (GPU; 10 epochs in the recorded run)</td>
+</tr>
+<tr>
+<td><code>python experiments/bcss_wcsp/make_figures.py --id TILE_ID</code></td>
+<td>Pipeline and example figures for one tile</td>
+</tr>
+</tbody>
+</table></div>
+<p>On a SLURM cluster, <code>experiments/bcss_wcsp/slurm/wcsp.sbatch</code> wraps any <code>python -m wcsp</code> command and takes one shard per array task: <code>sbatch --array=0-19 experiments/bcss_wcsp/slurm/wcsp.sbatch solve --config C --split dev --shards 20</code>. Edit the <code>#SBATCH --account</code> and <code>--partition</code> lines first; see section 10.</p>
+<h2 id="5-methods-and-cost-formulations">5. Methods and cost formulations</h2>
+<h3 id="pixel-wcsp">Pixel WCSP</h3>
+<pre><code class="language-text">E(x) = alpha * sum_p U_p(x_p)
+     + lam * sum_(p,q) w_pq * b[x_p, x_q]
+
+U_p(k) = -log(probability the U-Net gives class k at pixel p)
+w_pq   = 1 / distance(p, q)^eta, normalized to sum to 1 over a pixel's neighbors
+</code></pre>
+<p>Each pixel has 24 neighbors, out to distance 2.8. The table <code>b</code> charges for unlike neighbors: the handwritten table from the project notes (for example dead next to healthy costs 10), or a table fitted from fit-split ground truth (<code>bcss_elicited.csv</code>). <code>lam = 0</code> returns the U-Net labels unchanged. The experiments settled on <code>lam = 8</code> with the fitted table.</p>
+<p><img src="assets/wcsp_costs_and_blocks.png" alt="The 24-pixel neighborhood and the block scheme" /></p>
+<p><strong>Solving.</strong> Iterated conditional modes (ICM) changes one pixel at a time whenever that lowers the cost. The block scheme fixes a cross through the image, solves the four 100 px corners, then fixes the corners and solves the cross, and repeats. Toulbar2, an exact solver, is supported inside blocks, but at 2 to 20 seconds per block it found worse solutions than ICM on these 10,000 to 25,000 variable blocks. ICM is the default.</p>
+<h3 id="multiscale-wcsp">Multiscale WCSP</h3>
+<p>Blocks of 4, 8 and 16 px become extra variables. Each block has its own unary cost (from the mean probability inside it) and neighbor costs. <code>mu</code> charges a child, per pixel of its area, for disagreeing with its parent block. <code>mu</code> is a consistency strength, not a decay rate.</p>
+<p><img src="assets/multiscale.png" alt="Multiscale block levels and their links" /></p>
+<h3 id="class-presence">Class presence</h3>
+<p>Smoothing only acts at borders, so it cannot delete a wrong region. Presence first decides which classes a tile may contain. It scores all 31 non-empty class sets and keeps the cheapest:</p>
+<pre><code class="language-text">cost(S) = sum_p min_(k in S) U_p(k)  +  gamma * (-log P(S))
+</code></pre>
+<p>The first term is the U-Net evidence lost by dropping classes. <code>P(S)</code> is how often exactly that set occurs in fit-split ground truth. Classes outside the chosen set get a large unary penalty, then the usual WCSP runs. <code>gamma = 4000</code> was chosen on dev for full 512 px tiles.</p>
+<p><img src="assets/presence.png" alt="Presence: score class sets, drop the unlikely class, then smooth" /></p>
+<h3 id="connected-region-moves">Connected-region moves</h3>
+<p>After the WCSP reaches a point where no single change helps, this method proposes relabeling a whole connected region of the current labels at once. A proposal is accepted only if the exact total cost falls; pixels and blocks are then relaxed again. It makes at most two passes over the 32 largest regions of at least 64 px.</p>
+<h3 id="what-quot-converged-quot-means">What &quot;converged&quot; means</h3>
+<p>The final experiments remove all iteration caps and stop when an audit finds no single pixel or block whose relabeling lowers the cost. That is a <strong>local</strong> minimum. It is not a proof of the best possible labeling, and the region budget is finite.</p>
+<h2 id="6-experiments-and-results">6. Experiments and results</h2>
+<h3 id="how-the-work-progressed">How the work progressed</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>What it established</th>
+<th>Read more</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pixel WCSP on the pretrained U-Net (central 256)</td>
+<td>Smoothing gives a small, consistent gain: val 0.6489 to 0.6507</td>
+<td><a href="https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/deliverables/deliverable_5.md">Deliverable 5</a>, <a href="https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/wcsp/README.md">package notes</a></td>
+</tr>
+<tr>
+<td>Native and trained full-resolution U-Net, training-loss arms, distant pairs, solver comparison</td>
+<td>A trained full-resolution model; ICM beats time-capped Toulbar2</td>
+<td><a href="https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/deliverables/deliverable_6.md">Deliverable 6</a>, <a href="https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/TONIGHT.md">run plan</a></td>
+</tr>
+<tr>
+<td>Multiscale blocks and decay schedules</td>
+<td>Small extra gain; 23 decay schedules added nothing</td>
+<td><a href="https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/multiscale/FULLRES.md">Multiscale notes</a></td>
+</tr>
+<tr>
+<td>Rules fitted from data</td>
+<td>Presence gives almost all of the rule gain; other rules add nothing on top</td>
+<td><a href="https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/rules/README.md">Rules study</a></td>
+</tr>
+<tr>
+<td>40 correction settings on the full-resolution model</td>
+<td>Presence and region moves are the two best</td>
+<td><a href="https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/README.md">Experiment notes</a></td>
+</tr>
+<tr>
+<td>Fixed-choice validation, November 29</td>
+<td>Both gains hold on 3,229 validation tiles</td>
+<td><a href="https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/results/full512_20261129/README.md">Result bundle</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="full-resolution-results">Full-resolution results</h3>
+<p>One frozen U-Net (the published checkpoint), Route B data, all 512 x 512 pixels scored, <code>lam = 8</code>. Dev is 185 tiles from 14 regions. Validation is 4,028 tiles from 45 regions; 3,229 are scored and 799 have no labeled pixels.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Dev mIoU</th>
+<th>Validation mIoU</th>
+<th>Validation gain over U-Net [95% interval]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>U-Net</td>
+<td>0.652414</td>
+<td>0.670665</td>
+<td></td>
+</tr>
+<tr>
+<td>Pixel WCSP</td>
+<td>0.654691</td>
+<td>0.672414</td>
+<td>+0.001749 [0.001348, 0.002121]</td>
+</tr>
+<tr>
+<td>Multiscale WCSP, <code>mu = 1</code></td>
+<td>0.657038</td>
+<td>0.673851</td>
+<td>+0.003186 [0.002411, 0.003917]</td>
+</tr>
+<tr>
+<td>Presence, <code>gamma = 4000</code>, + multiscale</td>
+<td>0.664791</td>
+<td>0.676341</td>
+<td>+0.005676 [0.003341, 0.007729]</td>
+</tr>
+<tr>
+<td><strong>Connected-region moves</strong></td>
+<td><strong>0.667026</strong></td>
+<td><strong>0.678947</strong></td>
+<td><strong>+0.008282 [0.003827, 0.012292]</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Against their matched controls on validation: presence gains +0.002490 [0.000785, 0.004089] over multiscale WCSP, and region moves gain +0.006533 [0.002377, 0.010276] over pixel WCSP. Intervals resample the 45 regions 2,000 times with seed 0. Check 1 in section 2 recounts every validation number in this table.</p>
+<p><img src="assets/results_full512.png" alt="Gains over the U-Net on dev and validation" /></p>
+<p><strong>Read these results with three cautions.</strong> The validation set had already been looked at in an earlier experiment, so this is an exploratory confirmation, not a fresh test. The dev intervals are not adjusted for having tried 40 settings. Gains are under one mIoU point; the larger errors come from the U-Net itself.</p>
+<p>Mean solver time per validation tile on the cluster: pixel WCSP 109 s, multiscale 348 s, presence 328 s, region moves 157 s.</p>
+<h3 id="earlier-central-256-results">Earlier central-256 results</h3>
+<p>Pretrained U-Net, Route A data, central 256 px scored, <code>lam = 8</code>. Dev is 185 tiles. These come from the <a href="https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/deliverables/deliverable_7.md">Deliverable 7 results page</a>; their per-tile outputs are not in the repository, so they cannot be recounted here.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Dev mIoU</th>
+<th>Validation mIoU</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>U-Net</td>
+<td>0.7067</td>
+<td>0.6489</td>
+</tr>
+<tr>
+<td>Pixel WCSP, handwritten table</td>
+<td>0.7097</td>
+<td>0.6507</td>
+</tr>
+<tr>
+<td>Pixel WCSP, fitted table</td>
+<td>0.7090</td>
+<td>0.6506</td>
+</tr>
+<tr>
+<td>Multiscale</td>
+<td>0.7107</td>
+<td>0.6517</td>
+</tr>
+<tr>
+<td>Superpixel clusters</td>
+<td>0.7163</td>
+<td>0.6544</td>
+</tr>
+<tr>
+<td>Presence</td>
+<td>0.7229</td>
+<td>0.6550</td>
+</tr>
+<tr>
+<td>Presence + clusters</td>
+<td>0.7242</td>
+<td>0.6564</td>
+</tr>
+</tbody>
+</table></div>
+<p>Do not compare these with the full-resolution table: the model, the tiles and the scored field all differ.</p>
+<h3 id="before-and-after">Before and after</h3>
+<p><img src="assets/examples_presence.png" alt="Presence on three dev tiles: U-Net, corrected labels and changed pixels" /></p>
+<p>Presence removes a class the U-Net invented. In the first two tiles the false &quot;other&quot; (pink) becomes stroma; in the third, false necrosis is removed.</p>
+<p><img src="assets/examples_region_moves.png" alt="Region moves: a median improvement and a median failure" /></p>
+<p>Region moves relabel whole regions. In the last column, green marks fixed pixels, red marks pixels that were right and are now wrong, and orange marks pixels still wrong. Across validation, region moves fixed 9.2 million pixels and broke 6.3 million. Both examples were picked after looking at dev results, so they illustrate behavior and are not evidence.</p>
+<h3 id="why-some-methods-help-more">Why some methods help more</h3>
+<p>The U-Net's larger errors are whole regions with the wrong class, or a class that should not be in the tile. Pair costs act only along borders, so they tidy edges and leave such regions alone. Presence and region moves change whole regions, which is where the gains come from. An earlier upper-bound test (Deliverable 6, central 256) found that 23% of WCSP errors were a class the tile does not contain, and that removing exactly those would reach 0.7532 dev mIoU. Presence reached 0.7229 on that set, so choosing the class set is still the bottleneck.</p>
+<h2 id="7-reproducing-the-published-experiments">7. Reproducing the published experiments</h2>
+<p><strong>What is in the repository:</strong> code, configs, cost tables, the fitted priors, the checkpoint, the 185 dev probability tiles, both frozen protocols, and compact results with per-tile validation confusion matrices.</p>
+<p><strong>What is not:</strong> the datasets, the validation probability cache (3,229 tiles, roughly 9 GB), and per-tile solver outputs. Those exist only on the original cluster account under <code>data/fullres_multiscale_val_20261115/</code> and <code>data/fullres_followup_val_20261129/</code>. See section 10.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Goal</th>
+<th>Route</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Check the published numbers</td>
+<td>Section 2, check 1</td>
+</tr>
+<tr>
+<td>Run the four final methods on dev tiles</td>
+<td><code>smoke_check.py</code> shows the exact calls; loop over tiles and drop the crop. Budget 2 to 6 minutes per tile per method</td>
+</tr>
+<tr>
+<td>Exact replay of the dev study</td>
+<td>Needs Route B data for image-based settings; presence and connected-region settings need only the shared inputs</td>
+</tr>
+<tr>
+<td>Exact replay of validation</td>
+<td>Needs the original validation cache; its per-tile SHA256 values are in <code>validation_protocol.json</code></td>
+</tr>
+<tr>
+<td>Approximate replay of validation</td>
+<td>Rebuild Route B data, run <code>fullres_validation.py freeze</code>, <code>predict</code> and <code>prepare</code> with the checkpoint into a <strong>new</strong> output folder. Probabilities differ slightly by hardware (a CPU rerun agreed with the cached GPU labels on 99.9% of one tile's pixels), so hashes will not match and scores can shift in late decimals</td>
+</tr>
+</tbody>
+</table></div>
+<p>The published runs pinned the SHA256 of every source file. Of the 59 pinned files, five have since changed on <code>main</code>, and this guide's test fix changed four more. The runners refuse to resume an old output folder when a hash differs. That is intended. To resume old outputs, rebuild the exact sources into an isolated folder:</p>
+<pre><code class="language-sh">.venv/bin/python experiments/bcss_wcsp/multiscale/frozen_runtime.py
+</code></pre>
+<p>It restores the recorded files from commit <code>476d1b9</code> under <code>data/runtime/bcss_20261122/</code> and leaves your checkout alone. It needs the original <code>data/fullres_corrections_20261122/protocol.json</code>. For any new experiment, use a new output folder with the current code.</p>
+<h2 id="8-file-and-output-reference">8. File and output reference</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>wcsp/</code></td>
+<td>The package: labels, problem, solvers, classifiers, evaluation, command line</td>
+</tr>
+<tr>
+<td><code>benchmarks/bcss/loader/</code></td>
+<td>Dataset reader, class tables, metrics</td>
+</tr>
+<tr>
+<td><code>benchmarks/bcss/scripts/</code></td>
+<td>U-Net training and baseline evaluation</td>
+</tr>
+<tr>
+<td><code>scripts/</code></td>
+<td>Dataset download, upstream preparation, inspection</td>
+</tr>
+<tr>
+<td><code>experiments/bcss_wcsp/configs/</code></td>
+<td>Experiment YAML files; <code>tables/</code> holds cost tables and priors; <code>sweeps/</code> holds dev sweeps</td>
+</tr>
+<tr>
+<td><code>experiments/bcss_wcsp/multiscale/</code></td>
+<td>Full-resolution runners and the audited solver used for final results</td>
+</tr>
+<tr>
+<td><code>experiments/bcss_wcsp/rules/</code></td>
+<td>Rule statistics and the presence prior fit</td>
+</tr>
+<tr>
+<td><code>experiments/bcss_wcsp/slurm/</code></td>
+<td>Cluster job scripts and submission helpers</td>
+</tr>
+<tr>
+<td><code>experiments/bcss_wcsp/results/full512_20261129/</code></td>
+<td>Final results: <code>validation.json</code>, <code>corrections_dev.json</code>, both protocols, <code>validation_confusions.npz</code>, <code>scores.csv</code></td>
+</tr>
+<tr>
+<td><code>experiments/bcss_wcsp/results/full512_20261123/</code></td>
+<td>Earlier snapshot: presence prior, appearance model, provenance</td>
+</tr>
+<tr>
+<td><code>models/bcss_fullres_unet/</code></td>
+<td>Checkpoint (Git LFS), training settings and log</td>
+</tr>
+<tr>
+<td><code>data/fullres_multiscale_20261115/</code></td>
+<td>185 dev inputs (Git LFS) and their protocol</td>
+</tr>
+<tr>
+<td><code>tests/</code></td>
+<td>121 tests; no dataset needed</td>
+</tr>
+</tbody>
+</table></div>
+<p>Everything else under <code>data/</code> is ignored by Git.</p>
+<p><strong>Probability cache</strong>, <code>$WCSP_OUT/cache/bcss/&lt;classifier&gt;/&lt;split&gt;/shard_0000_of_0001.npz</code>: <code>ids</code>, and <code>probs</code> as float16 with shape (tiles, 5, H, W) in WCSP class order.</p>
+<p><strong>Shared dev input</strong>, <code>data/fullres_multiscale_20261115/inputs/NNNN.npz</code>: <code>probs</code> float16 (5, 512, 512), <code>target</code> uint8 (512, 512) with 255 ignored, and <code>id</code>.</p>
+<p><strong>Run folder</strong>, <code>$WCSP_OUT/runs/&lt;run&gt;/&lt;split&gt;/</code>:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>config.json</code></td>
+<td>Every effective setting of the run</td>
+</tr>
+<tr>
+<td><code>shard_*.npz</code></td>
+<td><code>ids</code>, <code>argmax</code> and <code>wcsp</code> label maps, per-tile confusion matrices (rows truth, columns prediction) and rule counts</td>
+</tr>
+<tr>
+<td><code>shard_*.csv</code></td>
+<td>One row per tile: energies before and after, changed fraction, seconds, and iteration counts with <code>stop_reason</code></td>
+</tr>
+<tr>
+<td><code>shard_*.iterations.jsonl</code></td>
+<td>One JSON line per solver event (each ICM sweep, each Toulbar2 search) and a <code>sample_end</code> line per tile</td>
+</tr>
+<tr>
+<td><code>trace_*.jsonl</code></td>
+<td>Energy after each solver step, for solvers that record steps</td>
+</tr>
+<tr>
+<td><code>summary.csv</code>, <code>per_sample.csv</code>, <code>bootstrap.json</code></td>
+<td>Written by <code>summarize</code>: pooled scores, merged rows, WCSP against U-Net interval</td>
+</tr>
+<tr>
+<td><code>&lt;tile id&gt;.png</code></td>
+<td>Written by <code>show</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>A step that finds its output file already present skips it. Delete the run folder, or use a new <code>--run</code> name, to redo a run.</p>
+<h2 id="9-troubleshooting">9. Troubleshooting</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Cause and fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Cannot install torch and torch==2.5.1</code></td>
+<td>The Python is an Intel (x86_64) macOS build, for which this <code>torch</code> has no package. Check with <code>python -c &quot;import platform; print(platform.machine())&quot;</code>. Use an arm64 Python, for example <code>uv venv --python 3.12 .venv</code>, or Linux</td>
+</tr>
+<tr>
+<td><code>smoke_check.py</code> says a file is a Git LFS pointer</td>
+<td>Run <code>git lfs install</code> then <code>git lfs pull</code></td>
+</tr>
+<tr>
+<td><code>sha256sum: command not found</code></td>
+<td>macOS: use <code>shasum -a 256 -c SHA256SUMS</code></td>
+</tr>
+<tr>
+<td>A folder literally named <code>$WCSP_OUT</code> appears</td>
+<td><code>WCSP_OUT</code> or <code>WCSP_DATA</code> was not exported. Export both, delete the stray folder</td>
+</tr>
+<tr>
+<td><code>.../BCSS_512/train_512 not found</code></td>
+<td><code>WCSP_DATA</code> must be the folder that <strong>contains</strong> <code>bcss/</code>. If the path starts with a literal <code>$WCSP_DATA</code>, the variable is not exported. Otherwise run a download route from section 3</td>
+</tr>
+<tr>
+<td><code>solve</code> prints no tile lines, then <code>summarize</code> fails with <code>ValueError: Input must be 1- or 2-d</code></td>
+<td>No cached probabilities for those tiles, so the run is empty. Delete the run folder, then run <code>predict</code> with the same <code>--config</code>, <code>--split</code> and <code>--limit</code></td>
+</tr>
+<tr>
+<td><code>... exists; skipping.</code></td>
+<td>That shard was already written. Use a new <code>--run</code> name or delete the folder</td>
+</tr>
+<tr>
+<td>Scores did not change after swapping checkpoints</td>
+<td>Cached probabilities are reused without checking the checkpoint. Use a fresh <code>WCSP_OUT</code> or a new <code>classifier.cache_tag</code></td>
+</tr>
+<tr>
+<td><code>FileNotFoundError</code> for <code>data/outputs/tonight/full512/best.pt</code></td>
+<td>Older configs point at the original path. Add <code>--set classifier.checkpoint=models/bcss_fullres_unet/best.pt</code></td>
+</tr>
+<tr>
+<td><code>Frozen source/input changed ... use a new output root</code></td>
+<td>You are resuming a published run with newer code. See section 7</td>
+</tr>
+<tr>
+<td><code>the cross is ... px wide</code></td>
+<td>The block scheme needs a grid of at least 203 px per side. Use <code>solver.name=icm</code> for small grids</td>
+</tr>
+<tr>
+<td><code>a H x W grid does not split into 16 px blocks</code></td>
+<td>Multiscale needs sides divisible by 16</td>
+</tr>
+<tr>
+<td>Toulbar2 is slow or returns no change</td>
+<td>Expected on large blocks. Use ICM, or set <code>time_limit</code>; <code>time_limit: null</code> removes the limit</td>
+</tr>
+<tr>
+<td>Lower energy but lower mIoU</td>
+<td>Normal. The solver minimizes cost, and cost is only a model of correctness. Compare on dev before trusting a setting</td>
+</tr>
+<tr>
+<td><code>FutureWarning: torch.load ... weights_only=False</code></td>
+<td>Harmless with these pinned versions. Load only checkpoints you trust</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="10-cluster-storage-and-expiry">10. Cluster, storage and expiry</h2>
+<p>The large runs used USC's Discovery cluster through SLURM. Nothing in the pipeline depends on that cluster, but the job scripts name its accounts and paths.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Where it appears</th>
+<th>What a new owner must do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SLURM accounts <code>dilkina_1463</code>, <code>biyik_1165</code>, <code>jessetho_1732</code>; partitions <code>main</code>, <code>gpu</code>, <code>nlp_hiprio</code></td>
+<td><code>#SBATCH</code> lines in <code>experiments/bcss_wcsp/slurm/</code></td>
+<td>Replace with your own account and partition. These allocations belong to USC faculty; student access ends with enrollment or project membership. <strong>No end date is recorded in the repository: confirm it with the stakeholder.</strong></td>
+</tr>
+<tr>
+<td>Paths under <code>/scratch1/$USER</code> and <code>/scratch2/rnene</code></td>
+<td>Older SLURM scripts, <code>settings.json</code>, protocol files</td>
+<td>Informational in result files. Override <code>WCSP_ENV</code>, <code>WCSP_DATA</code> and <code>WCSP_OUT</code> when submitting</td>
+</tr>
+<tr>
+<td>Validation cache and per-tile outputs</td>
+<td>Only on the original cluster account</td>
+<td><strong>Open handoff item:</strong> copy them to stakeholder-owned storage before that account closes. Scratch storage is not a backup</td>
+</tr>
+<tr>
+<td>Git LFS files (about 690 MB)</td>
+<td><code>models/</code>, <code>data/fullres_multiscale_20261115/inputs/</code></td>
+<td>Stored against the GitHub repository owner's LFS quota. If clones fail with a quota message, the owner must raise the quota or mirror the files</td>
+</tr>
+<tr>
+<td>Dataset and base-weight downloads</td>
+<td>Kaggle, the public HistomicsTK server, Hugging Face</td>
+<td>Public and unauthenticated today. They are third-party services; keep your own copy of the prepared data</td>
+</tr>
+</tbody>
+</table></div>
+<p>There is nothing to rotate: the pipeline has no keys or tokens. Backups that matter are the Git repository itself (code, results, LFS files) and a copy of the prepared dataset.</p>
+<h2 id="11-extending-the-pipeline">11. Extending the pipeline</h2>
+<ol>
+<li><strong>Start from the shared dev inputs.</strong> They let you try a new correction with no dataset and no GPU. <code>smoke_check.py</code> is a 100-line template: load a tile, build the problem, call a solver, score it.</li>
+<li><strong>Add a solver.</strong> Implement <code>solve(problem, init)</code> returning a <code>SolveResult</code> (<code>wcsp/solve/base.py</code>) and register a name in <code>wcsp/solve/factory.py</code>. Never return a higher energy than you were given. Fill <code>stats</code> with a <code>solver</code> name and <code>stop_reason</code> so the run CSV records your iteration counts.</li>
+<li><strong>Add a classifier.</strong> Return a <code>Prediction</code> with (5, H, W) probabilities in WCSP order and add a branch in <code>pipeline.classifier_for</code>. Give it its own <code>cache_tag</code>.</li>
+<li><strong>Add a cost table or prior.</strong> Fit it on the <strong>fit</strong> split only (<code>python -m wcsp elicit</code>, <code>rules/fit_presence_prior.py</code>) and commit the file under <code>configs/tables/</code>.</li>
+<li><strong>Keep the protocol.</strong> Fit on fit, choose on dev, write the chosen settings down, then score validation once. Always compare with a matched control that differs in one thing, and report the paired interval from <code>compare</code>.</li>
+<li><strong>Use a new output folder</strong> for every changed setting, checkpoint or code version. Do not write into a published run folder.</li>
+<li><strong>Add a test</strong> in <code>tests/</code> for new behavior: zero strength must reproduce the baseline, and energy must not rise.</li>
+</ol>
+<h3 id="limits-and-next-steps">Limits and next steps</h3>
+<ul>
+<li>The validation cohort was inspected before the final runs. An untouched test set would need new annotated regions or a new split made before any tuning.</li>
+<li>Gains are small next to the U-Net's own errors. The dev upper-bound tests point at class identification and at training the U-Net to keep regions whole.</li>
+<li>Presence strength <code>gamma</code> scales with tile area; it was tuned for 512 px tiles and must be retuned for other sizes.</li>
+<li>Region moves break many correct pixels while fixing more. A better acceptance rule is the obvious next experiment.</li>
+<li><code>healthy</code> in file names means BCSS &quot;other&quot;. Renaming it would touch every result file, so it was left.</li>
+<li>Full-resolution solving is slow on a CPU: 2 to 6 minutes per tile per method. The validation study used up to 512 cluster CPUs.</li>
+<li><code>HierarchySolver</code> in <code>wcsp/solve/</code> reports no iteration counts; the audited version in <code>experiments/bcss_wcsp/multiscale/convergence_solver.py</code> does.</li>
+<li>The validation cache is not yet in durable shared storage (section 10).</li>
+</ul>
+<h2 id="12-verification-handoff-and-sources">12. Verification, handoff and sources</h2>
+<p><strong>Run for this guide on 5 December 2026</strong> (macOS arm64, Python 3.12.13, fresh worktree of <code>main</code> at <code>c285a66</code>): Git LFS download and both checksum files; <code>uv</code> install of the pinned requirements; <code>python -m wcsp --help</code>; all 121 tests; <code>verify_bcss_saved.py</code>; <code>smoke_check.py</code>; <code>predict</code>, <code>solve</code>, <code>summarize</code> and <code>show</code> on four Route A dev tiles with the pretrained model; <code>predict</code>, <code>solve</code> and <code>summarize</code> on two tiles with the published checkpoint; the automatic base-weight download; Route B preparation of one region, with inference on its 35 tiles; and reachability of the Kaggle, BCSS metadata and Hugging Face download addresses. Details are in <a href="verification.json">verification.json</a>.</p>
+<p><strong>Not run:</strong> the 8.3 GB Kaggle download and Route B for the other 150 regions; U-Net training; any GPU or SLURM job; any full dev or validation experiment; the frozen-source recovery helper, which needs cluster files. No experiment was rerun and no published result changed.</p>
+<p><strong>Code change made with this guide:</strong> four tests in <code>tests/wcsp/test_iteration_instrumentation.py</code> failed on <code>main</code> because the solver changes they test had never been committed. The solvers now record iteration counts and stop reasons, and <code>solve</code> writes <code>shard_*.iterations.jsonl</code>. This is bookkeeping only: the same tile solved with the old and new code gave identical labels and energies for pixel, multiscale, presence and Toulbar2 chain solvers. See <a href="HANDOFF.md">HANDOFF.md</a>.</p>
+<p>Sources:</p>
+<ul>
+<li>Final results and protocols: <code>experiments/bcss_wcsp/results/full512_20261129/</code>; snapshot and priors: <code>results/full512_20261123/</code>.</li>
+<li>Method code: <code>wcsp/solve/</code>, <code>experiments/bcss_wcsp/multiscale/correction_methods.py</code> and <code>convergence_solver.py</code>.</li>
+<li>Experiment notes: <code>experiments/bcss_wcsp/README.md</code>, <code>TONIGHT.md</code>, <code>multiscale/FULLRES.md</code>, <code>multiscale/FULLRES_VALIDATION.md</code>, <code>rules/README.md</code>.</li>
+<li>Model: <code>models/bcss_fullres_unet/README.md</code>. Shared inputs: <code>data/fullres_multiscale_20261115/README.md</code>.</li>
+<li><a href="https://github.com/PathologyDataScience/BCSS">BCSS dataset</a>, CC0; <a href="https://www.kaggle.com/datasets/whats2000/breast-cancer-semantic-segmentation-bcss">Kaggle release</a>.</li>
+<li><a href="https://github.com/TissueImageAnalytics/tiatoolbox">TIAToolbox</a> 2.1.3 and its <code>fcn_resnet50_unet-bcss</code> weights.</li>
+</ul>
+</main></body></html>

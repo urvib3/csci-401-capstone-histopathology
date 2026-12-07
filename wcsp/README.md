@@ -133,7 +133,7 @@ python benchmarks/bcss/scripts/train_fullres_unet.py --epochs 5   # writes data/
 support and are not used by the BCSS pipeline.
 
 ```bash
-python -m pytest tests/wcsp          # numpy-only tests, no data needed
+python -m pytest tests/wcsp          # no dataset needed; install experiments/bcss_wcsp/requirements-training.txt first
 sbatch --array=0-19 experiments/bcss_wcsp/slurm/wcsp.sbatch predict --config experiments/bcss_wcsp/configs/bcss_unet.yaml --split dev --shards 20
 sbatch --array=0-19 experiments/bcss_wcsp/slurm/wcsp.sbatch solve   --config experiments/bcss_wcsp/configs/bcss_unet.yaml --split dev --shards 20
 python -m wcsp summarize --config experiments/bcss_wcsp/configs/bcss_unet.yaml --split dev

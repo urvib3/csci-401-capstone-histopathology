@@ -1,0 +1,146 @@
+{
+  "checked_on": "2026-12-05",
+  "source_main_commit": "c285a66",
+  "platform": "macOS arm64, CPython 3.12.13, CPU only",
+  "environment": {
+    "install": "uv pip install -r experiments/bcss_wcsp/requirements-training.txt",
+    "pip_check_clean": true,
+    "git_lfs_files": 186,
+    "model_sha256sums_ok": true,
+    "dev_input_sha256sums_ok": true
+  },
+  "tests": {
+    "command": "python -m pytest tests -q",
+    "passed": 121,
+    "failed": 0,
+    "before_fix": {
+      "passed": 117,
+      "failed": 4
+    }
+  },
+  "saved_results_check": {
+    "command": "python Project_Docs_D7/QA_Handoff/verify_bcss_saved.py --repo .",
+    "passed": true,
+    "methods": 5,
+    "scored_tiles": 3229,
+    "regions": 45,
+    "validation_miou": {
+      "unet": 0.670664828,
+      "temp1_mu0": 0.6724139508,
+      "temp1_mu1": 0.6738510713,
+      "presence4000_mu1": 0.6763412945,
+      "regions_components_mu0": 0.6789470597
+    }
+  },
+  "smoke_check": {
+    "passed": true,
+    "scope": "Shared dev inputs and four method solves on one cropped tile; not model inference or a full experiment",
+    "checkpoint_sha256_ok": true,
+    "inputs_verified": 185,
+    "dev_unet_miou": 0.6524144074620204,
+    "tile": {
+      "index": 0,
+      "id": "TCGA-A1-A0SK-DX1_xmin45749_ymin25055_MPP-0_0_0_size512",
+      "crop": 256,
+      "unet_pixel_accuracy": 0.549224853515625
+    },
+    "methods": {
+      "temp1_mu0": {
+        "energy_before": 32807.073926453886,
+        "energy_after": 28545.03182598717,
+        "changed_pixels": 577,
+        "pixel_accuracy": 0.5469512939453125,
+        "hierarchy_rounds": 2,
+        "seconds": 43.1
+      },
+      "temp1_mu1": {
+        "energy_before": 38482.11145122212,
+        "energy_after": 31260.053685885538,
+        "changed_pixels": 1331,
+        "pixel_accuracy": 0.5471038818359375,
+        "hierarchy_rounds": 5,
+        "seconds": 74.3
+      },
+      "presence4000_mu1": {
+        "energy_before": 33682.37112687522,
+        "energy_after": 24931.392849521355,
+        "changed_pixels": 9499,
+        "pixel_accuracy": 0.5458984375,
+        "hierarchy_rounds": 6,
+        "seconds": 75.2
+      },
+      "regions_components_mu0": {
+        "energy_before": 32807.073926453886,
+        "energy_after": 27725.985051915755,
+        "changed_pixels": 3047,
+        "pixel_accuracy": 0.5787200927734375,
+        "hierarchy_rounds": 4,
+        "seconds": 64.1
+      }
+    },
+    "python": "3.12.13",
+    "numpy": "2.4.3",
+    "not_run": [
+      "dataset download",
+      "U-Net inference",
+      "full 512 px solve",
+      "development or validation sweeps"
+    ]
+  },
+  "pipeline_commands_run": {
+    "route_a_pretrained": "predict, solve, summarize, compare, show on 4 dev tiles with configs/bcss_presence.yaml",
+    "route_a_published_checkpoint": "predict, solve, summarize on 2 dev tiles with configs/tonight/full512.yaml",
+    "base_weights_auto_download": true
+  },
+  "route_b_one_region": {
+    "command": "python scripts/prepare_bcss_upstream.py --limit 1 --workers 1",
+    "tiles": 35,
+    "size_mb": 42,
+    "target_equals_shared_dev_input_0000": true,
+    "cpu_argmax_agreement_with_cached_gpu_probabilities": 0.9991302490234375,
+    "mean_abs_probability_difference": 0.00058
+  },
+  "qa01_equivalence": {
+    "scope": "dev tile 0, full 512 px, origin/main code against changed code; first 16 hex digits of the label SHA256 and the energy",
+    "pixel_blocks": [
+      "25ea7d08bf030b61",
+      26828.712594
+    ],
+    "hierarchy_mu1": [
+      "18a3a6491d261e4f",
+      78623.273863
+    ],
+    "presence": [
+      "e8b9c2fb1d49d41c",
+      25107.146615
+    ],
+    "chain_toulbar2_crop": [
+      "ad7facb2586fc6e9",
+      11.449796
+    ],
+    "identical_before_and_after": true
+  },
+  "download_addresses_reachable": [
+    "Kaggle dataset API",
+    "BCSS roiBounds.csv",
+    "Hugging Face base weights"
+  ],
+  "exports": {
+    "html_local_links_checked": true,
+    "html_image_alt_text_checked": true,
+    "pdf_pages_rendered_and_inspected": 23,
+    "python_files_ast_checked": [
+      "build_exports.py",
+      "smoke_check.py"
+    ]
+  },
+  "not_run": [
+    "8.3 GB Kaggle download (existing local copy used)",
+    "Route B for the other 150 regions",
+    "U-Net training",
+    "GPU or SLURM jobs",
+    "full dev or validation experiments",
+    "frozen_runtime.py (needs cluster files)",
+    "Linux or Windows setup"
+  ]
+}
