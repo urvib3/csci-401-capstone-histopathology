@@ -1,0 +1,18 @@
+{
+  "started_at": "2026-12-06T18:12:04.600976-08:00",
+  "duration_seconds": 53.909,
+  "command": [
+    "${HOME}/Documents/Codex/2026-10-26/inspect-the-existing-pannuke-hover-net/qa_d7_2026-12-05/bcss-env/bin/python",
+    "-m",
+    "pytest",
+    "tests",
+    "-q",
+    "-rs",
+    "-p",
+    "no:cacheprovider",
+    "--junitxml=${HOME}/Documents/Codex/2026-10-26/inspect-the-existing-pannuke-hover-net/qa_d7_2026-12-06/tests.xml"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "01_full_tests.log"
+}

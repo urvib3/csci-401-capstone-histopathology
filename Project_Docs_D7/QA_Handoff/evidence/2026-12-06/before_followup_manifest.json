@@ -1,0 +1,406 @@
+{
+  "created_at": "2026-12-05T16:26:12.618147-08:00",
+  "source_commit": "f71f4fe3cc49173c233ca43e3586dd50b47f9400",
+  "paths_relative_to": "repository root",
+  "qa_pack": [
+    {
+      "path": "Project_Docs_D7/QA_Handoff/CHANGELOG.md",
+      "bytes": 3178,
+      "sha256": "0fc918e04ca94b145bd0efb86154ca63d7e75cf50d032888764f1138889792b4"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/HANDOFF_CHECKLIST.md",
+      "bytes": 7760,
+      "sha256": "2e998e436b89d439f122f0ee00fe81e04bad1d6ce1aa28cd70c6cdefa1b29ad1"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/HANDOFF_REQUESTS.md",
+      "bytes": 3645,
+      "sha256": "3abdc45c622a3dc723da6a574e06e21fac4c83701eaea2c6a3f5ef5d5806256d"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/KNOWN_ISSUES_ROADMAP.md",
+      "bytes": 6687,
+      "sha256": "1a41ba8b4a4e3164dac8866a43069c626b550cc603859c30c4c716aa548dc355"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/QA_REPORT.md",
+      "bytes": 13385,
+      "sha256": "b1d55da67b1820b9eacdbc27da37b2e11ff94ed897c3239d0244131a322e2d4a"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/README.md",
+      "bytes": 5665,
+      "sha256": "52e7864fc12ddda68ce7a602d7568d97b7de45db9425b63d9940d6771c5064f4"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/capture_check.py",
+      "bytes": 2817,
+      "sha256": "6a66a57b7a4c697fc5c387797da28f877d432026bb4bec6ea84daf1b7121dd98"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/environment_probe.py",
+      "bytes": 2305,
+      "sha256": "4f93f19340986fc432c2f39554518b52e6077181c25f3a7592ecf269d91fc3f0"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/00_environment_and_inputs.json",
+      "bytes": 1291,
+      "sha256": "66f1ced3237cc2bec2efe35bd1b30491f8e1d51ed3343f287e89a7a658ca5d9f"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/01_create_venv.json",
+      "bytes": 229,
+      "sha256": "3db443ec31a0efe786a4cd5051f1856a8dacbde53c5a61662aee97d0264dd6b9"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/01_create_venv.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/02_numpy_install.json",
+      "bytes": 251,
+      "sha256": "ddef6372356872ed34ee66913182d21aa44bc3c53c60e2bbcbc80ca2491f2654"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/02_numpy_install.log",
+      "bytes": 802,
+      "sha256": "296b8587494fff8377c87f726daed89a87474a490c24edfd5e37624d61ac6d04"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/03_pannuke_saved.json",
+      "bytes": 248,
+      "sha256": "92c50bd9ec65752de34edcbf7f4662d71569fc7f3de0f6d54cfe3d11b927dc74"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/03_pannuke_saved.log",
+      "bytes": 780,
+      "sha256": "802729815ae4a1cdb5a8d73bb11191f3e8d96316f1b443fc9ec9881f56128d65"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/04_pannuke_full_install.json",
+      "bytes": 414,
+      "sha256": "a7e6e45575200fe2a46217c25f151368a0be3192e782bf33d4b9b73e7937f2b9"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/04_pannuke_full_install.log",
+      "bytes": 61011,
+      "sha256": "1cba934468f82282b2630a3ff37e97cae024880ab299e387dd3b67112783798a"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/05_bcss_saved.json",
+      "bytes": 285,
+      "sha256": "7bf6486f877a394d2a43a41f42881cf7a80b12547236dd0ebd3c8f837e8d242a"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/05_bcss_saved.log",
+      "bytes": 563,
+      "sha256": "a0b4cc3015610a5c12e9c57d329b1e41271059759c37e50fd5f3b8e3988f5c51"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/05b_bcss_saved.json",
+      "bytes": 286,
+      "sha256": "5f267f3f8a5c48f6c11f1d9eaaaed68bb4684ea3f9ced7839f1fc68d292610d7"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/05b_bcss_saved.log",
+      "bytes": 2331,
+      "sha256": "70696c93a45dc8c2e122f7e5c3324abc55c9ff8c7fa40b87210fb3b8b482977d"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/06_links_and_public_access.json",
+      "bytes": 11240,
+      "sha256": "b533e210771b6471bb62cf52870991486d598439b4f556b9ee684f10f664ead3"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/06b_links_and_public_access.json",
+      "bytes": 11389,
+      "sha256": "4b6c3882cbf4e6a42573c70ca11e0f0e6ad219b0e8d1c15c0305979b48221e17"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/07_pannuke_help.json",
+      "bytes": 275,
+      "sha256": "4cde4fcd32d28ca2a8fb4e3b8983d827370da882e1d2cf536ee11b79555291e1"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/07_pannuke_help.log",
+      "bytes": 342,
+      "sha256": "2bc62a197c7997928165b79f244420ad2ca9acaaf5ef8c46a91876a6cbb05900"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/08_existing_tests.json",
+      "bytes": 415,
+      "sha256": "e9328abeba02dc65ba24bf400a6695787a129fc0ba3d108e198104b98de5d858"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/08_existing_tests.log",
+      "bytes": 5908,
+      "sha256": "9926a35e8ea94eb9ef22381f7be2886603518a639a4ed02f124345bfa1afab2a"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/09_pip_check.json",
+      "bytes": 232,
+      "sha256": "0755acc2fdaac022536aa5fe6bbdfda8f3120151543258ac631c42c56875cddd"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/09_pip_check.log",
+      "bytes": 298,
+      "sha256": "5fa5192e717eab9a685becd3a291f9f010237bcc4a590f03e2c828d1dfcf4435"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/10_bcss_help.json",
+      "bytes": 234,
+      "sha256": "807ef3d500258ae6dd748b47421508a66991a68e389505e737852c37d611d029"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/10_bcss_help.log",
+      "bytes": 1091,
+      "sha256": "94b4614dc87b6c0e7df98ffa6676b39d732d7bf091eb45579c1e91d26e36342c"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/11_pannuke_pixel_tests.json",
+      "bytes": 313,
+      "sha256": "fbfd273eb472fac1e452044473e17bc3871be73121f604131d82d10a2e9b124f"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/11_pannuke_pixel_tests.log",
+      "bytes": 2064,
+      "sha256": "a41f494adeaa9215a444b0af459e5117359c3b32486345783fb0dc90d171d70d"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/12_pannuke_hierarchy_tests.json",
+      "bytes": 325,
+      "sha256": "705662f82532a42b6170ff6bf1df7e4b5e2422e27792b8c0e4bdffbfd85697d6"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/12_pannuke_hierarchy_tests.log",
+      "bytes": 460,
+      "sha256": "e3dbd0f90b4a165340733ad6278f02bcedd4327fe9fdca5b6c1126cbbde08534"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/13_pannuke_scaling_tests.json",
+      "bytes": 330,
+      "sha256": "9e2c466fc07715d3b03c4288710bfc4ed217b52161539bcdaa3c9e84fad457cd"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/13_pannuke_scaling_tests.log",
+      "bytes": 232,
+      "sha256": "bd539c24e3d6777e11a4c7567c6a8611d721df6d7e3cd6c9c1f3cd536d89c997"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/14_pannuke_environment.json",
+      "bytes": 370,
+      "sha256": "93beff3b8fe587c7f4b6977f3fb1b17e61eae43c6a5fa6b96d72351694dc1a91"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/14_pannuke_environment.log",
+      "bytes": 912,
+      "sha256": "8b7cfcabf0e0fea9526db4f2bb2c642bc662b42fde99ad39a9f6b5b944acb90a"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/15_pdf_review.json",
+      "bytes": 644,
+      "sha256": "64808ba2590b7e3e65098e7959473aecfc52e4a3e2273eb140763b8fbf373381"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/16_bcss_venv.json",
+      "bytes": 233,
+      "sha256": "11fe6dbdce3ea064fe1841bcd9c8c52ba141b643d1b14fa6500147cf6fc724df"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/16_bcss_venv.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/17_bcss_install.json",
+      "bytes": 310,
+      "sha256": "12bc6a4e30bb24b1411baa366efbb0b5fa883e52573f244898699b6b4f40f22c"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/17_bcss_install.log",
+      "bytes": 70988,
+      "sha256": "371a31cc0b6d3afaaffbe52ae86cce35a2e107e1ab52280b580c33961e7087ae"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/18_bcss_pinned_tests.json",
+      "bytes": 429,
+      "sha256": "544b0e67d0a05811d2b07982853733941a0a4d779c361b7144b4de4fad7ebf77"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/18_bcss_pinned_tests.log",
+      "bytes": 5908,
+      "sha256": "7e3f5518accd5c2be8b68d2f8f4284ab3248127c9f3ebd2fa27962fb70e74044"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/19_bcss_pip_check.json",
+      "bytes": 243,
+      "sha256": "38f1e7616e7f328eaa05fd31b4bf41c605d5f5f9b5815e0dfcd127878e4b43dd"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/19_bcss_pip_check.log",
+      "bytes": 298,
+      "sha256": "5fa5192e717eab9a685becd3a291f9f010237bcc4a590f03e2c828d1dfcf4435"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/20_pannuke_environment_final.json",
+      "bytes": 277,
+      "sha256": "dc4bf5dade35b9d58101fba1da0b16f627906c90a492e4fe0b2db9295c3582e6"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/20_pannuke_environment_final.log",
+      "bytes": 1020,
+      "sha256": "2eee44c82bc37ec734c8904855427d761fbb704763cdd45152275184242f140c"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/21_bcss_environment.json",
+      "bytes": 304,
+      "sha256": "fbc3dfcef3b18808eb8d6211b4e7bc8dfdaed3e4ae1de75f5e9fb86697e2cf68"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/21_bcss_environment.log",
+      "bytes": 592,
+      "sha256": "790a6c2934bb3e42b30769df79e12da280a239323045aeebfaf3813b0fea5c96"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/22_colon_archive_inventory.json",
+      "bytes": 293,
+      "sha256": "7ad8d5a46c2b79376a13f22703dfbd8e8254596343d816e1e7734803335adf05"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/22_colon_archive_inventory.log",
+      "bytes": 4269,
+      "sha256": "274661eb66a58607832370a1f1080b793b88bdd14e16f6ca8f5c86a61046ca97"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/23_bcss_pinned_help.json",
+      "bytes": 247,
+      "sha256": "f26df50c7c32c7459bc220baedbea0efd770651915d2b8977b9ddb4e320d06c3"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/23_bcss_pinned_help.log",
+      "bytes": 1091,
+      "sha256": "94b4614dc87b6c0e7df98ffa6676b39d732d7bf091eb45579c1e91d26e36342c"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/24_colon_publication.json",
+      "bytes": 770,
+      "sha256": "af87e49c4eb1e07227fb43b51fa55ad34a564ce26f2352b42d3913c085d955c8"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/README.md",
+      "bytes": 2229,
+      "sha256": "93bbf26f36e3c051ff44a741f2d82fd7016b73b520f80cbd9b779b2441a52584"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/inspect_colon_archive.py",
+      "bytes": 4447,
+      "sha256": "07a162c13ca464e151c6c5cf196ecc15a1059ae090f8fe224962b1a36f899fb0"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/qa_summary.json",
+      "bytes": 1777,
+      "sha256": "d5e4a6381bf1a15e5d790f1e970f17d2c82e4f4d6db6774e458cf39bf332ca94"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/verify_bcss_saved.py",
+      "bytes": 6787,
+      "sha256": "7421ede4c663b961fb3303facb03fe1d67cf4720be29e9be7c94540d04e02bf3"
+    }
+  ],
+  "reviewed_sources": [
+    {
+      "path": "Project_Docs_D7/tasks.md",
+      "bytes": 4247,
+      "sha256": "3cb4babc2ada4c5df4fe8d8ece36b148ff2a7423636846175708719f6d956072"
+    },
+    {
+      "path": "Project_Docs_D7/PanNuke/README.md",
+      "bytes": 31602,
+      "sha256": "083fdd0949f2e140fc9c3670ea88ea12659a5148fa0695d62f1fdcb2d3d697d0"
+    },
+    {
+      "path": "Project_Docs_D7/PanNuke/HANDOFF.md",
+      "bytes": 4477,
+      "sha256": "67de3759621e293284324122126be7496e7b4ecc985523802569e6ef33e2aba8"
+    },
+    {
+      "path": "Project_Docs_D7/PanNuke/PanNuke_HowTo.pdf",
+      "bytes": 2826395,
+      "sha256": "2055ca7f976dca79c09c1afbe56d643555ec6786b766f85efc2161f27399207c"
+    },
+    {
+      "path": "Project_Docs_D7/PanNuke/index.html",
+      "bytes": 39520,
+      "sha256": "8a12cb50ef600997ccf8266fba39428a16f341c40246fd18a7bb9fadc98fa1dd"
+    },
+    {
+      "path": "Project_Docs_D7/PanNuke/smoke_check.py",
+      "bytes": 5960,
+      "sha256": "58d1574e3d2363ba7939a330813f2fe6b0fa7c5c8ca4842d8cfcae2ebc9a0c20"
+    },
+    {
+      "path": "experiments/bcss_wcsp/requirements-training.txt",
+      "bytes": 97,
+      "sha256": "3a3059115b3b73432eca81b606d01792e8458d1a248fd488bcc258682ce4ad0e"
+    },
+    {
+      "path": "experiments/bcss_wcsp/results/full512_20261129/README.md",
+      "bytes": 6981,
+      "sha256": "37f68146758512cee6afd4cbf5239d8001620f4eb71dc9e54caada49c2165901"
+    },
+    {
+      "path": "experiments/bcss_wcsp/results/full512_20261129/validation.json",
+      "bytes": 8632,
+      "sha256": "d08a4bc2d7c23b928161679a85e5395fce44a7923028405dc3d4a82589de1165"
+    },
+    {
+      "path": "experiments/bcss_wcsp/results/full512_20261129/validation_protocol.json",
+      "bytes": 2958642,
+      "sha256": "0ec5cd1f5653fbcda31e496d65b1338fa7537c967f661c2910252ca99b693b8d"
+    },
+    {
+      "path": "experiments/bcss_wcsp/results/full512_20261129/validation_confusions.npz",
+      "bytes": 275233,
+      "sha256": "0a20a85bc8c3823d7acf40a135d32cf22c81d408abb0fd5c40e1e9a1168377a4"
+    },
+    {
+      "path": "tests/wcsp/test_iteration_instrumentation.py",
+      "bytes": 3974,
+      "sha256": "18956b55ce906a4506a15621a00b9907897148b49370a8046d70d4cc0254de11"
+    },
+    {
+      "path": "models/bcss_fullres_unet/README.md",
+      "bytes": 4368,
+      "sha256": "bf2a19ad669282227a604af2d15642d99bc456c70750686f280a98ae672f71da"
+    },
+    {
+      "path": "models/bcss_fullres_unet/best.pt",
+      "bytes": 147627952,
+      "sha256": "9cceca988b77f0b08b276a7dac0d8ee83e9574e922fe93bfdddb8d6759fd8e17"
+    },
+    {
+      "path": "docs/deliverable7/index.html",
+      "bytes": 26453,
+      "sha256": "1196c1c5ad4a43873fb684e407ba14cc995b6678a453f9819a5d00110f964957"
+    }
+  ],
+  "excluded_from_self_hash": [
+    "Project_Docs_D7/QA_Handoff/manifest.json",
+    "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/25_final_pack_verification.json"
+  ],
+  "navigation_files": [
+    {
+      "path": "README.md",
+      "bytes": 5922,
+      "sha256": "270590f8c2b4658998279582a35020cddea66b0c0ff1b5f1f18aa1de6a403874"
+    },
+    {
+      "path": "Project_Docs_D7/tasks.md",
+      "bytes": 6595,
+      "sha256": "cedb305764b94d64e1d288e785ca99611a0ad032ba417f8591088893418c2b03"
+    }
+  ],
+  "reviewed_sources_note": "Historical hashes at source_commit; navigation_files hashes describe current documentation."
+}

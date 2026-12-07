@@ -1,0 +1,532 @@
+{
+  "checked_at": "2026-12-06T18:17:23.204465-08:00",
+  "scope": "Static explicit Markdown links and HTML href/src paths; branch Architecture files resolved against their snapshot and main for sibling guides. This is not a deployed-site/mobile or all-external-URL test.",
+  "documents": [
+    {
+      "source": "Project_Docs_D7/BCSS/HANDOFF.md",
+      "source_revision": "3c8f7af",
+      "checked_relative_references": [],
+      "external_references_not_http_checked": [],
+      "images_missing_alt": []
+    },
+    {
+      "source": "Project_Docs_D7/BCSS/README.md",
+      "source_revision": "3c8f7af",
+      "checked_relative_references": [
+        {
+          "target": "BCSS_HowTo.pdf",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "index.html",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "smoke_report.json",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "verification.json",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "HANDOFF.md",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/pipeline.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "smoke_report.json",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/show_output.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/wcsp_costs_and_blocks.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/multiscale.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/presence.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/results_full512.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/examples_presence.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/examples_region_moves.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "verification.json",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "HANDOFF.md",
+          "exists": true,
+          "anchor_found": null
+        }
+      ],
+      "external_references_not_http_checked": [
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/models/bcss_fullres_unet/README.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/deliverables/deliverable_5.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/wcsp/README.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/deliverables/deliverable_6.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/TONIGHT.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/multiscale/FULLRES.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/rules/README.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/README.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/results/full512_20261129/README.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/deliverables/deliverable_7.md",
+        "https://github.com/PathologyDataScience/BCSS",
+        "https://www.kaggle.com/datasets/whats2000/breast-cancer-semantic-segmentation-bcss",
+        "https://github.com/TissueImageAnalytics/tiatoolbox"
+      ],
+      "images_missing_alt": []
+    },
+    {
+      "source": "Project_Docs_D7/BCSS/index.html",
+      "source_revision": "3c8f7af",
+      "checked_relative_references": [
+        {
+          "target": "BCSS_HowTo.pdf",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "index.html",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "smoke_report.json",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "verification.json",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "HANDOFF.md",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/pipeline.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "smoke_report.json",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/show_output.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/wcsp_costs_and_blocks.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/multiscale.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/presence.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/results_full512.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/examples_presence.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/examples_region_moves.png",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "verification.json",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "HANDOFF.md",
+          "exists": true,
+          "anchor_found": null
+        }
+      ],
+      "external_references_not_http_checked": [
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/models/bcss_fullres_unet/README.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/deliverables/deliverable_5.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/wcsp/README.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/deliverables/deliverable_6.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/TONIGHT.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/multiscale/FULLRES.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/rules/README.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/README.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/experiments/bcss_wcsp/results/full512_20261129/README.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/deliverables/deliverable_7.md",
+        "https://github.com/PathologyDataScience/BCSS",
+        "https://www.kaggle.com/datasets/whats2000/breast-cancer-semantic-segmentation-bcss",
+        "https://github.com/TissueImageAnalytics/tiatoolbox"
+      ],
+      "images_missing_alt": []
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/HANDOFF.md",
+      "source_revision": "55a4dff",
+      "checked_relative_references": [],
+      "external_references_not_http_checked": [],
+      "images_missing_alt": []
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/README.md",
+      "source_revision": "55a4dff",
+      "checked_relative_references": [
+        {
+          "target": "../PanNuke/README.md",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "RUNBOOK.md",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "Architecture_Reference.pdf",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "index.html",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "RUNBOOK.md",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "RUNBOOK.md#8-access-expiry-and-credential-rotation",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "assets/system_overview.svg",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "#4-the-wcsp-package",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "assets/bcss_dataflow.svg",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "#5-design-choices-and-why",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "assets/pannuke_dataflow.svg",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "../PanNuke/README.md",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/storage_tiers.svg",
+          "exists": true,
+          "anchor_found": null
+        }
+      ],
+      "external_references_not_http_checked": [
+        "https://github.com/urvib3/csci-401-capstone-histopathology/pull/3"
+      ],
+      "images_missing_alt": []
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/RUNBOOK.md",
+      "source_revision": "55a4dff",
+      "checked_relative_references": [
+        {
+          "target": "README.md",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "../PanNuke/README.md",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "Operations_Runbook.pdf",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "runbook.html",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/storage_tiers.svg",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "../QA_Handoff/HANDOFF_CHECKLIST.md",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "../QA_Handoff/KNOWN_ISSUES_ROADMAP.md",
+          "exists": true,
+          "anchor_found": null
+        }
+      ],
+      "external_references_not_http_checked": [],
+      "images_missing_alt": []
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/index.html",
+      "source_revision": "55a4dff",
+      "checked_relative_references": [
+        {
+          "target": "../PanNuke/index.html",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "runbook.html",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "runbook.html",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "#1-what-the-system-is",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#2-repository-map",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#3-data-flow",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#4-the-wcsp-package",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#5-design-choices-and-why",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#6-command-and-script-reference",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#7-data-and-artifact-map",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#8-testing",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#9-extending-the-system",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "runbook.html#8-access-expiry-and-credential-rotation",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "assets/system_overview.svg",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "#4-the-wcsp-package",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "assets/bcss_dataflow.svg",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "#5-design-choices-and-why",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "assets/pannuke_dataflow.svg",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "../PanNuke/index.html",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "assets/storage_tiers.svg",
+          "exists": true,
+          "anchor_found": null
+        }
+      ],
+      "external_references_not_http_checked": [
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/Project_Docs_D7/Architecture/Architecture_Reference.pdf",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/Project_Docs_D7/Architecture/index.html",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/pull/3"
+      ],
+      "images_missing_alt": []
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/runbook.html",
+      "source_revision": "55a4dff",
+      "checked_relative_references": [
+        {
+          "target": "index.html",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "../PanNuke/index.html",
+          "exists": true,
+          "anchor_found": null
+        },
+        {
+          "target": "#1-what-is-being-operated",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#2-environments",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#3-routine-health-check",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#4-logs-and-where-to-look",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#5-common-failures",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#6-backup-and-restore",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#7-recovery-procedures",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#8-access-expiry-and-credential-rotation",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#9-known-issues-for-maintainers",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "#10-maintenance-checklist",
+          "exists": true,
+          "anchor_found": true
+        },
+        {
+          "target": "assets/storage_tiers.svg",
+          "exists": true,
+          "anchor_found": null
+        }
+      ],
+      "external_references_not_http_checked": [
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/Project_Docs_D7/Architecture/Operations_Runbook.pdf",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/Project_Docs_D7/Architecture/runbook.html",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/Project_Docs_D7/QA_Handoff/HANDOFF_CHECKLIST.md",
+        "https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/Project_Docs_D7/QA_Handoff/KNOWN_ISSUES_ROADMAP.md"
+      ],
+      "images_missing_alt": []
+    }
+  ]
+}

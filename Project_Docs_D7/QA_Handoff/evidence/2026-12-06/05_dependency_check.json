@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-12-06T18:12:04.610165-08:00",
+  "duration_seconds": 0.539,
+  "command": [
+    "${HOME}/Documents/Codex/2026-10-26/inspect-the-existing-pannuke-hover-net/qa_d7_2026-12-05/bcss-env/bin/python",
+    "-m",
+    "pip",
+    "check"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "05_dependency_check.log"
+}

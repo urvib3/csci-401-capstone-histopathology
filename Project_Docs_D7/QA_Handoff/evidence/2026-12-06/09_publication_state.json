@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-12-06T18:17:24.988325-08:00",
+  "main": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+  "architecture_branch": "55a4dff79f889b08e01765f0446151155e839815",
+  "open_pull_requests": [
+    {
+      "number": 3,
+      "head": "organ-wcsp-colon",
+      "draft": true
+    }
+  ],
+  "releases": [],
+  "tags": [],
+  "pages": {
+    "html_url": "https://urvib3.github.io/csci-401-capstone-histopathology/",
+    "status": "built",
+    "source": {
+      "branch": "main",
+      "path": "/docs"
+    }
+  },
+  "docs_site_present_on_reviewed_main": false,
+  "authentication_or_stakeholder_transfer_verified": false
+}

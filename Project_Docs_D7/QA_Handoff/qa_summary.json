@@ -1,36 +1,31 @@
 {
-  "review_date": "2026-12-05",
+  "review_date": "2026-12-06",
   "reviewer": "Aakanksha Peeru",
-  "source_commit": "f71f4fe3cc49173c233ca43e3586dd50b47f9400",
+  "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+  "architecture_source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+  "architecture_merged": false,
   "final_signoff": "pending",
+  "repository_tests": {
+    "environment": "BCSS pinned environment reused from December 5",
+    "passed": 121,
+    "failed": 0,
+    "skipped": 0
+  },
+  "qa_01": "closed",
+  "qa_03": "closed",
   "pannuke_saved_methods_passed": 23,
   "bcss_saved_methods_passed": 5,
   "bcss_scored_tiles": 3229,
-  "repository_tests": {
-    "pannuke_environment": {
-      "passed": 117,
-      "failed": 4,
-      "skipped": 0
-    },
-    "bcss_pinned_environment": {
-      "passed": 117,
-      "failed": 4,
-      "skipped": 0
-    },
-    "same_four_failures": true
+  "bcss_smoke": {
+    "passed": true,
+    "methods": 4,
+    "scope": "one top-left 256x256 development crop, plus saved 185-tile baseline recount"
   },
-  "pannuke_legacy_tests": {
-    "d5": {
-      "passed": 12,
-      "errors": 1,
-      "missing_cache": "tp_2324.npz",
-      "conditional_data_bypasses": "Some passing methods can bypass absent cached inputs"
-    },
-    "hierarchy_passed": 5,
-    "scaling_passed": 2
-  },
-  "guide_relative_link_targets_checked": 69,
-  "pannuke_pdf_pages_reviewed": 13,
+  "checksum_entries_passed": 189,
+  "new_document_relative_references_checked": 85,
+  "new_pdf_pages_reviewed": 40,
+  "legacy_cache_test_status": "QA-02 open; no new run or pass claimed",
+  "historical_review": "QA_REPORT.md and evidence/2026-12-05/",
   "colon_publication": {
     "branch": "organ-wcsp-colon",
     "commit": "1ac322c42d31a758c6077f804b35fcca20f63a9a",
@@ -38,16 +33,13 @@
     "merged": false
   },
   "pending": [
-    "Owner fixes or approved limitations for test findings",
-    "Final BCSS guide and export",
-    "Architecture/reference and operations runbook",
-    "Integrated project-wide site and video",
-    "Authenticated stakeholder access/expiry/security transfer",
+    "Owner document revisions and merged architecture/runbook",
+    "Durable BCSS validation cache and recipient restore",
+    "Integrated site and video",
+    "Authenticated stakeholder access/expiry/security confirmation",
     "Approved final release/tag and submission",
     "Stakeholder acknowledgment"
   ],
   "new_experiments_run": false,
-  "documentation_path": "Project_Docs_D7/QA_Handoff/",
-  "integration_pull_request": "https://github.com/urvib3/csci-401-capstone-histopathology/pull/4",
-  "publication_scope": "Shared QA/handoff documentation; final release, site deployment and stakeholder acceptance remain pending"
+  "messages_sent": false
 }

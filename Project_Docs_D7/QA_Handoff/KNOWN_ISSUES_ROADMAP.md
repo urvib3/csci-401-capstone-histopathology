@@ -1,17 +1,19 @@
 # Known issues and roadmap
 
-As of **5 December 2026**, source `f71f4fe`. Proposed fix owners below follow the [task division](../tasks.md); they have not acknowledged these new QA findings yet. Guide and code owners make their own fixes. QA records the evidence and verifies the correction.
+As of **6 December 2026**. Main `3c8f7af`; branch architecture/runbook `55a4dff`. The [follow-up report](QA_FOLLOWUP_2026-12-06.md) records evidence and scope. Guide owners make their own revisions; QA verifies them.
 
-## New QA findings
+## QA findings and closure status
 
-| ID / priority | Finding and evidence | Proposed owner | Closure criterion |
+| ID / priority | Current finding / status | Owner | Closure criterion |
 | --- | --- | --- | --- |
-| QA-01 / High | The same four existing `tests/wcsp/test_iteration_instrumentation.py` tests fail under both the PanNuke setup and BCSS's pinned setup: missing `SolveResult.stats` (two tests), `time_limit=None` crashes in `toulbar2.py`, and no `.iterations.jsonl` is written. Each run has 117 passes and four failures. See test logs in the QA report. | Ryan / shared solver maintainer, coordinated with Abhishek | Implement the intended contract or explicitly revise the unsupported claims/tests; affected tests and the full existing suite pass without deleting tests to hide failures |
-| QA-02 / Medium | D5 `test_real_outputs` requires `cache/tp_2324.npz`, absent from a clean clone. Other legacy test functions can conditionally bypass absent data. | Kashvi, with Aakanksha for legacy PanNuke artifacts | Separate dataset-free tests from cache-dependent integration checks; document how to obtain/rebuild the exact cache or mark that scope unavailable |
-| QA-03 / Medium | Root README still says Colon and Adrenal are pending. `wcsp/README.md` describes its test command as NumPy-only, while tests import pandas and other packages. | Respective overview/BCSS owners | Update status links and dependency/scope wording; preserve historical experiment descriptions as historical |
-| QA-04 / Low | PanNuke quick-start section still includes “after this guide is integrated” and instructions for an uncommitted guide although it is merged. | Kashvi | Use the checked main-branch invocation as the primary route; remove obsolete integration wording and rebuild exports |
-| QA-05 / Release blocker | Dedicated BCSS D7 guide, architecture/maintenance reference, operations runbook and new `docs/site/` source were not found on reviewed main. No video URL was found in the searched D7/docs/deliverables Markdown or HTML. | Ryan, Abhishek, Urvi | Supply the artifacts/URL, owner completion evidence and exact revision for QA review |
-| QA-06 / Release blocker | Public GitHub API reported no tags/releases. Stakeholder admin access, 2FA/recovery handoff and final acknowledgment have no evidence. | Repository owner, stakeholder, Aakanksha | Complete the dated checklist and get approval before creating the final tag/release or submitting |
+| QA-01 / Closed | Ryan implemented solver instrumentation in `1114f22`; full independent suite now **121 passed, zero failures/skips** | Ryan; verified by Aakanksha | Closed by [December 6 test evidence](evidence/2026-12-06/01_full_tests.log); older failures remain historical |
+| QA-02 / Medium / Open | Legacy D5 `test_real_outputs` needs uncommitted `cache/tp_2324.npz`; some other legacy tests bypass absent caches | Kashvi, with Aakanksha for legacy artifacts | Document exact recovery or explicitly separate dataset-free and cache-dependent scope; no full legacy verification claimed |
+| QA-03 / Closed | Ryan fixed BCSS dependency wording; this QA follow-up fixes the root README's obsolete Colon/Adrenal pending status | Ryan / overview; verified by Aakanksha | Current overview links published results/Colon draft accurately; new branch inconsistency tracked under QA-07 |
+| QA-04 / Low / Open | PanNuke guide still describes integration/uncommitted-guide steps despite being on main | Kashvi | Make checked main invocation primary; update HTML/PDF consistently |
+| QA-05 / Release dependency | BCSS guide reviewed. Architecture/runbook now available and reviewed on branch, with QA-07 revisions pending. `docs/site/` and final video URL still absent from reviewed main | Abhishek / Urvi | Supply final merged revisions, integrated preview, media URL and completion evidence for final QA |
+| QA-06 / Release dependency | No final tag/release; stakeholder access/security/expiry, acknowledgment and actual submission unverified | Repository/resource owners, stakeholder, Aakanksha | Complete dated checklist with real evidence and approval |
+| QA-07 / Medium / Open | Architecture/runbook current status still expects 117/4; test dependencies, cache default, atomic-write scope and archived Colon entrypoint need clarification | Abhishek, with Ryan for code behavior | Address [five precise document findings](evidence/2026-12-06/11_document_findings.json), regenerate exports and merge final documents; QA checks revision |
+| QA-08 / Low / Open | BCSS checksum summary's `grep -vc` returns 1 when all hashes pass; plain checksum command passes | Ryan | Use a shell recipe that preserves successful checksum exit status; update exports as needed |
 
 ## Owner-supplied limitations
 
@@ -32,8 +34,8 @@ These remain limitations even when software tests pass.
 
 ## Ordered roadmap
 
-1. **Before final review:** owners resolve QA-01 and document QA-02; deliver missing guides/reference/runbook and video link. Update stale overview wording.
-2. **Integration QA:** rerun affected tests on the proposed final commit; check both final guides, integrated page links/downloads/media and mobile readability. Verify the legacy D7 page is preserved.
-3. **Handoff:** stakeholder and repository owner confirm access, applicable expiry/2FA/recovery and backup/restore. Record acknowledgment with dates and evidence, never passwords or recovery codes.
-4. **After approval:** create and verify the final release/tag, publish the reviewed site, package or link the approved materials, and record the actual submission receipt.
-5. **Future research, outside D7 closeout:** provenance/independent cohorts, improved nucleus geometry and configuration portability. These are proposals, not scheduled or completed experiments.
+1. **Before final review:** revise QA-07, clarify QA-02 and resolve minor guide wording/command issues QA-04/QA-08. Merge the final reference/runbook. QA-01 is already closed.
+2. **Integration QA:** Urvi supplies the integrated site/video. QA checks final changed documents, links/downloads/media, mobile readability and preservation of the results page; reruns affected checks on the proposed final revision.
+3. **Recovery and handoff:** owners provide durable BCSS validation-cache access and recipient restore evidence; stakeholder confirms applicable ownership/admin/security/expiry. Record dates and evidence, never secrets.
+4. **After approval:** verify the exact final release/tag and published site, approved package/link, submission receipt and stakeholder acknowledgment.
+5. **Future research, outside D7 closeout:** provenance/independent cohorts, improved nucleus geometry, configuration portability and result-write hardening. No new experiments are scheduled here.

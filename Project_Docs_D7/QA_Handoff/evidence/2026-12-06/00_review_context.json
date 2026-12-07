@@ -1,0 +1,42 @@
+{
+  "reviewed_at": "2026-12-06T18:20:56.512238-08:00",
+  "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+  "architecture_source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+  "architecture_branch": "type-set-sweep",
+  "architecture_merged_into_main": false,
+  "environment": {
+    "python": "3.12.8",
+    "machine": "arm64",
+    "packages": {
+      "numpy": "2.4.3",
+      "torch": "2.5.1",
+      "torchvision": "0.20.1",
+      "tiatoolbox": "2.1.3",
+      "pytest": "9.2.0",
+      "pandas": "3.0.2",
+      "PyYAML": "6.0.2",
+      "scipy": "1.17.0",
+      "pytoulbar2": "1.4.0.3"
+    }
+  },
+  "environment_setup": "Reused pinned BCSS environment installed during the December 5 QA; pip check rerun. No new dependency installation claimed.",
+  "source_checkout": "Separate local shared-object clone at the reviewed main SHA; Git LFS smudge skipped initially, then 186 locally available LFS payloads copied in. All checksums passed.",
+  "lfs_note": "git lfs status showed LFS-to-file materialization entries with identical object hashes; git diff for sampled input was empty. No source or LFS content change is claimed. This is not a fresh recipient download/restore test.",
+  "independent_review_scope": [
+    "existing test suite",
+    "saved metric and interval recounts",
+    "one dev-crop four-method solver smoke",
+    "CLI help and installed dependencies",
+    "model/dev-input checksums",
+    "guide links, figures and PDF page inspection",
+    "architecture/runbook command and code spot-checks"
+  ],
+  "not_run": [
+    "new model inference or training",
+    "parameter sweep or protected evaluation",
+    "full 512px validation rerun",
+    "recipient restore or admin/security verification",
+    "site deployment or video playback",
+    "final release, submission or stakeholder messages"
+  ]
+}

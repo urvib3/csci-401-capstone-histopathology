@@ -1,27 +1,32 @@
 # Owner requests and acknowledgment draft
 
-Prepared 5 December 2026. **Drafts only: no group message or email has been sent.**
+Updated 6 December 2026. **Drafts only: no group message or email has been sent.**
 
-## Team update to copy after reviewing this pack
+## Group chat message
 
-I pulled main and completed the available D7 QA checks. PanNuke's saved-result smoke check reproduces all 23 scores and its reported intervals. The independent BCSS recount also reproduces the five published method scores and the ROI-bootstrap intervals. The QA pack records setup, tests, known issues and the dated handoff checklist.
+hey guys, I finished the D7 QA follow-up. All 121 tests now pass after Ryan's fix, both saved-result checks pass, and the BCSS smoke run passes for all four methods. I also reviewed the new guides/exports and updated my QA report + pending-task checklist.
 
-There are open solver/instrumentation test failures and a cache-dependent legacy PanNuke test. Please use the exact logs and closure criteria in `Project_Docs_D7/QA_Handoff/QA_REPORT.md` and `KNOWN_ISSUES_ROADMAP.md` when fixing or documenting them.
+Abi, the runbook still expects the old four failures; I've listed the exact updates needed before merging. Ryan, there's one small checksum-command issue, and we still need durable access to the validation cache. Kashvi, the legacy cache-test scope and a little guide wording are still open. Urvi, once the integrated site and video link are ready, I can do the final site/media checks. We'll also need stakeholder access confirmation and the final release/submission details to close handoff.
 
-My original Colon archive is now on `organ-wcsp-colon`, with [draft PR #3](https://github.com/urvib3/csci-401-capstone-histopathology/pull/3) for review. It publishes the existing 105/52/106-patch experiment; no new experiment was run. My D7 documents and pending items are linked from the [team task list](../tasks.md#aakankshas-qa-and-handoff-status--5-december-2026) and [QA/handoff overview](README.md).
+Details: `Project_Docs_D7/QA_Handoff/QA_FOLLOWUP_2026-12-06.md` and `Project_Docs_D7/tasks.md`.
 
-- **Kashvi:** review the PanNuke findings, confirm the supported dependency/setup route and provide the final revised guide/export if changes are needed. Clarify the cache-dependent legacy test scope.
-- **Ryan:** provide the dedicated BCSS guide/PDF, exact supported setup and minimal smoke command, known issues and completion evidence. Review the shared solver test failures and identify the appropriate fix owner.
-- **Abhishek:** provide the architecture/reference and operations runbook, including artifact recovery, backup/restore, relevant access/expiry details and known issues.
-- **Urvi:** provide the integrated preview/revision, publishing/rollback instructions and final video link. Keep the existing `/deliverable7/` page intact.
-- **Repository owner/team:** confirm the stakeholder and mentor recipients, deadline/submission destination, final release naming and who can verify admin/security access.
+## Specific remaining owner requests
 
-Please return your final paths/commit, completion evidence, known issues and changelog entry. I can then complete the remaining integration and sign-off checks. Public website reachability has been checked, but final stakeholder access and video playback are still pending.
+| Owner | Request / closure evidence |
+| --- | --- |
+| Abhishek | Resolve QA-07 (current 121/0 expectations, dependency/cache/recovery/entrypoint wording), regenerate exports and merge reference/runbook; provide final commit |
+| Ryan | Resolve minor QA-08 checksum-summary behavior; provide durable validation-cache/recovery-input storage, hashes and access/retention route |
+| Kashvi | Clarify QA-02 cache-dependent legacy test scope; revise QA-04 guide integration wording and exports |
+| Urvi | Provide integrated site preview/revision, existing presentation-video URL, publishing/rollback notes; preserve `/deliverable7/` |
+| Repository/resource owners + stakeholder | Confirm intended admin/access roles, applicable expiry/2FA/recovery and recipient restore evidence; no secrets in the tracker |
+| Team | Confirm final approving person, release naming, deadline/destination and stakeholder/mentor recipients; record actual submission/acknowledgment |
+
+Aakanksha can check revised artifacts and complete integration QA when they arrive. Publishing these QA documents does not itself approve the final release or authorize sending the stakeholder email.
 
 ## Stakeholder email: prepare after final review, do not send yet
 
-**To:** [verified stakeholder address]  
-**Cc:** [verified mentor address]  
+**To:** [verified stakeholder address]
+**Cc:** [verified mentor address]
 **Subject:** CSCI 401 histopathology project: Deliverable 7 handoff review
 
 Hello [stakeholder name],

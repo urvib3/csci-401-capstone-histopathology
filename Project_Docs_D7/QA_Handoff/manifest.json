@@ -1,27 +1,33 @@
 {
-  "created_at": "2026-12-05T16:26:12.618147-08:00",
-  "source_commit": "f71f4fe3cc49173c233ca43e3586dd50b47f9400",
+  "created_at": "2026-12-06T18:22:04.114228-08:00",
+  "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+  "architecture_source_commit": "55a4dff79f889b08e01765f0446151155e839815",
   "paths_relative_to": "repository root",
   "qa_pack": [
     {
       "path": "Project_Docs_D7/QA_Handoff/CHANGELOG.md",
-      "bytes": 3178,
-      "sha256": "0fc918e04ca94b145bd0efb86154ca63d7e75cf50d032888764f1138889792b4"
+      "bytes": 4147,
+      "sha256": "44085741bdfdddcaaea3d9de2fb04aecd6c18448ac8282330cb6b9061af0182f"
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/HANDOFF_CHECKLIST.md",
-      "bytes": 7760,
-      "sha256": "2e998e436b89d439f122f0ee00fe81e04bad1d6ce1aa28cd70c6cdefa1b29ad1"
+      "bytes": 8290,
+      "sha256": "59d2e1cb118a64170a419cb04ba9a37982e69326ffb4365ab1fc4d9096302257"
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/HANDOFF_REQUESTS.md",
-      "bytes": 3645,
-      "sha256": "3abdc45c622a3dc723da6a574e06e21fac4c83701eaea2c6a3f5ef5d5806256d"
+      "bytes": 3472,
+      "sha256": "53924d45ad181e4e728a3a227ed0d9de119a94430f4f73a9d4c6b5980d194202"
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/KNOWN_ISSUES_ROADMAP.md",
-      "bytes": 6687,
-      "sha256": "1a41ba8b4a4e3164dac8866a43069c626b550cc603859c30c4c716aa548dc355"
+      "bytes": 6724,
+      "sha256": "046590eee82b78fcd0eca9097bb5341c14751e1e4925e502cf73481c60bc58a7"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/QA_FOLLOWUP_2026-12-06.md",
+      "bytes": 9163,
+      "sha256": "9f02c7a4d2d896903e5a65805d5b3bac600c1558954494a44606ff3c2949aae1"
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/QA_REPORT.md",
@@ -30,8 +36,8 @@
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/README.md",
-      "bytes": 5665,
-      "sha256": "52e7864fc12ddda68ce7a602d7568d97b7de45db9425b63d9940d6771c5064f4"
+      "bytes": 3800,
+      "sha256": "8c4be2055538bc38b296985335b1a3d92181096ab9fb85dc94a81d51d8366489"
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/capture_check.py",
@@ -289,9 +295,114 @@
       "sha256": "af87e49c4eb1e07227fb43b51fa55ad34a564ce26f2352b42d3913c085d955c8"
     },
     {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/25_final_pack_verification.json",
+      "bytes": 1158,
+      "sha256": "e3b219286c069f6a436093c891d6364f0f6cdf1787dca08c98df85b4d0145bec"
+    },
+    {
       "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/README.md",
       "bytes": 2229,
       "sha256": "93bbf26f36e3c051ff44a741f2d82fd7016b73b520f80cbd9b779b2441a52584"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/00_review_context.json",
+      "bytes": 1825,
+      "sha256": "1547f513c8896fa10dcd1d1b664a109321fd6dac7ab3be537b6562b2a00478ed"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/01_full_tests.json",
+      "bytes": 505,
+      "sha256": "3919a5ace4ba22f43297a81f154db3f872f5979648cdad78dede705728cf20b0"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/01_full_tests.log",
+      "bytes": 181,
+      "sha256": "f11fb4e1d761e70e3bf3fc734c250421987d11f3271877672cd0471738b84d0b"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/02_bcss_smoke.json",
+      "bytes": 337,
+      "sha256": "06a5ec09c3f7fad5dcd8d16f20f1df14fdfba51766e13988ee9fdeb2f2f026d5"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/02_bcss_smoke.log",
+      "bytes": 1543,
+      "sha256": "7610eb548be1575d2cd613f49092f3e6e765bb054e688b17006f8a4fe891b266"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/03_bcss_saved.json",
+      "bytes": 371,
+      "sha256": "898cb671709b4c5eb787d09b233383e0b421e1744da0a04fb77a0bd3379557a7"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/03_bcss_saved.log",
+      "bytes": 2331,
+      "sha256": "70696c93a45dc8c2e122f7e5c3324abc55c9ff8c7fa40b87210fb3b8b482977d"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/04_pannuke_saved.json",
+      "bytes": 342,
+      "sha256": "e96d29aa77e2253c1c7e80d4408a5f806eb6ff596034a2f4769cc15affdc5260"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/04_pannuke_saved.log",
+      "bytes": 780,
+      "sha256": "a5bdaaceeba4b4cedb594a7f74e2eea9a9fc0da8b49d79692959a4cb11eacba1"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/05_dependency_check.json",
+      "bytes": 333,
+      "sha256": "687872ca4cdc9d829a121225c4edcc401f7d3d814d9f9e228d141ae101159a0b"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/05_dependency_check.log",
+      "bytes": 298,
+      "sha256": "5fa5192e717eab9a685becd3a291f9f010237bcc4a590f03e2c828d1dfcf4435"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/06_cli_help.json",
+      "bytes": 327,
+      "sha256": "9622168b0dbaa6dd1559a0dc06695689e076d642309cdb299857b24bdccca2ef"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/06_cli_help.log",
+      "bytes": 1091,
+      "sha256": "94b4614dc87b6c0e7df98ffa6676b39d732d7bf091eb45579c1e91d26e36342c"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/07_checksums.json",
+      "bytes": 4482,
+      "sha256": "43e99e1c18fff06ab9fc2c5d18bcbf82fa6ad2c8e4b4fcb4b07c886b0a61c76f"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/08_document_links.json",
+      "bytes": 16297,
+      "sha256": "0a092c2e55ee075796ee18631dd71a6b43e8aeb0213b0c5f6b33a9421bf172a9"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/09_publication_state.json",
+      "bytes": 620,
+      "sha256": "beadf0c6286926d1cae49f76a31db0c42798d576fb6542a43335918671099cf1"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/10_pdf_review.json",
+      "bytes": 1724,
+      "sha256": "b84aaa8ebf749c487fe1065cb16eaa2a64c4563b7098300438beaae6d6a915ab"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/11_document_findings.json",
+      "bytes": 3835,
+      "sha256": "39e7c739d4658124209f021dd4fe0060740073232e824fbdea54f9dc7def7007"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/before_followup_manifest.json",
+      "bytes": 15702,
+      "sha256": "657754b5c0c81a2a4d63f6abb1a7e3133fa27a0353bb6f3472e96b83809a7784"
+    },
+    {
+      "path": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/before_followup_qa_summary.json",
+      "bytes": 1777,
+      "sha256": "d5e4a6381bf1a15e5d790f1e970f17d2c82e4f4d6db6774e458cf39bf332ca94"
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/inspect_colon_archive.py",
@@ -300,8 +411,8 @@
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/qa_summary.json",
-      "bytes": 1777,
-      "sha256": "d5e4a6381bf1a15e5d790f1e970f17d2c82e4f4d6db6774e458cf39bf332ca94"
+      "bytes": 1582,
+      "sha256": "9f7fd58b4def31f3c24b9851cf56275d576b1ca45cf4520cd12336a4e1ea0eb3"
     },
     {
       "path": "Project_Docs_D7/QA_Handoff/verify_bcss_saved.py",
@@ -310,6 +421,206 @@
     }
   ],
   "reviewed_sources": [
+    {
+      "path": "Project_Docs_D7/BCSS/BCSS_HowTo.pdf",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 7586214,
+      "sha256": "582a7583f56c6f09da345e13fabc60f8e2c489732b599b1c289ea5200a627676"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/HANDOFF.md",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 7351,
+      "sha256": "c1c1b5b122ed58ed7a285fbf7029b59a4acb1769e84bd01fc300cea1ba366fee"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/README.md",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 35253,
+      "sha256": "d7423c1595d5d0bcc1fa1129199f81360b997deb54772f8b797bd470cf27c6aa"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/assets/examples_presence.png",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 1699706,
+      "sha256": "b37eb47653b92ee99b896ec69936852ec9703ff04434f58efb32fe619409e311"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/assets/examples_region_moves.png",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 986598,
+      "sha256": "e41c276c3a032380dbab0cd284a515e052b98c2f6c21612120af9dfa899b7bae"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/assets/multiscale.png",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 316859,
+      "sha256": "472de9ba9c21bc4c6a6c81e2c5632f4ec70c29ed8f8ca2057d159f6f51054c67"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/assets/pipeline.png",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 562993,
+      "sha256": "959b9dbade5eebe70a31a0aea0e09a8bbdeb51b17935d70658bb49b08a53860a"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/assets/presence.png",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 489455,
+      "sha256": "3c412f392e27645a3d3dd13d4d2df9a30cfeda745cc48ee85eda92ada7c350ae"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/assets/results_full512.png",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 112476,
+      "sha256": "af2998f8658b40aa40d8a5c33f2a08aad4f125f8b7795ac1ddc29f212b3b18fb"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/assets/show_output.png",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 589543,
+      "sha256": "b1298563b86c26d401cf439ed03ec4e72b5eab3487796075e5c497a2ab97dad6"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/assets/wcsp_costs_and_blocks.png",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 54749,
+      "sha256": "4a5067283aab12e73b01934f6131d62e468cacbbbd8f5bc7d966d8adb54659fe"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/build_exports.py",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 2607,
+      "sha256": "a879df613db5c3dba6e0f3ce67b49f60e541b0353e3d6f59edbd02feab1a18c9"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/index.html",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 47087,
+      "sha256": "f07f38269e6fdce8301e0b3f5f4c2d2afbf0b4405f2d17ea51961fb0c17a0c6a"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/smoke_check.py",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 5251,
+      "sha256": "6a1cada36504fdaf5ba175337bf8c2f5a5a2ad472848458d4d96ce10f8ac08bb"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/smoke_report.json",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 1545,
+      "sha256": "bcf41e1777acdacdd65f11e7ce80c36aace84c0252b14e2a81e61ab595617359"
+    },
+    {
+      "path": "Project_Docs_D7/BCSS/verification.json",
+      "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "bytes": 4361,
+      "sha256": "bd063ce5b06d062d42ace73b6876e12a02e447aa3c6805d1bedf493a8a5207e3"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/Architecture_Reference.pdf",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 582158,
+      "sha256": "a07c57a3eedf6999a79b84e27611c8e43192087ec7240e59c4f129d5d264173d"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/HANDOFF.md",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 4041,
+      "sha256": "ba5ec2c5f8a9b4d9a0cc6757c66f40c27690ba2a64db31c0ba0eb3a9861fa918"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/Operations_Runbook.pdf",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 144054,
+      "sha256": "cc2907a8ebfe65e169bd7a188ba8249d8321e847a9d61c99ffda318d28853521"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/README.md",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 25860,
+      "sha256": "bedd29d6c172d2ea07f0b8e5ec1fea08f343a7e2e1778d32d6f509872d140dfd"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/RUNBOOK.md",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 19691,
+      "sha256": "5463b1ff055c654708d42ee95d480aaa6832e167515f8d4b4d0ece500cff27bc"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/assets/bcss_dataflow.png",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 139061,
+      "sha256": "295e88128800037a8f323ddace97fa7bd187f16cb39f2762ba4712bf43fe922a"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/assets/bcss_dataflow.svg",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 18754,
+      "sha256": "acbc822eae3ab609f185f37cd744eb3db9269c1b12fcff387e25df7412f96006"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/assets/pannuke_dataflow.png",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 87153,
+      "sha256": "e25785cc1d8037cc7297c1417edab625fc08483ca5404a6fb2289459a6595045"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/assets/pannuke_dataflow.svg",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 15271,
+      "sha256": "8bcc85c236f4b30421c00d9f30278b0de6451cb23024a7b32d56676b50b7e812"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/assets/storage_tiers.png",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 118750,
+      "sha256": "b1871a95ce57504681540dcad48c638f0e778ef781307fa24c461f2fff82adf0"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/assets/storage_tiers.svg",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 12160,
+      "sha256": "d673d199dbac3eab01925d0e8a429fda06ac06ffca44b637f7333d104ae5df77"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/assets/system_overview.png",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 198685,
+      "sha256": "7427fccfed50f31a29a3936471f109d0c81f1ca0cc39fc21c0d8a6e4dfbc17f5"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/assets/system_overview.svg",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 24602,
+      "sha256": "fb869a6987a4528d78c7cbc7b9a2942b5d23bd93fb2bca58715c06ff590fd27f"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/build_exports.py",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 15637,
+      "sha256": "8b7bd44fb59ae540be2ff1f891bf5e0a0d3c1b1ee202d631074f6095a14cc65a"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/index.html",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 37316,
+      "sha256": "f7e5fe72bd96f19a1a3de4a4f9e1849b42515eaafd58915c5e620e27e6130f3c"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/make_diagrams.py",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 10223,
+      "sha256": "c3328003a632c1a4091866a579eee367ce2ffabc293840a5e39147c06cf1c1ee"
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/runbook.html",
+      "source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+      "bytes": 27625,
+      "sha256": "23d2d890c388b65ad54181acf927117511fac3060bc95f2271022c63ee1c71e1"
+    }
+  ],
+  "historical_reviewed_sources": [
     {
       "path": "Project_Docs_D7/tasks.md",
       "bytes": 4247,
@@ -386,21 +697,23 @@
       "sha256": "1196c1c5ad4a43873fb684e407ba14cc995b6678a453f9819a5d00110f964957"
     }
   ],
+  "historical_reviewed_sources_commit": "f71f4fe3cc49173c233ca43e3586dd50b47f9400",
+  "historical_manifest": "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/before_followup_manifest.json",
   "excluded_from_self_hash": [
     "Project_Docs_D7/QA_Handoff/manifest.json",
-    "Project_Docs_D7/QA_Handoff/evidence/2026-12-05/25_final_pack_verification.json"
+    "Project_Docs_D7/QA_Handoff/evidence/2026-12-06/12_final_pack_verification.json"
   ],
   "navigation_files": [
     {
       "path": "README.md",
-      "bytes": 5922,
-      "sha256": "270590f8c2b4658998279582a35020cddea66b0c0ff1b5f1f18aa1de6a403874"
+      "bytes": 6137,
+      "sha256": "79c7412e62997f5175374d7af13dde389a4378c5e5149a2e37fa6f3fb4bd2c9d"
     },
     {
       "path": "Project_Docs_D7/tasks.md",
-      "bytes": 6595,
-      "sha256": "cedb305764b94d64e1d288e785ca99611a0ad032ba417f8591088893418c2b03"
+      "bytes": 6436,
+      "sha256": "91a0b0f02bc7543797cae3a67dab5bb441c42b1a0b24aca076f90f37602ed665"
     }
   ],
-  "reviewed_sources_note": "Historical hashes at source_commit; navigation_files hashes describe current documentation."
+  "reviewed_sources_note": "December 5 review/report/evidence are unchanged. Current guide/reference hashes are revision-specific; Architecture was reviewed from its branch, not merged. The final receipt hashes this manifest and is excluded to avoid a circular hash."
 }
