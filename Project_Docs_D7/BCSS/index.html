@@ -149,9 +149,9 @@ uv pip install --python .venv/bin/python -r experiments/bcss_wcsp/requirements-t
 <h3 id="model-checkpoint">Model checkpoint</h3>
 <p><code>models/bcss_fullres_unet/best.pt</code> (147,627,952 bytes) is the trained full-resolution U-Net. Verify it and the shared inputs after cloning:</p>
 <pre><code class="language-sh">(cd models/bcss_fullres_unet &amp;&amp; shasum -a 256 -c SHA256SUMS)
-(cd data/fullres_multiscale_20261115 &amp;&amp; shasum -a 256 -c SHA256SUMS | grep -vc ': OK$')
+(cd data/fullres_multiscale_20261115 &amp;&amp; shasum -a 256 -c --quiet SHA256SUMS &amp;&amp; echo inputs OK)
 </code></pre>
-<p>The first command prints three <code>OK</code> lines. The second prints <code>0</code>, the number of files that failed. On Linux, <code>sha256sum -c</code> works in place of <code>shasum -a 256 -c</code>.</p>
+<p>The first command prints three <code>OK</code> lines. The second prints <code>inputs OK</code>, or names each file that failed. On Linux, <code>sha256sum -c</code> works in place of <code>shasum -a 256 -c</code>.</p>
 <p>The pretrained TIAToolbox base weights (<code>fcn_resnet50_unet-bcss.pth</code>, 147 MB) download automatically from Hugging Face to <code>data/tiatoolbox/models/</code> the first time a classifier loads.</p>
 <h3 id="dataset-two-routes">Dataset: two routes</h3>
 <p>The experiments used two different tilings of the same 151 regions. Pick the one that matches the result you want to reproduce, and keep them in separate folders.</p>
@@ -548,7 +548,7 @@ w_pq   = 1 / distance(p, q)^eta, normalized to sum to 1 over a pixel's neighbors
 <p>The U-Net's larger errors are whole regions with the wrong class, or a class that should not be in the tile. Pair costs act only along borders, so they tidy edges and leave such regions alone. Presence and region moves change whole regions, which is where the gains come from. An earlier upper-bound test (Deliverable 6, central 256) found that 23% of WCSP errors were a class the tile does not contain, and that removing exactly those would reach 0.7532 dev mIoU. Presence reached 0.7229 on that set, so choosing the class set is still the bottleneck.</p>
 <h2 id="7-reproducing-the-published-experiments">7. Reproducing the published experiments</h2>
 <p><strong>What is in the repository:</strong> code, configs, cost tables, the fitted priors, the checkpoint, the 185 dev probability tiles, both frozen protocols, and compact results with per-tile validation confusion matrices.</p>
-<p><strong>What is not:</strong> the datasets, the validation probability cache (3,229 tiles, roughly 9 GB), and per-tile solver outputs. Those exist only on the original cluster account under <code>data/fullres_multiscale_val_20261115/</code> and <code>data/fullres_followup_val_20261129/</code>. See section 10.</p>
+<p><strong>What is not:</strong> the datasets, the validation probability cache (3,229 tiles, 9.4 GB), and per-tile solver outputs. Those exist only on the original cluster account, where they were archived on 6 December 2026. See section 10.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -571,7 +571,7 @@ w_pq   = 1 / distance(p, q)^eta, normalized to sum to 1 over a pixel's neighbors
 </tr>
 <tr>
 <td>Exact replay of validation</td>
-<td>Needs the original validation cache; its per-tile SHA256 values are in <code>validation_protocol.json</code></td>
+<td>Needs the original validation cache (section 10). Unpack it at the repository root, then run <code>python3 Project_Docs_D7/Architecture/verify_validation_cache.py</code>, which checks every tile against <code>validation_protocol.json</code></td>
 </tr>
 <tr>
 <td>Approximate replay of validation</td>
@@ -783,8 +783,8 @@ w_pq   = 1 / distance(p, q)^eta, normalized to sum to 1 over a pixel's neighbors
 </tr>
 <tr>
 <td>Validation cache and per-tile outputs</td>
-<td>Only on the original cluster account</td>
-<td><strong>Open handoff item:</strong> copy them to stakeholder-owned storage before that account closes. Scratch storage is not a backup</td>
+<td>Three tar archives in <code>/scratch2/rnene/handoff_20261206/</code> on Discovery, readable only by the original account</td>
+<td><strong>Open handoff item:</strong> copy the archives to stakeholder-owned storage before that account closes. Scratch storage is not a backup. Sizes, checksums and restore steps are below</td>
 </tr>
 <tr>
 <td>Git LFS files (about 690 MB)</td>
@@ -798,6 +798,42 @@ w_pq   = 1 / distance(p, q)^eta, normalized to sum to 1 over a pixel's neighbors
 </tr>
 </tbody>
 </table></div>
+<h3 id="validation-cache-archives">Validation cache archives</h3>
+<p>Made on 6 December 2026 by <a href="https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/create_handoff_20261206.sh"><code>create_handoff_20261206.sh</code></a>, which first checked the published protocol hash and the count of 3,229 tiles. Each archive unpacks to its original folder under <code>data/</code>.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Archive</th>
+<th>Size</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>fullres_multiscale_val_20261115.tar</code></td>
+<td>9.39 GB</td>
+<td>Validation probability cache: the inputs every validation run reads</td>
+</tr>
+<tr>
+<td><code>fullres_followup_val_20261129.tar</code></td>
+<td>1.74 GB</td>
+<td>Per-tile outputs of the four validation methods</td>
+</tr>
+<tr>
+<td><code>fullres_corrections_20261122.tar</code></td>
+<td>1.23 GB</td>
+<td>Dev study outputs, the frozen protocol and the fitted priors</td>
+</tr>
+</tbody>
+</table></div>
+<p>Archive checksums are in <a href="https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/deliverables/handoff_20261206/SHA256SUMS"><code>deliverables/handoff_20261206/SHA256SUMS</code></a>. To restore, from the repository root:</p>
+<pre><code class="language-sh">(cd /path/to/archives &amp;&amp; sha256sum -c SHA256SUMS)
+for name in fullres_multiscale_val_20261115 fullres_followup_val_20261129 fullres_corrections_20261122; do
+  tar -xf /path/to/archives/$name.tar
+done
+python3 Project_Docs_D7/Architecture/verify_validation_cache.py
+</code></pre>
+<p>The last command is the <a href="../Architecture/RUNBOOK.md">runbook</a>'s read-only check; it prints <code>&quot;passed&quot;: true</code> only when every tile matches the published protocol. The restore steps were written from the archive layout and have <strong>not</strong> been run on a second machine.</p>
 <p>There is nothing to rotate: the pipeline has no keys or tokens. Backups that matter are the Git repository itself (code, results, LFS files) and a copy of the prepared dataset.</p>
 <h2 id="11-extending-the-pipeline">11. Extending the pipeline</h2>
 <ol>
@@ -818,7 +854,7 @@ w_pq   = 1 / distance(p, q)^eta, normalized to sum to 1 over a pixel's neighbors
 <li><code>healthy</code> in file names means BCSS &quot;other&quot;. Renaming it would touch every result file, so it was left.</li>
 <li>Full-resolution solving is slow on a CPU: 2 to 6 minutes per tile per method. The validation study used up to 512 cluster CPUs.</li>
 <li><code>HierarchySolver</code> in <code>wcsp/solve/</code> reports no iteration counts; the audited version in <code>experiments/bcss_wcsp/multiscale/convergence_solver.py</code> does.</li>
-<li>The validation cache is not yet in durable shared storage (section 10).</li>
+<li>The validation cache is archived with checksums but still sits on one account's scratch storage (section 10).</li>
 </ul>
 <h2 id="12-verification-handoff-and-sources">12. Verification, handoff and sources</h2>
 <p><strong>Run for this guide on 5 December 2026</strong> (macOS arm64, Python 3.12.13, fresh worktree of <code>main</code> at <code>c285a66</code>): Git LFS download and both checksum files; <code>uv</code> install of the pinned requirements; <code>python -m wcsp --help</code>; all 121 tests; <code>verify_bcss_saved.py</code>; <code>smoke_check.py</code>; <code>predict</code>, <code>solve</code>, <code>summarize</code> and <code>show</code> on four Route A dev tiles with the pretrained model; <code>predict</code>, <code>solve</code> and <code>summarize</code> on two tiles with the published checkpoint; the automatic base-weight download; Route B preparation of one region, with inference on its 35 tiles; and reachability of the Kaggle, BCSS metadata and Hugging Face download addresses. Details are in <a href="verification.json">verification.json</a>.</p>

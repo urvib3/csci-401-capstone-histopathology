@@ -4,7 +4,7 @@
 
 - `README.md`: full website-ready guide. Keep the relative links and headings when integrating.
 - `index.html`: standalone rendered preview of the same content. It is not a deployed page.
-- `BCSS_HowTo.pdf`: downloadable export of the same guide (23 pages).
+- `BCSS_HowTo.pdf`: downloadable export of the same guide (24 pages).
 - `assets/`: eight figures (pipeline, cost and block diagram, multiscale, presence, results, two before/after sets, `show` output). Copy this folder with the content.
 - `smoke_check.py` and `smoke_report.json`: the four-method check and its recorded output.
 - `build_exports.py`: rebuilds `index.html` and the PDF after editing `README.md`. Needs `markdown-it-py` (already in the BCSS environment) and Google Chrome or Chromium.
@@ -59,7 +59,7 @@ Run on 5 December 2026, macOS arm64, Python 3.12.13, in a fresh worktree of `mai
 | Priority | Issue | Next step |
 | --- | --- | --- |
 | High | BC-01: the November 29 validation cohort had been inspected earlier | Keep calling it exploratory confirmation. A real test needs new regions or a split made before tuning |
-| High | BC-02: the validation probability cache (3,229 tiles, roughly 9 GB) and per-tile outputs exist only on Ryan's cluster account. **Still open** | Ryan copies `data/fullres_multiscale_val_20261115/` and `data/fullres_followup_val_20261129/` to stakeholder-owned storage and adds the link to guide section 10. Until then only an approximate replay is possible (guide section 7) |
+| High | BC-02: the validation cache and per-tile outputs are now archived with checksums (12.4 GB in three tar files, `deliverables/handoff_20261206/`), but the archives sit in `/scratch2/rnene/handoff_20261206/` on Ryan's cluster account. **Still open** | Ryan copies the three archives to stakeholder-owned storage; then the location goes into guide section 10 and runbook section 6.2, and someone other than Ryan runs the restore steps once |
 | High | Cluster allocations (`dilkina_1463`, `biyik_1165`, `jessetho_1732`) and scratch storage have no recorded end date | Confirm dates with the stakeholder and record them in guide section 10 |
 | Medium | BC-03: frozen runs pin source hashes; nine pinned files differ from the November sources | Use `frozen_runtime.py` to resume old outputs; use a new output folder for new work |
 | Medium | BC-04: the audit proves a local minimum only, and the region-move budget is finite | Keep the wording in guide section 5 |
@@ -70,6 +70,8 @@ Run on 5 December 2026, macOS arm64, Python 3.12.13, in a fresh worktree of `mai
 | Low | The earlier central-256 results cannot be recounted from the repository | Archive their run folders if those numbers will be cited again |
 
 QA-03 (BCSS part) is fixed: `wcsp/README.md` no longer calls the tests NumPy-only.
+
+QA-08 is fixed (6 December 2026): the checksum summary in guide section 3 now uses `shasum -a 256 -c --quiet SHA256SUMS && echo inputs OK`, which exits 0 when every hash passes. Checked on macOS.
 
 ## Changelog entry
 

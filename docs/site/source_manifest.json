@@ -53,9 +53,9 @@
     },
     {
       "source": "Project_Docs_D7/BCSS/BCSS_HowTo.pdf",
-      "source_sha256": "582a7583f56c6f09da345e13fabc60f8e2c489732b599b1c289ea5200a627676",
+      "source_sha256": "22c1e94c7b1e44b863b5e964df34d25e13c9bac3ad74e6b05ba5166f8bac46a5",
       "output": "docs/site/BCSS/BCSS_HowTo.pdf",
-      "output_sha256": "582a7583f56c6f09da345e13fabc60f8e2c489732b599b1c289ea5200a627676"
+      "output_sha256": "22c1e94c7b1e44b863b5e964df34d25e13c9bac3ad74e6b05ba5166f8bac46a5"
     },
     {
       "source": "Project_Docs_D7/BCSS/assets/examples_presence.png",
@@ -107,9 +107,9 @@
     },
     {
       "source": "Project_Docs_D7/BCSS/index.html",
-      "source_sha256": "f07f38269e6fdce8301e0b3f5f4c2d2afbf0b4405f2d17ea51961fb0c17a0c6a",
+      "source_sha256": "4871a9f440e4187d68372a335d048a4dff8c6f3cd2f1d73cd0c3e1a073f40d01",
       "output": "docs/site/BCSS/index.html",
-      "output_sha256": "26f51b39ff1bc7f00ff7425b93421496841e141ece89a28da84f51a9f6418954"
+      "output_sha256": "366dc412e7e5cecd3586ee560e043317f3221926459240836ce836d8b8325611"
     },
     {
       "source": "Project_Docs_D7/BCSS/smoke_report.json",

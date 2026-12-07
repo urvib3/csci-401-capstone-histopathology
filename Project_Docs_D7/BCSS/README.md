@@ -98,10 +98,10 @@ Expected: `121 passed`. The tests need no dataset.
 
 ```sh
 (cd models/bcss_fullres_unet && shasum -a 256 -c SHA256SUMS)
-(cd data/fullres_multiscale_20261115 && shasum -a 256 -c SHA256SUMS | grep -vc ': OK$')
+(cd data/fullres_multiscale_20261115 && shasum -a 256 -c --quiet SHA256SUMS && echo inputs OK)
 ```
 
-The first command prints three `OK` lines. The second prints `0`, the number of files that failed. On Linux, `sha256sum -c` works in place of `shasum -a 256 -c`.
+The first command prints three `OK` lines. The second prints `inputs OK`, or names each file that failed. On Linux, `sha256sum -c` works in place of `shasum -a 256 -c`.
 
 The pretrained TIAToolbox base weights (`fcn_resnet50_unet-bcss.pth`, 147 MB) download automatically from Hugging Face to `data/tiatoolbox/models/` the first time a classifier loads.
 
@@ -333,14 +333,14 @@ The U-Net's larger errors are whole regions with the wrong class, or a class tha
 
 **What is in the repository:** code, configs, cost tables, the fitted priors, the checkpoint, the 185 dev probability tiles, both frozen protocols, and compact results with per-tile validation confusion matrices.
 
-**What is not:** the datasets, the validation probability cache (3,229 tiles, roughly 9 GB), and per-tile solver outputs. Those exist only on the original cluster account under `data/fullres_multiscale_val_20261115/` and `data/fullres_followup_val_20261129/`. See section 10.
+**What is not:** the datasets, the validation probability cache (3,229 tiles, 9.4 GB), and per-tile solver outputs. Those exist only on the original cluster account, where they were archived on 6 December 2026. See section 10.
 
 | Goal | Route |
 | --- | --- |
 | Check the published numbers | Section 2, check 1 |
 | Run the four final methods on dev tiles | `smoke_check.py` shows the exact calls; loop over tiles and drop the crop. Budget 2 to 6 minutes per tile per method |
 | Exact replay of the dev study | Needs Route B data for image-based settings; presence and connected-region settings need only the shared inputs |
-| Exact replay of validation | Needs the original validation cache; its per-tile SHA256 values are in `validation_protocol.json` |
+| Exact replay of validation | Needs the original validation cache (section 10). Unpack it at the repository root, then run `python3 Project_Docs_D7/Architecture/verify_validation_cache.py`, which checks every tile against `validation_protocol.json` |
 | Approximate replay of validation | Rebuild Route B data, run `fullres_validation.py freeze`, `predict` and `prepare` with the checkpoint into a **new** output folder. Probabilities differ slightly by hardware (a CPU rerun agreed with the cached GPU labels on 99.9% of one tile's pixels), so hashes will not match and scores can shift in late decimals |
 
 The published runs pinned the SHA256 of every source file. Of the 59 pinned files, five have since changed on `main`, and this guide's test fix changed four more. The runners refuse to resume an old output folder when a hash differs. That is intended. To resume old outputs, rebuild the exact sources into an isolated folder:
@@ -417,9 +417,31 @@ The large runs used USC's Discovery cluster through SLURM. Nothing in the pipeli
 | --- | --- | --- |
 | SLURM accounts `dilkina_1463`, `biyik_1165`, `jessetho_1732`; partitions `main`, `gpu`, `nlp_hiprio` | `#SBATCH` lines in `experiments/bcss_wcsp/slurm/` | Replace with your own account and partition. These allocations belong to USC faculty; student access ends with enrollment or project membership. **No end date is recorded in the repository: confirm it with the stakeholder.** |
 | Paths under `/scratch1/$USER` and `/scratch2/rnene` | Older SLURM scripts, `settings.json`, protocol files | Informational in result files. Override `WCSP_ENV`, `WCSP_DATA` and `WCSP_OUT` when submitting |
-| Validation cache and per-tile outputs | Only on the original cluster account | **Open handoff item:** copy them to stakeholder-owned storage before that account closes. Scratch storage is not a backup |
+| Validation cache and per-tile outputs | Three tar archives in `/scratch2/rnene/handoff_20261206/` on Discovery, readable only by the original account | **Open handoff item:** copy the archives to stakeholder-owned storage before that account closes. Scratch storage is not a backup. Sizes, checksums and restore steps are below |
 | Git LFS files (about 690 MB) | `models/`, `data/fullres_multiscale_20261115/inputs/` | Stored against the GitHub repository owner's LFS quota. If clones fail with a quota message, the owner must raise the quota or mirror the files |
 | Dataset and base-weight downloads | Kaggle, the public HistomicsTK server, Hugging Face | Public and unauthenticated today. They are third-party services; keep your own copy of the prepared data |
+
+### Validation cache archives
+
+Made on 6 December 2026 by [`create_handoff_20261206.sh`](https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/create_handoff_20261206.sh), which first checked the published protocol hash and the count of 3,229 tiles. Each archive unpacks to its original folder under `data/`.
+
+| Archive | Size | Contents |
+| --- | --- | --- |
+| `fullres_multiscale_val_20261115.tar` | 9.39 GB | Validation probability cache: the inputs every validation run reads |
+| `fullres_followup_val_20261129.tar` | 1.74 GB | Per-tile outputs of the four validation methods |
+| `fullres_corrections_20261122.tar` | 1.23 GB | Dev study outputs, the frozen protocol and the fitted priors |
+
+Archive checksums are in [`deliverables/handoff_20261206/SHA256SUMS`](https://github.com/urvib3/csci-401-capstone-histopathology/blob/main/deliverables/handoff_20261206/SHA256SUMS). To restore, from the repository root:
+
+```sh
+(cd /path/to/archives && sha256sum -c SHA256SUMS)
+for name in fullres_multiscale_val_20261115 fullres_followup_val_20261129 fullres_corrections_20261122; do
+  tar -xf /path/to/archives/$name.tar
+done
+python3 Project_Docs_D7/Architecture/verify_validation_cache.py
+```
+
+The last command is the [runbook](../Architecture/RUNBOOK.md)'s read-only check; it prints `"passed": true` only when every tile matches the published protocol. The restore steps were written from the archive layout and have **not** been run on a second machine.
 
 There is nothing to rotate: the pipeline has no keys or tokens. Backups that matter are the Git repository itself (code, results, LFS files) and a copy of the prepared dataset.
 
@@ -442,7 +464,7 @@ There is nothing to rotate: the pipeline has no keys or tokens. Backups that mat
 - `healthy` in file names means BCSS "other". Renaming it would touch every result file, so it was left.
 - Full-resolution solving is slow on a CPU: 2 to 6 minutes per tile per method. The validation study used up to 512 cluster CPUs.
 - `HierarchySolver` in `wcsp/solve/` reports no iteration counts; the audited version in `experiments/bcss_wcsp/multiscale/convergence_solver.py` does.
-- The validation cache is not yet in durable shared storage (section 10).
+- The validation cache is archived with checksums but still sits on one account's scratch storage (section 10).
 
 ## 12. Verification, handoff and sources
 
