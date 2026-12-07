@@ -26,6 +26,16 @@ The [QA/handoff pack](QA_Handoff/README.md) contains the work completed against 
 
 **Verification summary:** PanNuke's 23 saved method scores and BCSS's five saved method scores were reproduced. The shared suite returned **117 passes and four failures in each environment**; the four failures are the same tests, not eight distinct failures. One separate legacy PanNuke test needs a missing cache. These findings are recorded for follow-up; no experiment was rerun and final sign-off remains pending.
 
+## Abhishek's architecture and runbook status — 6 December 2026
+
+| Responsibility | Finished and available to the team | Pending / next owner action |
+| --- | --- | --- |
+| Architecture and maintenance reference | [Reference](Architecture/README.md) with system overview, repository map, data-flow diagrams, design choices, CLI/script/environment reference and data/artifact map; [HTML](Architecture/index.html) and [PDF](Architecture/Architecture_Reference.pdf). | Urvi integrates the content; Aakanksha reviews it. |
+| Operations runbook | [Runbook](Architecture/RUNBOOK.md) covering environments, health check, logs, common failures, backup/restore, recovery and access/expiry/rotation; [HTML](Architecture/runbook.html) and [PDF](Architecture/Operations_Runbook.pdf). | Ryan supplies a durable link for the BCSS validation caches; the repository owner and stakeholder verify the access rows. |
+| QA-01 owner question | Diagnosis and recommended fix in [runbook section 9](Architecture/RUNBOOK.md#9-known-issues-for-maintainers); recommended owner Ryan. | Ryan implements the instrumentation contract; Aakanksha reruns the tests. |
+
+See the [handoff notes](Architecture/HANDOFF.md) for integration files, checks and the changelog entry.
+
 ## Everyone
 
 - Finish and check your own component, including commands, figures, results and limitations.
