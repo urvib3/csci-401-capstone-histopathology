@@ -30,6 +30,6 @@ For rollback, revert only the website change in a new commit/PR after identifyin
 
 ## Remaining integration input
 
-Urvi remains the website owner. Add the existing presentation-video link after the team supplies it and verify playback/audio/recipient access. Do not replace the pending text with a fabricated link. Stakeholder access/restore, durable validation-cache storage, final release approval and submission remain separate checklist items.
+Urvi remains the website owner. A presentation video is not required for this website, as confirmed by Aakanksha on 6 December 2026. Earlier dated QA records retain the prior requirement as historical context. Stakeholder access/restore, durable validation-cache storage, final release approval and submission remain separate checklist items.
 
 This documentation integration was requested by Aakanksha and does not itself certify final D7 acceptance. No new experiments or model runs were performed.
