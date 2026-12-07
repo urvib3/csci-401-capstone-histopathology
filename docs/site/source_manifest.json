@@ -131,9 +131,9 @@
     },
     {
       "source": "Project_Docs_D7/Architecture/Operations_Runbook.pdf",
-      "source_sha256": "e59830e2d2eda2232c4fde219861ff826774b884b10ff20488306d6dbe3add5d",
+      "source_sha256": "420605aa45f6d1a7eab18e0039a397ec73a4417db69fbd1b7d01944fa9b0bb89",
       "output": "docs/site/Architecture/Operations_Runbook.pdf",
-      "output_sha256": "e59830e2d2eda2232c4fde219861ff826774b884b10ff20488306d6dbe3add5d"
+      "output_sha256": "420605aa45f6d1a7eab18e0039a397ec73a4417db69fbd1b7d01944fa9b0bb89"
     },
     {
       "source": "Project_Docs_D7/Architecture/assets/bcss_dataflow.png",
@@ -191,9 +191,9 @@
     },
     {
       "source": "Project_Docs_D7/Architecture/runbook.html",
-      "source_sha256": "282501972183a2e86321106f5e2cb7417fe1cf7bab7533b470da2c7d040f20eb",
+      "source_sha256": "d6bfe856b9e318c70b85b04d12638dc1169b3003eb0d284801a7b906abba6d0d",
       "output": "docs/site/Architecture/runbook.html",
-      "output_sha256": "1ffb467ec10b64f5aae4a0f7c0bb3ded0561c6be207c1fb7ffa7078e44becd87"
+      "output_sha256": "139a0b54c9aeeaa7ba8db0a032de6e247ccdaf2179f895caf5fb40f38c3a4ffc"
     }
   ]
 }

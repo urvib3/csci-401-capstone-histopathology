@@ -11,8 +11,8 @@
 | --- | --- | --- |
 | PanNuke guide, HTML, PDF and figures | Present; independent checks scoped in QA report | Kashvi resolves guide findings and supplies final revision |
 | Dedicated BCSS guide and export | Independently reviewed; four-method smoke and 23 PDF pages pass scoped checks | Ryan resolves minor QA-08 checksum recipe; see follow-up report |
-| Architecture/reference and data/artifact map | Branch snapshot reviewed, including links, diagram exports and all 10 PDF pages | Abhishek revises QA-07 and merges final version |
-| Operations runbook | Branch document and seven PDF pages reviewed; health-check commands verified against current main | Abhishek updates stale expectations/recovery scope and merges; recipient restore remains pending |
+| Architecture/reference and data/artifact map | Branch snapshot reviewed, including links, diagram exports and all 10 PDF pages | QA-07 corrections integrated in PR #6 (`f8263a1`); Abhishek reviewed the live site at `a4a8b5e` on 6 Dec and agrees. QA confirms closure |
+| Operations runbook | Branch document and seven PDF pages reviewed; health-check commands verified against current main | Corrections merged (PR #6); owner reviewed on 6 Dec. Validation-cache restore steps and checker added (runbook 6.2). Recipient restore remains pending |
 | Existing automated tests | 121 shared tests pass; QA-01 closed. Separate legacy cache scope remains open | Kashvi qualifies QA-02; QA checks affected changes on final revision |
 | Known issues, roadmap and changelog | Compiled from available owner sources | Remaining owners review and acknowledge their entries |
 | Project-wide site | Pending integration; `docs/site/` absent in reviewed commit | Urvi supplies preview/revision and deployment/rollback instructions |
@@ -30,10 +30,10 @@ No passwords, tokens, private keys, backup codes or session cookies belong in th
 | GitHub Pages | Root and `/deliverable7/` returned HTTP 200; API says Pages enabled | API confirms source `main:/docs`; new handoff site, stakeholder publishing access and rollback exercise **unverified** | Urvi documents source/build/deploy/rollback and stakeholder access; QA checks final deployed revision |
 | PanNuke data and checkpoint | Official download endpoints returned HTTP 200 to HEAD | No durable expiry stated by repo; temporary signed download redirect is not a handoff URL | Kashvi supplies durable public URLs/checksums and usage conditions; checkpoint bytes/inference pending in this QA scope |
 | BCSS model | Local Git LFS payload has 147,627,952 bytes and matches published SHA256 | Public download/storage owner continuity not separately certified | Ryan documents durable recovery; stakeholder verifies their own download access |
-| BCSS raw data and validation caches | Cached validation inputs not available in clean review clone | Storage/access/retention and any grant expiry **unknown** | Ryan supplies durable validation-cache storage; Abhishek finalizes the reviewed recovery instructions; recipient verifies restore/access |
-| CARC/Discovery | Existing scripts reference account `dilkina_1463`; no login performed | Stakeholder allocation/access and expiry **unknown** | Resource owner confirms if continued HPC use is required, with access and renewal owner/date |
+| BCSS raw data and validation caches | Cached validation inputs not available in clean review clone | Storage/access/retention and any grant expiry **unknown** | Ryan supplies durable validation-cache storage. Abhishek's recovery instructions and read-only checker are ready (runbook 6.2) and need only the storage location. Recipient verifies restore/access |
+| CARC/Discovery | Scripts hard-code allocations `biyik_1165`, `dilkina_1463` and `jessetho_1732` (runbook 8); no login performed | Stakeholder allocation/access and expiry **unknown** | Resource owner confirms if continued HPC use is required, with access and renewal owner/date |
 | Presentation video | No URL found in reviewed D7/docs/deliverables text | Access/expiry **unknown** | Team/Urvi supplies final video URL and sharing policy; QA verifies recipient playback and audio |
-| Application API keys, database, live inference service | **N/A for the documented local research + static-site delivery** | No application secret rotation or database migration invented | Abhishek confirms scope; reassess if a new hosted service is added |
+| Application API keys, database, live inference service | **N/A for the documented local research + static-site delivery** | No application secret rotation or database migration invented | Abhishek confirmed N/A on 6 Dec: no keys, database or hosted service in the code or configs (runbook 1 and 8). Reassess if a new hosted service is added |
 
 Anonymous reachability is not proof of stakeholder login, admin role, media playback, dataset permissions or account recovery. An undocumented expiry is **unknown**, not “never expires.”
 
@@ -42,7 +42,7 @@ Anonymous reachability is not proof of stakeholder login, admin role, media play
 - [x] Reviewed sources and evidence are tied to an exact commit and checksums.
 - [x] Published BCSS checkpoint bytes match the documented digest.
 - [x] Reviewed Abhishek's branch backup/restore and recovery procedures and current-main health-check commands.
-- [ ] Abhishek corrects QA-07 and merges the authoritative final runbook.
+- [x] QA-07 corrections merged in PR #6; Abhishek reviewed the published runbook on 6 December 2026 (QA confirms).
 - [ ] Owners identify which data/caches must be retained, where they live, who can recover them and applicable expiry/retention.
 - [ ] Stakeholder or designated maintainer performs the documented restore/check on their own account/environment and records the result.
 - [ ] Applicable credential rotation/revocation is completed by account owners, with evidence of access continuity. Mark N/A only with a reason; do not rotate credentials merely to fill a checkbox.
