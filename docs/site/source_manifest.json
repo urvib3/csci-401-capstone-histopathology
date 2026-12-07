@@ -1,0 +1,199 @@
+{
+  "scope": "Public D7 guide exports; no data/model/cache copies",
+  "architecture_origin_commit": "55a4dff79f889b08e01765f0446151155e839815",
+  "integration_note": "Architecture maintenance corrections applied during website integration; see Project_Docs_D7/Architecture/HANDOFF.md.",
+  "files": [
+    {
+      "source": "Project_Docs_D7/PanNuke/PanNuke_HowTo.pdf",
+      "source_sha256": "2055ca7f976dca79c09c1afbe56d643555ec6786b766f85efc2161f27399207c",
+      "output": "docs/site/PanNuke/PanNuke_HowTo.pdf",
+      "output_sha256": "2055ca7f976dca79c09c1afbe56d643555ec6786b766f85efc2161f27399207c"
+    },
+    {
+      "source": "Project_Docs_D7/PanNuke/assets/correction_0100.png",
+      "source_sha256": "b9e66f1e6e7922d271dd298e3f70b01bc3a66866ea1788ffcbe10e4108387efe",
+      "output": "docs/site/PanNuke/assets/correction_0100.png",
+      "output_sha256": "b9e66f1e6e7922d271dd298e3f70b01bc3a66866ea1788ffcbe10e4108387efe"
+    },
+    {
+      "source": "Project_Docs_D7/PanNuke/assets/failure_0081.png",
+      "source_sha256": "5c1053fe5eee1f069a364b5b787ce926e9a7cb744a45ee0c5e48fe7b18a0e539",
+      "output": "docs/site/PanNuke/assets/failure_0081.png",
+      "output_sha256": "5c1053fe5eee1f069a364b5b787ce926e9a7cb744a45ee0c5e48fe7b18a0e539"
+    },
+    {
+      "source": "Project_Docs_D7/PanNuke/assets/family_gains.png",
+      "source_sha256": "3f35107f3619cf2e2d601f51c8e2e8925d91fe8bd1b9f8e1e3497ef1bc08e018",
+      "output": "docs/site/PanNuke/assets/family_gains.png",
+      "output_sha256": "3f35107f3619cf2e2d601f51c8e2e8925d91fe8bd1b9f8e1e3497ef1bc08e018"
+    },
+    {
+      "source": "Project_Docs_D7/PanNuke/assets/pipeline.svg",
+      "source_sha256": "8651a05e220288a4930e4e9573111f17f707a765fba7dd57e5a290288debbfed",
+      "output": "docs/site/PanNuke/assets/pipeline.svg",
+      "output_sha256": "8651a05e220288a4930e4e9573111f17f707a765fba7dd57e5a290288debbfed"
+    },
+    {
+      "source": "Project_Docs_D7/PanNuke/index.html",
+      "source_sha256": "8a12cb50ef600997ccf8266fba39428a16f341c40246fd18a7bb9fadc98fa1dd",
+      "output": "docs/site/PanNuke/index.html",
+      "output_sha256": "b364e066f049f7fa7765cdbde5ecc7cf75f409fa631c61e85f28779223d49e6b"
+    },
+    {
+      "source": "Project_Docs_D7/PanNuke/smoke_report.json",
+      "source_sha256": "f57578c040aad3b3eaceb23072402da5cbbfab4b813d2d0ac588498f19e44cc9",
+      "output": "docs/site/PanNuke/smoke_report.json",
+      "output_sha256": "f57578c040aad3b3eaceb23072402da5cbbfab4b813d2d0ac588498f19e44cc9"
+    },
+    {
+      "source": "Project_Docs_D7/PanNuke/verification.json",
+      "source_sha256": "fba9faef061f61882b89b23c2066df97b10f1d7aa5a24ccbad5a56fcba546e19",
+      "output": "docs/site/PanNuke/verification.json",
+      "output_sha256": "fba9faef061f61882b89b23c2066df97b10f1d7aa5a24ccbad5a56fcba546e19"
+    },
+    {
+      "source": "Project_Docs_D7/BCSS/BCSS_HowTo.pdf",
+      "source_sha256": "582a7583f56c6f09da345e13fabc60f8e2c489732b599b1c289ea5200a627676",
+      "output": "docs/site/BCSS/BCSS_HowTo.pdf",
+      "output_sha256": "582a7583f56c6f09da345e13fabc60f8e2c489732b599b1c289ea5200a627676"
+    },
+    {
+      "source": "Project_Docs_D7/BCSS/assets/examples_presence.png",
+      "source_sha256": "b37eb47653b92ee99b896ec69936852ec9703ff04434f58efb32fe619409e311",
+      "output": "docs/site/BCSS/assets/examples_presence.png",
+      "output_sha256": "b37eb47653b92ee99b896ec69936852ec9703ff04434f58efb32fe619409e311"
+    },
+    {
+      "source": "Project_Docs_D7/BCSS/assets/examples_region_moves.png",
+      "source_sha256": "e41c276c3a032380dbab0cd284a515e052b98c2f6c21612120af9dfa899b7bae",
+      "output": "docs/site/BCSS/assets/examples_region_moves.png",
+      "output_sha256": "e41c276c3a032380dbab0cd284a515e052b98c2f6c21612120af9dfa899b7bae"
+    },
+    {
+      "source": "Project_Docs_D7/BCSS/assets/multiscale.png",
+      "source_sha256": "472de9ba9c21bc4c6a6c81e2c5632f4ec70c29ed8f8ca2057d159f6f51054c67",
+      "output": "docs/site/BCSS/assets/multiscale.png",
+      "output_sha256": "472de9ba9c21bc4c6a6c81e2c5632f4ec70c29ed8f8ca2057d159f6f51054c67"
+    },
+    {
+      "source": "Project_Docs_D7/BCSS/assets/pipeline.png",
+      "source_sha256": "959b9dbade5eebe70a31a0aea0e09a8bbdeb51b17935d70658bb49b08a53860a",
+      "output": "docs/site/BCSS/assets/pipeline.png",
+      "output_sha256": "959b9dbade5eebe70a31a0aea0e09a8bbdeb51b17935d70658bb49b08a53860a"
+    },
+    {
+      "source": "Project_Docs_D7/BCSS/assets/presence.png",
+      "source_sha256": "3c412f392e27645a3d3dd13d4d2df9a30cfeda745cc48ee85eda92ada7c350ae",
+      "output": "docs/site/BCSS/assets/presence.png",
+      "output_sha256": "3c412f392e27645a3d3dd13d4d2df9a30cfeda745cc48ee85eda92ada7c350ae"
+    },
+    {
+      "source": "Project_Docs_D7/BCSS/assets/results_full512.png",
+      "source_sha256": "af2998f8658b40aa40d8a5c33f2a08aad4f125f8b7795ac1ddc29f212b3b18fb",
+      "output": "docs/site/BCSS/assets/results_full512.png",
+      "output_sha256": "af2998f8658b40aa40d8a5c33f2a08aad4f125f8b7795ac1ddc29f212b3b18fb"
+    },
+    {
+      "source": "Project_Docs_D7/BCSS/assets/show_output.png",
+      "source_sha256": "b1298563b86c26d401cf439ed03ec4e72b5eab3487796075e5c497a2ab97dad6",
+      "output": "docs/site/BCSS/assets/show_output.png",
+      "output_sha256": "b1298563b86c26d401cf439ed03ec4e72b5eab3487796075e5c497a2ab97dad6"
+    },
+    {
+      "source": "Project_Docs_D7/BCSS/assets/wcsp_costs_and_blocks.png",
+      "source_sha256": "4a5067283aab12e73b01934f6131d62e468cacbbbd8f5bc7d966d8adb54659fe",
+      "output": "docs/site/BCSS/assets/wcsp_costs_and_blocks.png",
+      "output_sha256": "4a5067283aab12e73b01934f6131d62e468cacbbbd8f5bc7d966d8adb54659fe"
+    },
+    {
+      "source": "Project_Docs_D7/BCSS/index.html",
+      "source_sha256": "f07f38269e6fdce8301e0b3f5f4c2d2afbf0b4405f2d17ea51961fb0c17a0c6a",
+      "output": "docs/site/BCSS/index.html",
+      "output_sha256": "26f51b39ff1bc7f00ff7425b93421496841e141ece89a28da84f51a9f6418954"
+    },
+    {
+      "source": "Project_Docs_D7/BCSS/smoke_report.json",
+      "source_sha256": "bcf41e1777acdacdd65f11e7ce80c36aace84c0252b14e2a81e61ab595617359",
+      "output": "docs/site/BCSS/smoke_report.json",
+      "output_sha256": "bcf41e1777acdacdd65f11e7ce80c36aace84c0252b14e2a81e61ab595617359"
+    },
+    {
+      "source": "Project_Docs_D7/BCSS/verification.json",
+      "source_sha256": "bd063ce5b06d062d42ace73b6876e12a02e447aa3c6805d1bedf493a8a5207e3",
+      "output": "docs/site/BCSS/verification.json",
+      "output_sha256": "bd063ce5b06d062d42ace73b6876e12a02e447aa3c6805d1bedf493a8a5207e3"
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/Architecture_Reference.pdf",
+      "source_sha256": "2f89df8f0469eff3e1e5d62146840b96165881e13b2c31e8ec8b547ab423db17",
+      "output": "docs/site/Architecture/Architecture_Reference.pdf",
+      "output_sha256": "2f89df8f0469eff3e1e5d62146840b96165881e13b2c31e8ec8b547ab423db17"
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/Operations_Runbook.pdf",
+      "source_sha256": "e59830e2d2eda2232c4fde219861ff826774b884b10ff20488306d6dbe3add5d",
+      "output": "docs/site/Architecture/Operations_Runbook.pdf",
+      "output_sha256": "e59830e2d2eda2232c4fde219861ff826774b884b10ff20488306d6dbe3add5d"
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/assets/bcss_dataflow.png",
+      "source_sha256": "295e88128800037a8f323ddace97fa7bd187f16cb39f2762ba4712bf43fe922a",
+      "output": "docs/site/Architecture/assets/bcss_dataflow.png",
+      "output_sha256": "295e88128800037a8f323ddace97fa7bd187f16cb39f2762ba4712bf43fe922a"
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/assets/bcss_dataflow.svg",
+      "source_sha256": "8f1a781077d44ad1c260648f83f880916f40cb1938b133900a67e96ae815ef94",
+      "output": "docs/site/Architecture/assets/bcss_dataflow.svg",
+      "output_sha256": "8f1a781077d44ad1c260648f83f880916f40cb1938b133900a67e96ae815ef94"
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/assets/pannuke_dataflow.png",
+      "source_sha256": "e25785cc1d8037cc7297c1417edab625fc08483ca5404a6fb2289459a6595045",
+      "output": "docs/site/Architecture/assets/pannuke_dataflow.png",
+      "output_sha256": "e25785cc1d8037cc7297c1417edab625fc08483ca5404a6fb2289459a6595045"
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/assets/pannuke_dataflow.svg",
+      "source_sha256": "1429031a8ee6149fd6c6d276d7a2085b58a29c7a73f66236c886208b45a117ba",
+      "output": "docs/site/Architecture/assets/pannuke_dataflow.svg",
+      "output_sha256": "1429031a8ee6149fd6c6d276d7a2085b58a29c7a73f66236c886208b45a117ba"
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/assets/storage_tiers.png",
+      "source_sha256": "b1871a95ce57504681540dcad48c638f0e778ef781307fa24c461f2fff82adf0",
+      "output": "docs/site/Architecture/assets/storage_tiers.png",
+      "output_sha256": "b1871a95ce57504681540dcad48c638f0e778ef781307fa24c461f2fff82adf0"
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/assets/storage_tiers.svg",
+      "source_sha256": "3034e773573e7d37cd5713344af5f55086bba3071633b6a8abd808c05c0fd707",
+      "output": "docs/site/Architecture/assets/storage_tiers.svg",
+      "output_sha256": "3034e773573e7d37cd5713344af5f55086bba3071633b6a8abd808c05c0fd707"
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/assets/system_overview.png",
+      "source_sha256": "7427fccfed50f31a29a3936471f109d0c81f1ca0cc39fc21c0d8a6e4dfbc17f5",
+      "output": "docs/site/Architecture/assets/system_overview.png",
+      "output_sha256": "7427fccfed50f31a29a3936471f109d0c81f1ca0cc39fc21c0d8a6e4dfbc17f5"
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/assets/system_overview.svg",
+      "source_sha256": "f8c7648573ee4819d726b53fd8e4ca0ce0537cdfd7bd7d6ce8f31d93c7319687",
+      "output": "docs/site/Architecture/assets/system_overview.svg",
+      "output_sha256": "f8c7648573ee4819d726b53fd8e4ca0ce0537cdfd7bd7d6ce8f31d93c7319687"
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/index.html",
+      "source_sha256": "f57a6f9463996df3f8b8281292ca68d370d87497bc8f2802b9df1856a800ff8e",
+      "output": "docs/site/Architecture/index.html",
+      "output_sha256": "770c970eb5cae5a3b93a5c1c6391ecf88c73f5ca80a8dc15d013a22d045db9de"
+    },
+    {
+      "source": "Project_Docs_D7/Architecture/runbook.html",
+      "source_sha256": "282501972183a2e86321106f5e2cb7417fe1cf7bab7533b470da2c7d040f20eb",
+      "output": "docs/site/Architecture/runbook.html",
+      "output_sha256": "1ffb467ec10b64f5aae4a0f7c0bb3ded0561c6be207c1fb7ffa7078e44becd87"
+    }
+  ]
+}

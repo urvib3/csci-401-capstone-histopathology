@@ -18,13 +18,23 @@ The [QA/handoff pack](QA_Handoff/README.md) now includes the [December 6 follow-
 
 | Responsibility | Finished and available to the team | Pending / next owner action |
 | --- | --- | --- |
-| Independent QA | **121 shared tests pass**; Ryan's QA-01 fix verified. Both saved-result recounts, four-method BCSS smoke and model/input checksums pass. New BCSS/reference/runbook links and 40 PDF pages reviewed. | Abhishek revises QA-07 and merges final docs; Ryan resolves minor QA-08; Kashvi qualifies legacy cache scope and guide wording. Aakanksha checks changed artifacts. |
+| Independent QA | **121 shared tests pass**; Ryan's QA-01 fix verified. Both saved-result recounts, four-method BCSS smoke and model/input checksums pass. New BCSS/reference/runbook links and 40 PDF pages reviewed. | Architecture/runbook integrated with QA-07 documentation corrections; Ryan resolves minor QA-08; Kashvi qualifies legacy cache scope and guide wording. Aakanksha checks changed artifacts. |
 | Known issues, roadmap and changelog | [Updated register](QA_Handoff/KNOWN_ISSUES_ROADMAP.md) closes QA-01/QA-03, separates new document findings, and retains research limitations. [Changelog](QA_Handoff/CHANGELOG.md) includes Ryan/Abhishek updates. | Owners acknowledge/resolve remaining items and supply final revisions. |
 | Access and handoff | [Dated checklist](QA_Handoff/HANDOFF_CHECKLIST.md) includes reviewed recovery procedures and current Pages source. | Durable BCSS validation-cache access; stakeholder/resource-owner admin/security/expiry confirmation and recipient restore. |
-| Final integration, release and submission | Review gates and packaging checklist prepared; existing results page preserved. | Urvi supplies integrated site/video; team confirms final approval, release, deadline/destination and actual submission. |
+| Final integration, release and submission | Review gates and packaging checklist prepared; existing results page preserved. | Documentation hub integrated and linked from the results page. Urvi/team supplies the video and final review; team confirms release approval, deadline/destination and actual submission. |
 | Stakeholder acknowledgment | [Updated group message, email draft and tracker](QA_Handoff/HANDOFF_REQUESTS.md) ready. | Confirm recipients/final materials, send only when authorized, and record response. Nothing has been sent. |
 
 **Scope:** the new smoke solves one development crop, not a full experiment. Saved-result recounts verify archived arithmetic, not fresh model execution. No new sweep, protected evaluation, final release or site deployment was performed.
+
+## Abhishek's architecture and runbook status — 6 December 2026
+
+| Responsibility | Finished and available to the team | Pending / next owner action |
+| --- | --- | --- |
+| Architecture and maintenance reference | [Reference](Architecture/README.md) with system overview, repository map, data-flow diagrams, design choices, CLI/script/environment reference and data/artifact map; [HTML](Architecture/index.html) and [PDF](Architecture/Architecture_Reference.pdf). | Integrated into the website from `55a4dff`, with reviewed documentation corrections; owner final review remains welcome. |
+| Operations runbook | [Runbook](Architecture/RUNBOOK.md) covering environments, health check, logs, common failures, backup/restore, recovery and access/expiry/rotation; [HTML](Architecture/runbook.html) and [PDF](Architecture/Operations_Runbook.pdf). | Ryan supplies a durable link for the BCSS validation caches; the repository owner and stakeholder verify the access rows. |
+| QA-01 resolved | Ryan implemented the fix in `1114f22`; Aakanksha independently verified 121 passing tests on `3c8f7af`. | Closed; historical runs remain recorded. |
+
+See the [handoff notes](Architecture/HANDOFF.md) for integration files, checks and the changelog entry.
 
 ## Everyone
 
@@ -37,8 +47,8 @@ The [QA/handoff pack](QA_Handoff/README.md) now includes the [December 6 follow-
 ## GitHub Pages
 
 - Expected URL after configuration: **https://urvib3.github.io/csci-401-capstone-histopathology/**
-- Build the project-wide site separately, proposed source: `docs/site/`.
-- Leave `docs/deliverable7/index.html` and its assets unchanged. Preserve its separate path when publishing.
+- The project-wide documentation hub is in `docs/site/`; [build/deployment notes](../docs/site/README.md).
+- Preserve the results at `docs/deliverable7/` and their assets. The user-authorized integration adds a documentation link/section to that page; scientific results remain unchanged.
 - The site hosts documentation/results; the research code runs separately.
 
 ## Final checks

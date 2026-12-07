@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "html_pages_checked": 6,
+  "local_references_checked": 133,
+  "guide_files_hashed": 32,
+  "errors": [],
+  "scope": "Local explicit href/src targets, HTML anchors, duplicate IDs, image alt text, guide hashes and byte-identical PDFs; external links and browser rendering are separate checks.",
+  "date": "2026-12-06",
+  "base_main_commit": "6c3cf434d7ff25b853e9767bcd6a32c0e0226bfb",
+  "architecture_source_commit": "55a4dff79f889b08e01765f0446151155e839815",
+  "research_results_preserved": "HTML from the recap section onward is byte-identical to base main; all existing results/figure files and QA evidence are unchanged.",
+  "browser_review": {
+    "local_preview": true,
+    "desktop_hub": "passed",
+    "mobile_viewport": "390 x 844",
+    "mobile_pages": [
+      "documentation hub",
+      "architecture reference",
+      "operations runbook",
+      "deliverable7 results"
+    ],
+    "horizontal_overflow": "none on reviewed pages",
+    "guide_navigation": "passed"
+  },
+  "pdf_review": {
+    "architecture_reference_pages": 10,
+    "operations_runbook_pages": 7,
+    "all_final_pages_visually_inspected": true,
+    "guide_downloads": "byte-identical copies of canonical PDFs"
+  },
+  "other_checks": [
+    "Python AST parsing for four build/check scripts",
+    "SVG whitespace normalization preserves parsed XML semantics"
+  ],
+  "limits": [
+    "No new model inference, experiments or full shared test-suite execution in this website integration.",
+    "Live deployment verification occurs after publication.",
+    "Presentation video, stakeholder access/restore and final release/submission remain separate pending items."
+  ]
+}
