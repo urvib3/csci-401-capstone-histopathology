@@ -9,7 +9,7 @@
 - `smoke_check.py` and `smoke_report.json`: the four-method check and its recorded output.
 - `build_exports.py`: rebuilds `index.html` and the PDF after editing `README.md`. Needs `markdown-it-py` (already in the BCSS environment) and Google Chrome or Chromium.
 
-Nothing here is committed, pushed or published yet. The guide makes no live-site claim.
+Pushed to `main` on 6 December 2026 (commits `1114f22` and `f631c21`); not yet integrated into the website. The guide makes no live-site claim.
 
 ## Checks for Aakanksha
 
