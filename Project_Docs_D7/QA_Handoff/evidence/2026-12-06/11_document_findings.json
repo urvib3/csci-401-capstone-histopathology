@@ -1,0 +1,72 @@
+{
+  "reviewed_at": "2026-12-06T18:20:56.512238-08:00",
+  "architecture_revision": "55a4dff79f889b08e01765f0446151155e839815",
+  "code_revision": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+  "findings": [
+    {
+      "id": "QA-07a",
+      "owner": "Abhishek",
+      "severity": "medium",
+      "source": "Architecture/README.md:215; RUNBOOK.md:48,81-82,195; HANDOFF.md:19,38",
+      "finding": "Current expected health check is stale: 117 pass/4 fail, missing stats and unsupported null time limit describe the old snapshot.",
+      "evidence": "1114f22 implements the contract; independent 01_full_tests records 121 passes, zero failures on 3c8f7af.",
+      "closure": "Keep the original owner run as dated history, update current expectations/issue status and regenerate HTML/PDF."
+    },
+    {
+      "id": "QA-07b",
+      "owner": "Abhishek",
+      "severity": "medium",
+      "source": "Architecture/README.md:126",
+      "finding": "Design-choice table says base requirements are sufficient for tests, contradicting section 8 and imports.",
+      "evidence": "requirements.txt omits pandas/PyYAML; wcsp.pipeline and wcsp.config import them.",
+      "closure": "Use the supported pinned environment or consistent documented additional dependencies; rebuild exports."
+    },
+    {
+      "id": "QA-07c",
+      "owner": "Abhishek",
+      "severity": "low",
+      "source": "Architecture/README.md:175",
+      "finding": "TIATOOLBOX_HOME default is shown as ~/.tiatoolbox.",
+      "evidence": "wcsp/classifiers/tia_model.py sets the default to repository-root data/tiatoolbox.",
+      "closure": "Correct default and distinguish package default from this repository wrapper; rebuild exports."
+    },
+    {
+      "id": "QA-07d",
+      "owner": "Abhishek with Ryan for code behavior",
+      "severity": "medium",
+      "source": "Architecture/README.md:118; RUNBOOK.md recovery sections",
+      "finding": "Temporary-write/replace is described as a general write guarantee. It is implemented for ProbStore cache shards, but pipeline.solve writes CSV/NPZ results directly and skips an existing NPZ.",
+      "evidence": "wcsp/classifiers/cache.py: ProbStore.write uses tmp.replace; wcsp/pipeline.py: solve tests out_path.exists then directly calls to_csv and np.savez_compressed. Static inspection only; no crash injection.",
+      "closure": "Qualify atomic writes as the cache behavior; document validating suspect completed result shards and preserving/moving a corrupt run before rerunning. A code hardening change can be separate."
+    },
+    {
+      "id": "QA-07e",
+      "owner": "Abhishek",
+      "severity": "low",
+      "source": "Architecture/README.md:64",
+      "finding": "Generic organ driver is described as the shared Colon/Adrenal driver; published Colon archive uses its own colon/run_all.py.",
+      "evidence": "Preserved Colon branch 1ac322c and QA December 5 inventory.",
+      "closure": "Distinguish generic support from the entrypoint used for the archived Colon experiment; retain its frozen protocol."
+    },
+    {
+      "id": "QA-08",
+      "owner": "Ryan",
+      "severity": "low",
+      "source": "BCSS/README.md:101",
+      "finding": "The checksum-summary pipeline ends in grep -vc. With all checks passing, it prints 0 but exits 1, which can stop an automated shell recipe.",
+      "evidence": "Filtering a representative all-OK checksum line returns stdout 0 and exit 1; actual checksums passed with plain shasum.",
+      "closure": "Use plain shasum -a 256 -c SHA256SUMS (already verified) or a summary that preserves the checksum command status; refresh exports if changed."
+    }
+  ],
+  "checksum_filter_reproduction": {
+    "command": [
+      "grep",
+      "-vc",
+      ": OK$"
+    ],
+    "stdin": "best.pt: OK\n",
+    "stdout": "0\n",
+    "exit_code": 1
+  },
+  "owner_guides_changed_by_qa": false
+}

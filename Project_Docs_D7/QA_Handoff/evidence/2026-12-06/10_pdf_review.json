@@ -1,0 +1,34 @@
+{
+  "reviewed_at": "2026-12-06T18:20:56.512238-08:00",
+  "method": "Poppler rendered every page; inspected all numbered pages via contact sheets. Original PDF exports unchanged.",
+  "documents": [
+    {
+      "path": "Project_Docs_D7/BCSS/BCSS_HowTo.pdf",
+      "sha256": "582a7583f56c6f09da345e13fabc60f8e2c489732b599b1c289ea5200a627676",
+      "revision": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+      "pages_rendered_and_visually_reviewed": 23,
+      "render_dpi": 90,
+      "render_warnings": 0,
+      "result": "No blank/missing-content pages, clipped figures, overlapping text or unreadable tables observed. Content corrections are tracked separately in QA-07/QA-08."
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/Architecture_Reference.pdf",
+      "sha256": "a07c57a3eedf6999a79b84e27611c8e43192087ec7240e59c4f129d5d264173d",
+      "revision": "55a4dff79f889b08e01765f0446151155e839815",
+      "pages_rendered_and_visually_reviewed": 10,
+      "render_dpi": 100,
+      "render_warnings": 0,
+      "result": "No blank/missing-content pages, clipped figures, overlapping text or unreadable tables observed. Content corrections are tracked separately in QA-07/QA-08."
+    },
+    {
+      "path": "Project_Docs_D7/Architecture/Operations_Runbook.pdf",
+      "sha256": "cc2907a8ebfe65e169bd7a188ba8249d8321e847a9d61c99ffda318d28853521",
+      "revision": "55a4dff79f889b08e01765f0446151155e839815",
+      "pages_rendered_and_visually_reviewed": 7,
+      "render_dpi": 100,
+      "render_warnings": 0,
+      "result": "No blank/missing-content pages, clipped figures, overlapping text or unreadable tables observed. Content corrections are tracked separately in QA-07/QA-08."
+    }
+  ],
+  "total_pages": 40
+}

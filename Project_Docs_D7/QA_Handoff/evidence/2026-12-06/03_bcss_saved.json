@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-12-06T18:12:04.600971-08:00",
+  "duration_seconds": 0.249,
+  "command": [
+    "${HOME}/Documents/Codex/2026-10-26/inspect-the-existing-pannuke-hover-net/qa_d7_2026-12-05/bcss-env/bin/python",
+    "Project_Docs_D7/QA_Handoff/verify_bcss_saved.py",
+    "--repo",
+    "."
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "03_bcss_saved.log"
+}

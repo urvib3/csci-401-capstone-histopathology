@@ -4,7 +4,7 @@ AI methods for histopathology: labeling tissue regions (tumor, stroma, healthy, 
 using Weighted Constraint Satisfaction Problems (WCSP) and related combinatorial
 optimization techniques.
 
-**Deliverable 7 handoff:** see the [team task list and Aakanksha's completion status](Project_Docs_D7/tasks.md#aakankshas-qa-and-handoff-status--5-december-2026) and the [QA/handoff pack](Project_Docs_D7/QA_Handoff/README.md) for finished documents, verification evidence, findings and pending owner actions.
+**Deliverable 7 handoff:** see the [team task list and Aakanksha's completion status](Project_Docs_D7/tasks.md#aakankshas-qa-and-handoff-status--6-december-2026) and the [QA/handoff pack](Project_Docs_D7/QA_Handoff/README.md) for finished documents, verification evidence, findings and pending owner actions.
 
 ## Layout
 
@@ -14,7 +14,7 @@ optimization techniques.
 - `experiments/` - code, configs and results behind the deliverables:
   - `bcss_wcsp/` - BCSS U-Net + WCSP experiments (configs, b tables, sweeps, SLURM scripts, figures).
   - `pannuke_wcsp/` - PanNuke WCSP experiments, including [D4 checks](experiments/pannuke_wcsp/pannuke_d4/) and the [D5 learned-table evaluation](experiments/pannuke_wcsp/pannuke_d5/).
-  - Latest PanNuke update: [organ-specific presentation and results](experiments/pannuke_wcsp/README.md). Eight Breast-only WCSP families evaluated; type-set WCSP reaches **0.44844 biological mIoU**, versus **0.43840** for the previous global model on the same 169 Breast test patches. Colon and Adrenal are pending. See the [teammate review](experiments/pannuke_wcsp/TEAM_UPDATE_20261122.md).
+  - Latest PanNuke update: [organ-specific presentation and results](experiments/pannuke_wcsp/README.md). Eight Breast-only WCSP families evaluated; type-set WCSP reaches **0.44844 biological mIoU**, versus **0.43840** for the previous global model on the same 169 Breast test patches. [Adrenal results](experiments/pannuke_wcsp/organ_wcsp/adrenal_gland/README.md) are available; the original Colon archive is published in [draft PR #3](https://github.com/urvib3/csci-401-capstone-histopathology/pull/3), awaiting main integration. See the [teammate review](experiments/pannuke_wcsp/TEAM_UPDATE_20261122.md).
   - Earlier PanNuke experiments remain available, including the [learned-table beta sweep](experiments/pannuke_wcsp/pannuke_learned_table_beta_dev/).
 - BCSS overnight experiments (full 512 output, pairwise training loss, sparse distant relations, hybrid solvers): [runbook](experiments/bcss_wcsp/TONIGHT.md).
 - `benchmarks/` - classifier baselines on PanNuke and BCSS (Deliverable 3), plus the BCSS

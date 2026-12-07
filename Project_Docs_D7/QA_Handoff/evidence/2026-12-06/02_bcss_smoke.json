@@ -1,0 +1,11 @@
+{
+  "started_at": "2026-12-06T18:12:04.601015-08:00",
+  "duration_seconds": 80.464,
+  "command": [
+    "${HOME}/Documents/Codex/2026-10-26/inspect-the-existing-pannuke-hover-net/qa_d7_2026-12-05/bcss-env/bin/python",
+    "Project_Docs_D7/BCSS/smoke_check.py"
+  ],
+  "cwd": "${QA_CLONE}",
+  "exit_code": 0,
+  "log": "02_bcss_smoke.log"
+}

@@ -1,0 +1,53 @@
+{
+  "review_date": "2026-12-05",
+  "reviewer": "Aakanksha Peeru",
+  "source_commit": "f71f4fe3cc49173c233ca43e3586dd50b47f9400",
+  "final_signoff": "pending",
+  "pannuke_saved_methods_passed": 23,
+  "bcss_saved_methods_passed": 5,
+  "bcss_scored_tiles": 3229,
+  "repository_tests": {
+    "pannuke_environment": {
+      "passed": 117,
+      "failed": 4,
+      "skipped": 0
+    },
+    "bcss_pinned_environment": {
+      "passed": 117,
+      "failed": 4,
+      "skipped": 0
+    },
+    "same_four_failures": true
+  },
+  "pannuke_legacy_tests": {
+    "d5": {
+      "passed": 12,
+      "errors": 1,
+      "missing_cache": "tp_2324.npz",
+      "conditional_data_bypasses": "Some passing methods can bypass absent cached inputs"
+    },
+    "hierarchy_passed": 5,
+    "scaling_passed": 2
+  },
+  "guide_relative_link_targets_checked": 69,
+  "pannuke_pdf_pages_reviewed": 13,
+  "colon_publication": {
+    "branch": "organ-wcsp-colon",
+    "commit": "1ac322c42d31a758c6077f804b35fcca20f63a9a",
+    "pull_request": "https://github.com/urvib3/csci-401-capstone-histopathology/pull/3",
+    "merged": false
+  },
+  "pending": [
+    "Owner fixes or approved limitations for test findings",
+    "Final BCSS guide and export",
+    "Architecture/reference and operations runbook",
+    "Integrated project-wide site and video",
+    "Authenticated stakeholder access/expiry/security transfer",
+    "Approved final release/tag and submission",
+    "Stakeholder acknowledgment"
+  ],
+  "new_experiments_run": false,
+  "documentation_path": "Project_Docs_D7/QA_Handoff/",
+  "integration_pull_request": "https://github.com/urvib3/csci-401-capstone-histopathology/pull/4",
+  "publication_scope": "Shared QA/handoff documentation; final release, site deployment and stakeholder acceptance remain pending"
+}

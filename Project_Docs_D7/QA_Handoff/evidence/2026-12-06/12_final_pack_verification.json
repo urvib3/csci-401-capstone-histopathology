@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-06T18:22:04.126034-08:00",
+  "source_commit": "3c8f7af954d2bdac576209a8e3d43cc77f343873",
+  "qa_pack_files_hashed": 83,
+  "reviewed_owner_artifacts_hashed": 33,
+  "historical_report_and_evidence_files_unchanged": 52,
+  "legacy_results_page_sha256": "1196c1c5ad4a43873fb684e407ba14cc995b6678a453f9819a5d00110f964957",
+  "relative_links_checked": 96,
+  "relative_link_failures": [],
+  "json_and_python_syntax": "passed",
+  "git_diff_check": "passed",
+  "only_qa_and_task_status_or_overview_changes": true,
+  "manifest_sha256": "f8515d88756292967fa08f964bf46b527ad986a6edc97b28551903d209bd742e",
+  "no_research_or_owner_guide_files_modified": true,
+  "final_release_or_submission_approved": false
+}
